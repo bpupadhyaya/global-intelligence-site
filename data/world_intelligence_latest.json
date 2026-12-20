@@ -1,58 +1,461 @@
 {
  "schema_version": "1.0.0",
- "generated_at": "2026-12-19T16:23:34Z",
+ "generated_at": "2026-12-20T03:05:45Z",
  "note": "World Intelligence signals: multilingual aspect + ripple-effect playbook matching (with one-hop linked_playbooks chains) and cross-source corroboration, run against every country-outlet feed discovered in data/country_feeds.json, PLUS scraped_headlines_fallback.json headline scrapes for feed-less outlets (source_type 'scraped_fallback' vs 'rss' -- scraped items can only ADD corroboration to a signal an RSS item already established as real, never create one on their own, since scraped headlines have no reliable publish timestamp). Zero-cost, zero-LLM, keyword-matching + curated playbook data only. NOT yet wired into data/briefing.json / the live Briefing tab — a standalone, additive dataset for now.",
  "stats": {
   "outlets_total_with_feed": 1149,
-  "outlets_ok": 1011,
-  "outlets_failed": 138,
-  "fresh_items": 11264,
-  "items_matched_aspect": 1749,
-  "items_matched_ripple_playbook": 30,
-  "items_with_linked_playbook_chain": 11,
-  "corroboration_clusters_total": 44,
+  "outlets_ok": 1010,
+  "outlets_failed": 139,
+  "fresh_items": 10491,
+  "items_matched_aspect": 1524,
+  "items_matched_ripple_playbook": 29,
+  "items_with_linked_playbook_chain": 14,
+  "corroboration_clusters_total": 45,
   "corroboration_clusters_playbook": 4,
-  "corroboration_clusters_topic_momentum": 40,
-  "signals_total": 17,
+  "corroboration_clusters_topic_momentum": 41,
+  "signals_total": 16,
   "matched_language_distribution": {
-   "en": 6487,
-   "es": 1274,
-   "fr": 1008,
-   "ar": 620,
-   "ru": 418,
-   "de": 339,
+   "en": 6005,
+   "es": 1177,
+   "fr": 929,
+   "ar": 604,
+   "ru": 393,
+   "de": 323,
    "id": 240,
    "tr": 195,
-   "pt": 178,
    "vi": 150,
-   "zh": 80,
-   "it": 75,
+   "pt": 138,
+   "zh": 82,
+   "it": 71,
    "ko": 50,
-   "bn": 49,
-   "ur": 47,
+   "ur": 46,
+   "bn": 43,
    "hi": 25,
-   "sw": 19,
-   "ja": 10
+   "sw": 11,
+   "ja": 9
   },
-  "fetch_elapsed_seconds": 56.5,
-  "total_elapsed_seconds": 170.0,
+  "fetch_elapsed_seconds": 58.0,
+  "total_elapsed_seconds": 163.1,
   "outlets_total_scraped_fallback": 567,
   "outlets_total_combined": 1716,
   "scraped_fallback_items_loaded": 7389,
   "scraped_fallback_items_matched": 1420,
-  "outlets_scraped_fallback_contributing": 9
+  "outlets_scraped_fallback_contributing": 11
  },
  "signals": [
   {
-   "signal_id": "c5fa1b831e0c8a7e",
+   "signal_id": "3129604ff44d7a9c",
    "signal_type": "playbook_single_source",
-   "headline": "وفاة شاب وشقيقتيه إثر انقلاب سيارة بأبين",
-   "matched_at": "2026-12-19T16:21:07Z",
+   "headline": "Would an AI bust cause a severe global recession?",
+   "matched_at": "2026-12-20T02:57:02Z",
+   "matched_language": "en",
+   "aspects": [
+    {
+     "id": "technology.ai",
+     "score": 4.0
+    },
+    {
+     "id": "economy.growth",
+     "score": 3.0
+    }
+   ],
+   "ripple_effect": {
+    "id": "dot-com-crash-tech-ipo-bust",
+    "name": "Dot-com bubble burst and tech IPO bust",
+    "affected_domains": [
+     "capital-markets",
+     "technology",
+     "employment",
+     "consumer-confidence"
+    ],
+    "historical_precedents": [
+     {
+      "period": "March 2000 - October 2002",
+      "event": "NASDAQ Composite dot-com crash",
+      "what_happened": "The NASDAQ Composite, heavily weighted toward internet and technology stocks, closed at an all-time peak of 5,048.62 on March 10, 2000, capping a run-up driven by speculative investment in unprofitable internet startups.",
+      "market_impact": "The index then entered a sustained decline, bottoming at 1,114.11 on October 9, 2002 - a roughly 78% drop from its peak that erased about $5 trillion in market capitalization across technology and internet stocks."
+     },
+     {
+      "period": "February - November 2000",
+      "event": "Pets.com IPO and collapse",
+      "what_happened": "Pets.com, an online pet-supply retailer backed in part by Amazon.com, completed its IPO in February 2000 despite having no clear path to profitability, one of many venture-funded internet retailers rushed to market during the boom.",
+      "market_impact": "The company shut down on November 9, 2000, just nine months after its IPO, becoming an emblem of the broader wave of dot-com startups that went public and failed within the same year once capital markets closed to unprofitable internet companies."
+     }
+    ],
+    "possibility_chains": [
+     "A sharp repricing of highly speculative technology valuations has historically been followed by a multi-year closure of the IPO market for growth-stage tech companies, redirecting capital toward established, profitable firms.",
+     "Mass failures of venture-funded startups have historically produced a wave of tech-sector layoffs concentrated in the same metro hubs where the preceding boom was concentrated.",
+     "Investors burned by a valuation bubble have historically demanded proof of profitability from the next generation of technology IPOs for years afterward."
+    ],
+    "why_it_matters": "Pets.com IPO and collapse (February - November 2000): The company shut down on November 9, 2000, just nine months after its IPO, becoming an emblem of the broader wave of dot-com startups that went public and failed within the same year once capital markets closed to unprofitable internet companies. A sharp repricing of highly speculative technology valuations has historically been followed by a multi-year closure of the IPO market for growth-stage tech companies, redirecting capital toward established, profitable firms.",
+    "linked_playbooks": [
+     {
+      "id": "tech-sector-mass-layoffs",
+      "name": "Large-scale tech industry layoffs",
+      "affected_domains": [
+       "employment",
+       "technology",
+       "capital-markets",
+       "real-estate"
+      ],
+      "why_it_matters": "Elon Musk's mass layoffs at Twitter after his acquisition (November 2022 – April 2023): By January 2023 Twitter's headcount had fallen to roughly 2,300, and by April 2023 fewer than 1,500 active employees remained — an approximately 80% reduction from pre-acquisition levels — while the company also faced worker lawsuits alleging inadequate notice under the WARN Act. A wave of layoffs at one large tech employer has historically been followed within months by similar cuts at competitors, as boards and investors reward visible cost discipline during the same macro conditions."
+     },
+     {
+      "id": "stock-market-flash-crash",
+      "name": "Sudden stock market crash",
+      "affected_domains": [],
+      "why_it_matters": "China stock market circuit-breaker crash (January 2016): The Shanghai Composite fell roughly 7% in a single session on two separate days that week; the panic spread to European and US markets, contributing to one of the worst opening weeks for global stocks on record. A sudden, deep single-day stock decline has historically prompted exchanges to briefly halt trading via circuit breakers, giving markets time to reassess before reopening."
+     },
+     {
+      "id": "y2k-remediation-spending-boom",
+      "name": "Y2K (Millennium Bug) remediation spending boom",
+      "affected_domains": [
+       "technology",
+       "capital-markets",
+       "fiscal-policy"
+      ],
+      "why_it_matters": "Global Y2K ('Millennium Bug') remediation spending (1995 - 2001): International Data Corporation estimated total worldwide Y2K remediation spending at roughly $300 billion (over $560 billion in 2025 dollars), including about $134 billion in US pre-2000 preparation spending plus a further $13 billion fixing residual problems in 2000-2001; because anticipated disruptions largely failed to materialize, IDC separately estimated that as much as $40 billion of US spending may have been unnecessary, fueling debate for years afterward over the remediation effort's cost-effectiveness. A widely publicized, deadline-driven technology risk has historically produced a surge in IT spending concentrated in the years immediately before the deadline, followed by a spending air pocket immediately afterward once the triggering date passes."
+     }
+    ]
+   },
+   "category_context": null,
+   "corroboration": {
+    "tier": "single_source",
+    "source_count": 1,
+    "country_count": 1,
+    "countries": [
+     "South Korea"
+    ],
+    "label": "1 source",
+    "scraped_fallback_sources_added": 0
+   },
+   "sources": [
+    {
+     "title": "Would an AI bust cause a severe global recession?",
+     "source_name": "The Korea Times",
+     "country": "South Korea",
+     "language": "English",
+     "url": "https://www.koreatimes.co.kr/opinion/20261220/would-an-ai-bust-cause-a-severe-global-recession?utm_source=rss",
+     "source_type": "rss",
+     "age_hours": 0.1
+    }
+   ]
+  },
+  {
+   "signal_id": "f472bcccb026ef18",
+   "signal_type": "playbook_single_source",
+   "headline": "Biển người đổ về công viên Biển Đông",
+   "matched_at": "2026-12-20T01:53:32Z",
+   "matched_language": "vi",
+   "aspects": [],
+   "ripple_effect": {
+    "id": "south-china-sea-dispute",
+    "name": "South China Sea territorial and shipping dispute",
+    "affected_domains": [
+     "shipping-transportation",
+     "energy",
+     "diplomacy",
+     "geopolitics",
+     "trade"
+    ],
+    "historical_precedents": [
+     {
+      "period": "2013–2016",
+      "event": "Philippines v. China Permanent Court of Arbitration case",
+      "what_happened": "The Philippines brought a case to the Permanent Court of Arbitration in The Hague in January 2013 challenging China's expansive 'nine-dash line' claim over most of the South China Sea. The tribunal ruled on 12 July 2016 that China's historic-rights claim had no lawful basis under the UN Convention on the Law of the Sea, and that none of the disputed Spratly Islands features qualified as islands generating their own exclusive economic zone.",
+      "market_impact": "China rejected the ruling as null and void and continued its island-building and patrol activities in the disputed waters. The ruling did not resolve the underlying dispute, and multiple claimant states (Vietnam, Malaysia, Brunei, Taiwan) continue to assert overlapping claims to parts of the same waters, through which a large share of global seaborne trade transits."
+     }
+    ],
+    "possibility_chains": [
+     "Escalation of naval or coast guard confrontations in the South China Sea has historically raised shipping insurers' and carriers' attention to route risk in a corridor that carries a very large share of world seaborne trade, given the absence, so far, of a sustained blockade in the disputed waters.",
+     "Legal rulings against a claimant state in international tribunals have historically been rejected by the losing party when core territorial claims are involved, meaning such rulings have tended to shape diplomatic and legal leverage over years rather than immediately resolve the dispute.",
+     "Long-running territorial disputes in contested waters have historically constrained joint oil and gas exploration in the same areas, since companies are typically reluctant to invest amid unresolved sovereignty claims."
+    ],
+    "why_it_matters": "Philippines v. China Permanent Court of Arbitration case (2013–2016): China rejected the ruling as null and void and continued its island-building and patrol activities in the disputed waters. The ruling did not resolve the underlying dispute, and multiple claimant states (Vietnam, Malaysia, Brunei, Taiwan) continue to assert overlapping claims to parts of the same waters, through which a large share of global seaborne trade transits. Escalation of naval or coast guard confrontations in the South China Sea has historically raised shipping insurers' and carriers' attention to route risk in a corridor that carries a very large share of world seaborne trade, given the absence, so far, of a sustained blockade in the disputed waters.",
+    "linked_playbooks": [
+     {
+      "id": "shipping-chokepoint-disruption",
+      "name": "Critical shipping route disruption",
+      "affected_domains": [],
+      "why_it_matters": "Houthi attacks on commercial shipping in the Red Sea (Late 2023 – ongoing): Many major shipping lines rerouted around Africa's Cape of Good Hope, adding roughly 10–14 days to typical Asia–Europe voyages and pushing container freight rates sharply higher on affected routes. Disruption to a major shipping chokepoint has historically forced vessels onto longer alternate routes, raising fuel and time costs that carriers have often passed on as higher freight rates."
+     },
+     {
+      "id": "international-court-ruling-dispute",
+      "name": "International court ruling on a territorial or trade dispute",
+      "affected_domains": [
+       "law-regulation",
+       "diplomacy",
+       "geopolitics",
+       "energy",
+       "trade"
+      ],
+      "why_it_matters": "Philippines v. China South China Sea arbitration (2013–2016): China rejected the ruling outright and continued its activities in the disputed waters, showing that, unlike the Bakassi case where the losing party ultimately complied, an international ruling does not automatically compel compliance from a major power that rejects the tribunal's jurisdiction. International court rulings on territorial or maritime disputes have historically been complied with when the losing government has a political and diplomatic interest in maintaining its standing with the court system, as in the Bakassi case, but have been rejected outright by major powers unwilling to accept binding third-party jurisdiction over sovereignty claims, as in the South China Sea case."
+     },
+     {
+      "id": "taiwan-strait-tension",
+      "name": "Taiwan Strait military and political tension",
+      "affected_domains": [
+       "defense",
+       "shipping-transportation",
+       "technology",
+       "diplomacy",
+       "geopolitics",
+       "manufacturing"
+      ],
+      "why_it_matters": "China's military exercises following U.S. House Speaker Nancy Pelosi's visit to Taiwan (August 2022): Airlines and shipping operators rerouted some flights and vessels around the announced exercise and exclusion zones surrounding Taiwan for the duration of the drills. Periods of heightened Taiwan Strait tension have historically prompted temporary rerouting of commercial shipping and air traffic around announced exercise or exclusion zones, given Taiwan's location on major East Asia air and sea routes."
+     }
+    ]
+   },
+   "category_context": null,
+   "corroboration": {
+    "tier": "single_source",
+    "source_count": 3,
+    "country_count": 3,
+    "countries": [
+     "China",
+     "Indonesia",
+     "Vietnam"
+    ],
+    "label": "3 sources across 3 countries",
+    "scraped_fallback_sources_added": 2
+   },
+   "sources": [
+    {
+     "title": "Biển người đổ về công viên Biển Đông",
+     "source_name": "Tiền Phong",
+     "country": "Vietnam",
+     "language": "Vietnamese",
+     "url": "https://tienphong.vn/bien-nguoi-do-ve-cong-vien-bien-dong-post1904560.tpo",
+     "source_type": "rss",
+     "age_hours": 1.2
+    },
+    {
+     "title": "一年近200艘军舰、数万架次军机，谁在海上“窥伺”？ “在战略互信不足与风险管控机制短板相互叠加下，普通常态互动容易向高风险互动演变。” 据“南海战略态势感知计划”披露数据，2025年共有18个域外国家，累计近两百艘军舰在西太平洋海域活动，域外国家军机超两万架次。",
+     "source_name": "Southern Weekly",
+     "country": "China",
+     "language": "Chinese",
+     "url": "https://www.infzm.com/contents/328196?source=133&source_1=998",
+     "source_type": "scraped_fallback",
+     "age_hours": null
+    },
+    {
+     "title": "Academia Why Beijing must play a long game in South China Sea",
+     "source_name": "The Jakarta Post",
+     "country": "Indonesia",
+     "language": "English",
+     "url": "https://www.thejakartapost.com/opinion/2026/08/12/why-beijing-must-play-a-long-game-in-south-china-sea?utm_source=(direct)&utm_medium=home_latest",
+     "source_type": "scraped_fallback",
+     "age_hours": null
+    }
+   ]
+  },
+  {
+   "signal_id": "835e6ca364d71ba8",
+   "signal_type": "playbook_corroboration",
+   "headline": "Juramento o promesa sujetos a condición",
+   "matched_at": "2026-12-20T01:53:29Z",
+   "matched_language": "es",
+   "aspects": [],
+   "corroboration": {
+    "tier": "playbook_corroboration",
+    "source_count": 2,
+    "country_count": 2,
+    "countries": [
+     "Chile",
+     "Dominican Republic"
+    ],
+    "label": "2 sources across 2 countries",
+    "scraped_fallback_sources_added": 0
+   },
+   "sources": [
+    {
+     "title": "Juramento o promesa sujetos a condición",
+     "source_name": "La Tercera",
+     "country": "Chile",
+     "language": "Spanish",
+     "url": "https://www.latercera.com/opinion/noticia/juramento-o-promesa-sujetos-a-condicion/",
+     "source_type": "rss",
+     "age_hours": 1.2
+    },
+    {
+     "title": "Hollywood comes to Punta Cana: Award-winning Kiki Meléndez to launch production company with private screening and focus group for “La Promesa a los Niños de Cristo”",
+     "source_name": "Dominican Today",
+     "country": "Dominican Republic",
+     "language": "English",
+     "url": "https://dominicantoday.com/hollywood-comes-to-punta-cana-award-winning-kiki-melendez-to-launch-production-company-with-private-screening-and-focus-group-for-la-promesa-a-los-ninos-de-cristo/",
+     "source_type": "rss",
+     "age_hours": 16.1
+    }
+   ],
+   "ripple_effect": {
+    "id": "territorial-debt-crisis",
+    "name": "US territory / sub-sovereign debt restructuring crisis",
+    "affected_domains": [
+     "government-debt",
+     "public-services",
+     "capital-markets",
+     "pensions"
+    ],
+    "historical_precedents": [
+     {
+      "period": "2014–2022",
+      "event": "Puerto Rico's government-debt crisis and PROMESA restructuring",
+      "what_happened": "Puerto Rico's bonds were downgraded to junk status in February 2014, and Governor García Padilla declared the roughly $74 billion in bond debt (plus $49 billion in unfunded pension liabilities) 'not payable' on June 28, 2015; after Puerto Rico missed a $422 million payment on May 1, 2016, Congress passed PROMESA, which President Obama signed June 30, 2016, creating a federal oversight board with authority over the territory's budget and debt restructuring.",
+      "market_impact": "Puerto Rico's poverty rate reached roughly 45% by mid-2017, unemployment hit 12.4% in December 2016, and its sales tax rose to 11% alongside teacher retirement-age increases (47 to 62) and 10% pension cuts under the oversight board's austerity plan; nearly 70% of US municipal bond funds held Puerto Rico exposure, and its general obligation bonds fell to roughly 32 cents on the dollar after Hurricane Maria in 2017 before the territory exited bankruptcy in March 2022."
+     }
+    ],
+    "possibility_chains": [
+     "A US territory's debt crisis has historically been resolved through federal oversight mechanisms different from either a state (which cannot file Chapter 9 the way cities can) or an independent country (which cannot access IMF facilities), creating restructuring rules unique to the territory's ambiguous status.",
+     "Heavy institutional exposure to a single distressed municipal issuer (in this case, via tax-exempt bond funds that concentrated Puerto Rico debt for its tax advantages) has historically transmitted a regional fiscal crisis into national investment portfolios far from the issuer itself.",
+     "Debt-crisis austerity measures layered on top of a shrinking population and tax base have historically been self-reinforcing, since tax increases and service cuts have tended to accelerate the outward migration that shrank the tax base in the first place."
+    ],
+    "why_it_matters": "Puerto Rico's government-debt crisis and PROMESA restructuring (2014–2022): Puerto Rico's poverty rate reached roughly 45% by mid-2017, unemployment hit 12.4% in December 2016, and its sales tax rose to 11% alongside teacher retirement-age increases (47 to 62) and 10% pension cuts under the oversight board's austerity plan; nearly 70% of US municipal bond funds held Puerto Rico exposure, and its general obligation bonds fell to roughly 32 cents on the dollar after Hurricane Maria in 2017 before the territory exited bankruptcy in March 2022. A US territory's debt crisis has historically been resolved through federal oversight mechanisms different from either a state (which cannot file Chapter 9 the way cities can) or an independent country (which cannot access IMF facilities), creating restructuring rules unique to the territory's ambiguous status.",
+    "linked_playbooks": [
+     {
+      "id": "municipal-bankruptcy",
+      "name": "Major municipal or county bankruptcy",
+      "affected_domains": [
+       "government-debt",
+       "public-services",
+       "infrastructure",
+       "pensions"
+      ],
+      "why_it_matters": "Jefferson County, Alabama bankruptcy (November 2011 – December 2013): The county cut its government workforce by more than 700 employees by May 2012, and the bankruptcy court wrote off more than $1.4 billion of the debt before the county emerged from bankruptcy in December 2013. A municipal bankruptcy driven by a shrinking tax base and rising legacy retiree costs has historically forced a choice between deep pension cuts and finding outside funding (such as philanthropic support) to soften them, since the two options are not fiscally separable."
+     },
+     {
+      "id": "fiscal-austerity-program",
+      "name": "Government austerity program (spending cuts and tax rises)",
+      "affected_domains": [
+       "fiscal-policy",
+       "public-services",
+       "government-debt",
+       "social-programs",
+       "politics"
+      ],
+      "why_it_matters": "Canada's 1995 federal budget under Finance Minister Paul Martin (1995): By shrinking the federal transfer, the reform shifted fiscal pressure onto provincial governments, which had to make their own cuts to health and social assistance spending to absorb the reduced federal contribution. Government austerity programs that cut public sector employment have historically taken years to fully play out in local labor markets, as affected workers and the local businesses that served them adjust gradually rather than all at once."
+     },
+     {
+      "id": "sovereign-debt-default",
+      "name": "Sovereign government debt default",
+      "affected_domains": [
+       "government-debt",
+       "currency",
+       "emerging-markets",
+       "banking"
+      ],
+      "why_it_matters": "Sri Lanka's first sovereign default (April 2022): The default followed foreign reserves falling to just $1.9 billion by March 2022, insufficient to cover the country's import and debt-service needs, and led into an IMF rescue program. A sovereign default has historically triggered a sharp loss of access to international capital markets for the defaulting government, often for years, forcing reliance on domestic financing or multilateral lenders in the interim."
+     }
+    ]
+   },
+   "category_context": null
+  },
+  {
+   "signal_id": "b41afb3a8c3aab62",
+   "signal_type": "playbook_single_source",
+   "headline": "민주, 오늘 고위당정협의회…한은이전·정년연장·민생입법 등 논의",
+   "matched_at": "2026-12-20T01:11:28Z",
+   "matched_language": "ko",
+   "aspects": [],
+   "ripple_effect": {
+    "id": "retirement-age-pension-reform",
+    "name": "Retirement age / pension reform and backlash",
+    "affected_domains": [
+     "labor",
+     "politics",
+     "fiscal-policy"
+    ],
+    "historical_precedents": [
+     {
+      "period": "January–June 2023",
+      "event": "France's 2023 pension reform and nationwide strikes",
+      "what_happened": "The French government proposed raising the legal retirement age from 62 to 64 and increasing the required contribution period from 42 to 43 years; over one million people demonstrated nationwide on January 19, 2023, with subsequent protest days drawing anywhere from several hundred thousand to (by union counts) 2–2.5 million people. On March 16, 2023, Prime Minister Élisabeth Borne invoked Article 49.3 of the constitution to force the bill through without a parliamentary vote, triggering further protests and two no-confidence motions that narrowly failed.",
+      "market_impact": "The reform was ultimately enacted despite the sustained opposition, but the government's use of Article 49.3 rather than a parliamentary majority became a lasting point of political controversy, and the episode weighed on President Macron's approval ratings and his coalition's ability to pass subsequent legislation in a parliament where it had already lost its outright majority."
+     }
+    ],
+    "possibility_chains": [
+     "Government proposals to raise the retirement age have historically triggered some of the largest and most sustained street protests of a given political cycle, since the policy directly and visibly affects a large share of the working population's near-term life plans.",
+     "Where a government lacks a legislative majority, forcing a retirement-age or pension reform through by decree or special procedure has historically deepened, rather than resolved, the underlying political conflict, leaving lasting effects on the government's ability to pass unrelated legislation.",
+     "Pension and retirement-age reforms have historically interacted with demographic pressure (a shrinking ratio of working-age contributors to retirees) as the underlying economic justification, even when the political debate has focused primarily on fairness and timing."
+    ],
+    "why_it_matters": "France's 2023 pension reform and nationwide strikes (January–June 2023): The reform was ultimately enacted despite the sustained opposition, but the government's use of Article 49.3 rather than a parliamentary majority became a lasting point of political controversy, and the episode weighed on President Macron's approval ratings and his coalition's ability to pass subsequent legislation in a parliament where it had already lost its outright majority. Government proposals to raise the retirement age have historically triggered some of the largest and most sustained street protests of a given political cycle, since the policy directly and visibly affects a large share of the working population's near-term life plans.",
+    "linked_playbooks": [
+     {
+      "id": "uk-rail-strike-inflation-wave",
+      "name": "Inflation-driven public-sector/transport strike wave",
+      "affected_domains": [
+       "labor",
+       "transportation",
+       "politics",
+       "consumer-spending"
+      ],
+      "why_it_matters": "2022–2024 UK railway strikes (21 June 2022 – November 2024): Strike days cut services to roughly 20% of normal timetabled capacity, and the hospitality sector estimated £1.5 billion in lost trade over the dispute; the UK's Conservative government blocked settlement in England for an extended period even as devolved Scottish and Welsh disputes were resolved by May 2023, with final agreement in England only reached after the 2024 change of government, when workers secured improved pay and the cancellation of proposed ticket-office closures. A period of high inflation eroding real wages has historically produced a wave of strikes across multiple public-facing sectors in the same country within the same one-to-two-year window, rather than an isolated dispute in a single industry."
+     }
+    ]
+   },
+   "category_context": null,
+   "corroboration": {
+    "tier": "single_source",
+    "source_count": 1,
+    "country_count": 1,
+    "countries": [
+     "South Korea"
+    ],
+    "label": "1 source",
+    "scraped_fallback_sources_added": 0
+   },
+   "sources": [
+    {
+     "title": "민주, 오늘 고위당정협의회…한은이전·정년연장·민생입법 등 논의",
+     "source_name": "Dong-A Ilbo",
+     "country": "South Korea",
+     "language": "Korean",
+     "url": "https://www.donga.com/news/Politics/article/all/20261220/135231085/1",
+     "source_type": "rss",
+     "age_hours": 1.9
+    }
+   ]
+  },
+  {
+   "signal_id": "49d0f03a669e4766",
+   "signal_type": "playbook_corroboration",
+   "headline": "قاضٍ برازيلي يخفف أحكام عشرات المدانين بمحاولة انقلاب لدعم بولسونارو",
+   "matched_at": "2026-12-20T01:05:56Z",
    "matched_language": "ar",
    "aspects": [
     {
      "id": "politics.leadership",
      "score": 3.0
+    }
+   ],
+   "corroboration": {
+    "tier": "playbook_corroboration",
+    "source_count": 2,
+    "country_count": 2,
+    "countries": [
+     "Indonesia",
+     "Palestine"
+    ],
+    "label": "2 sources across 2 countries",
+    "scraped_fallback_sources_added": 0
+   },
+   "sources": [
+    {
+     "title": "قاضٍ برازيلي يخفف أحكام عشرات المدانين بمحاولة انقلاب لدعم بولسونارو",
+     "source_name": "Al-Quds",
+     "country": "Palestine",
+     "language": "Arabic",
+     "url": "https://alquds.com/ar/posts/529903-brazil-reduces-sentences-bolsonaro-supporters",
+     "source_type": "rss",
+     "age_hours": 2.0
+    },
+    {
+     "title": "Profil Khatami, Eks Presiden Iran yang Dituduh Berupaya Kudeta karena Singgung Kekuasaan Mojtaba Khamenei",
+     "source_name": "Sindonews",
+     "country": "Indonesia",
+     "language": "Indonesian",
+     "url": "https://international.sindonews.com/read/1785341/43/profil-khatami-eks-presiden-iran-yang-dituduh-berupaya-kudeta-karena-singgung-kekuasaan-mojtaba-khamenei-1797721929",
+     "source_type": "rss",
+     "age_hours": 3.1
     }
    ],
    "ripple_effect": {
@@ -114,128 +517,161 @@
      }
     ]
    },
+   "category_context": null
+  },
+  {
+   "signal_id": "416bc8eeeeb1cb64",
+   "signal_type": "playbook_single_source",
+   "headline": "تحليل اقتصادي | البحرين تستثمر تحولات الفائدة الأميركية لتعزيز جاذبيتها المالية والاستثمارية",
+   "matched_at": "2026-12-20T00:50:23Z",
+   "matched_language": "ar",
+   "aspects": [],
+   "ripple_effect": {
+    "id": "fed-hiking-cycle",
+    "name": "Central bank interest rate hikes",
+    "affected_domains": [],
+    "historical_precedents": [
+     {
+      "period": "2022–2023",
+      "event": "U.S. Federal Reserve's fastest rate-hiking cycle in decades",
+      "what_happened": "The Fed raised its benchmark interest rate from near zero to over 5% in about 16 months, responding to the highest inflation in roughly 40 years.",
+      "market_impact": "The average 30-year U.S. mortgage rate roughly doubled from around 3% to over 7%, home sales slowed sharply, and high-growth technology stocks — more sensitive to rate changes — fell substantially more than the broader market in 2022."
+     },
+     {
+      "period": "1979–1981",
+      "event": "Fed Chair Paul Volcker's rate hikes to break double-digit inflation",
+      "what_happened": "The Fed raised interest rates to nearly 20% to bring runaway inflation under control.",
+      "market_impact": "The policy triggered a deep recession and a sharp rise in unemployment before inflation was brought down over the following years."
+     },
+     {
+      "period": "April and July 2011",
+      "event": "European Central Bank rate hikes under Jean-Claude Trichet",
+      "what_happened": "The ECB raised its benchmark rate twice in 2011 (to 1.25% in April, then 1.5% in July) to fight headline inflation, even as the Eurozone sovereign debt crisis was worsening — Portugal's debt was downgraded to junk the same day as the July hike.",
+      "market_impact": "Peripheral Eurozone bond yields (Italy, Spain, Portugal, Greece) surged in the following months as the debt crisis deepened; the hikes are widely regarded in hindsight as a policy mistake, and the ECB reversed course with cuts in November and December 2011 after Mario Draghi succeeded Trichet as president — a case where a rate-hike decision, unlike the Fed episodes above, is broadly seen as having worsened rather than merely responded to a crisis."
+     }
+    ],
+    "possibility_chains": [
+     "Higher central bank interest rates have historically raised borrowing costs across the economy — mortgages, auto loans, and business credit — with mortgage and housing markets typically among the most sensitive.",
+     "Rate hikes have historically pressured stock valuations, particularly for growth-oriented companies whose profits are expected further in the future, since higher rates reduce the present value of those future earnings.",
+     "Aggressive rate-hiking cycles have historically raised the risk of an economic slowdown or recession, though the size and timing of that effect has varied a great deal across different hiking cycles."
+    ],
+    "why_it_matters": "European Central Bank rate hikes under Jean-Claude Trichet (April and July 2011): Peripheral Eurozone bond yields (Italy, Spain, Portugal, Greece) surged in the following months as the debt crisis deepened; the hikes are widely regarded in hindsight as a policy mistake, and the ECB reversed course with cuts in November and December 2011 after Mario Draghi succeeded Trichet as president — a case where a rate-hike decision, unlike the Fed episodes above, is broadly seen as having worsened rather than merely responded to a crisis. Higher central bank interest rates have historically raised borrowing costs across the economy — mortgages, auto loans, and business credit — with mortgage and housing markets typically among the most sensitive.",
+    "linked_playbooks": []
+   },
    "category_context": null,
    "corroboration": {
     "tier": "single_source",
     "source_count": 1,
     "country_count": 1,
     "countries": [
-     "Yemen"
+     "Bahrain"
     ],
     "label": "1 source",
     "scraped_fallback_sources_added": 0
    },
    "sources": [
     {
-     "title": "وفاة شاب وشقيقتيه إثر انقلاب سيارة بأبين",
-     "source_name": "Al-Ayyam",
-     "country": "Yemen",
+     "title": "تحليل اقتصادي | البحرين تستثمر تحولات الفائدة الأميركية لتعزيز جاذبيتها المالية والاستثمارية",
+     "source_name": "Al Bilad",
+     "country": "Bahrain",
      "language": "Arabic",
-     "url": "https://www.alayyam.info/news/AUY3L2HV-I9FEFD-15A6",
+     "url": "https://www.albiladpress.com/news/2026/6641/finance/1037249.html",
      "source_type": "rss",
-     "age_hours": 0.0
+     "age_hours": 2.2
     }
    ]
   },
   {
-   "signal_id": "3f1ead01466b8425",
+   "signal_id": "a0e6ac8311049bee",
    "signal_type": "playbook_corroboration",
-   "headline": "Iran expands attacks on commercial shipping, threatening higher fuel prices in Belize",
-   "matched_at": "2026-12-19T16:04:09Z",
-   "matched_language": "en",
-   "aspects": [
-    {
-     "id": "business.supply-chains",
-     "score": 3.0
-    }
-   ],
+   "headline": "Cuatro petroleros explotan en el estrecho de Ormuz",
+   "matched_at": "2026-12-20T00:50:15Z",
+   "matched_language": "es",
+   "aspects": [],
    "corroboration": {
     "tier": "playbook_corroboration",
-    "source_count": 19,
-    "country_count": 15,
+    "source_count": 17,
+    "country_count": 12,
     "countries": [
      "Azerbaijan",
-     "Belize",
      "Chad",
+     "Cuba",
      "Egypt",
-     "Honduras",
      "Iran",
      "Iraq",
      "Israel",
-     "Oman",
      "Pakistan",
-     "Palestine",
      "Russia",
-     "Syria",
+     "Saint Kitts and Nevis",
      "Tunisia",
      "Turkey"
     ],
-    "label": "19 sources across 15 countries",
+    "label": "17 sources across 12 countries",
     "scraped_fallback_sources_added": 7
    },
    "sources": [
     {
-     "title": "Iran expands attacks on commercial shipping, threatening higher fuel prices in Belize",
-     "source_name": "Breaking Belize News",
-     "country": "Belize",
-     "language": "English",
-     "url": "https://www.breakingbelizenews.com/2026/12/19/iran-expands-attacks-on-commercial-shipping-threatening-higher-fuel-prices-in-belize/",
+     "title": "Cuatro petroleros explotan en el estrecho de Ormuz",
+     "source_name": "Prensa Latina",
+     "country": "Cuba",
+     "language": "Spanish (also English via plenglish.com)",
+     "url": "https://www.prensa-latina.cu/2026/12/19/cuatro-petroleros-explotan-en-el-estrecho-de-ormuz/",
      "source_type": "rss",
-     "age_hours": 0.3
+     "age_hours": 2.3
     },
     {
-     "title": "إيران تحذر من حرب مع واشنطن.. كيف تبدو قدراتها العسكرية وواقع الطاقة؟",
-     "source_name": "Al-Quds",
-     "country": "Palestine",
-     "language": "Arabic",
-     "url": "https://alquds.com/ar/posts/529782-iran-warns-us-confrontation-gas-recovery",
+     "title": "Иран закрыл Ормузский пролив из-за шторма",
+     "source_name": "Interfax",
+     "country": "Russia",
+     "language": "Russian",
+     "url": "https://www.interfax.ru/world/1137723",
      "source_type": "rss",
-     "age_hours": 0.5
+     "age_hours": 5.7
     },
     {
-     "title": "إغلاق مضيق هرمز حتى صباح الغد",
-     "source_name": "Al Roya",
-     "country": "Oman",
-     "language": "Arabic",
-     "url": "https://alroya.om/post/400347/%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2-%D8%AD%D8%AA%D9%89-%D8%B5%D8%A8%D8%A7%D8%AD-%D8%A7%D9%84%D8%BA%D8%AF",
+     "title": "Iran calls for temporary suspension of shipping in Strait of Hormuz",
+     "source_name": "APA (Azerbaijan Press Agency)",
+     "country": "Azerbaijan",
+     "language": "Azerbaijani/English/Russian",
+     "url": "https://en.apa.az/asia/iran-calls-for-temporary-suspension-of-shipping-in-strait-of-hormuz-543279",
      "source_type": "rss",
-     "age_hours": 0.6
+     "age_hours": 8.0
     },
     {
-     "title": "إيران تغلق مضيق هرمز أمام السفن حتى صباح الغد بسبب الرياح والأمواج",
-     "source_name": "Al-Quds",
-     "country": "Palestine",
-     "language": "Arabic",
-     "url": "https://alquds.com/ar/posts/529773-iran-closes-hormuz-strait-waves",
-     "source_type": "rss",
-     "age_hours": 1.0
-    },
-    {
-     "title": "هرمز تحت وطأة التصعيد.. انفجار ناقلتين وقفزة قياسية في تكاليف التأمين",
-     "source_name": "Al-Mada",
-     "country": "Iraq",
-     "language": "Arabic",
-     "url": "https://almadapaper.net/465714/",
-     "source_type": "rss",
-     "age_hours": 2.0
-    },
-    {
-     "title": "İran'dan kritik karar: Hürmüz Boğazı gemi trafiğine kapatıldı",
-     "source_name": "Yeni Şafak",
+     "title": "Hürmüz Boğazı’nda peş peşe patlama sesleri",
+     "source_name": "Sözcü",
      "country": "Turkey",
-     "language": "Turkish (also EN/AR/FR/RU/UR editions)",
-     "url": "https://www.yenisafak.com/dunya/irandan-kritik-karar-hurmuz-bogazi-gemi-trafigine-kapatildi-4884186",
+     "language": "Turkish",
+     "url": "https://www.sozcu.com.tr/hurmuz-bogazi-nda-pes-pese-patlama-sesleri-p392051",
      "source_type": "rss",
-     "age_hours": 2.2
+     "age_hours": 8.9
     },
     {
-     "title": "بعد رصد 200 هجوم بحري.. إيران تعلن انفجار ناقلتي نفط شرقي مضيق هرمز",
-     "source_name": "Syria TV (Fadaat Media)",
-     "country": "Syria",
-     "language": "Arabic",
-     "url": "https://www.syria.tv/%D8%A8%D8%B9%D8%AF-%D8%B1%D8%B5%D8%AF-200-%D9%87%D8%AC%D9%88%D9%85-%D8%A8%D8%AD%D8%B1%D9%8A-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%86%D8%A7%D9%82%D9%84%D8%AA%D9%8A-%D9%86%D9%81%D8%B7-%D8%B4%D8%B1%D9%82%D9%8A-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2",
+     "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+     "source_name": "WINN Media (WINN FM 98.9)",
+     "country": "Saint Kitts and Nevis",
+     "language": "English",
+     "url": "https://www.winnmediaskn.com/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping/",
      "source_type": "rss",
-     "age_hours": 4.7
+     "age_hours": 8.9
+    },
+    {
+     "title": "إيران تحظر حركة السفن فى مضيق هرمز حتى صباح الغد بسبب ارتفاع الأمواج",
+     "source_name": "Nile News",
+     "country": "Egypt",
+     "language": "Arabic",
+     "url": "https://www.nile.eg/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d8%aa%d8%ad%d8%b8%d8%b1-%d8%ad%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d8%b3%d9%81%d9%86-%d9%81%d9%89-%d9%85%d8%b6%d9%8a%d9%82-%d9%87%d8%b1%d9%85%d8%b2-%d8%ad%d8%aa%d9%89-%d8%b5#utm_source=rss&utm_medium=rss&utm_campaign=%25d8%25a5%25d9%258a%25d8%25b1%25d8%25a7%25d9%2586-%25d8%25aa%25d8%25ad%25d8%25b8%25d8%25b1-%25d8%25ad%25d8%25b1%25d9%2583%25d8%25a9-%25d8%25a7%25d9%2584%25d8%25b3%25d9%2581%25d9%2586-%25d9%2581%25d9%2589-%25d9%2585%25d8%25b6%25d9%258a%25d9%2582-%25d9%2587%25d8%25b1%25d9%2585%25d8%25b2-%25d8%25ad%25d8%25aa%25d9%2589-%25d8%25b5",
+     "source_type": "rss",
+     "age_hours": 9.7
+    },
+    {
+     "title": "İran: Hürmüz Boğazı'nın doğusunda iki petrol tankerinde patlama meydana geldi",
+     "source_name": "Anadolu Agency (AA)",
+     "country": "Turkey",
+     "language": "Turkish/English (multilingual)",
+     "url": "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinin-dogusunda-iki-petrol-tankerinde-patlama-meydana-geldi/4164715",
+     "source_type": "rss",
+     "age_hours": 10.4
     },
     {
      "title": "IRGC: Two 'violating' oil tankers exploded in Hormuz",
@@ -244,7 +680,7 @@
      "language": "English",
      "url": "https://www.azernews.az/region/269527.html",
      "source_type": "rss",
-     "age_hours": 6.2
+     "age_hours": 16.9
     },
     {
      "title": "پاکستان سمیت 8 ممالک کا بحری گزرگاہوں میں آمدورفت محفوظ اور خلیج میں کشیدگی کم کرنے کا مطالبہ",
@@ -253,16 +689,16 @@
      "language": "Urdu",
      "url": "https://www.aaj.tv/news/30531001/germany-8-countries-free-passage-strait-hormuz-bab-al-mandab",
      "source_type": "rss",
-     "age_hours": 8.3
+     "age_hours": 19.0
     },
     {
-     "title": "IRGC: Two more oil tankers hit by explosions in Strait of Hormuz",
-     "source_name": "APA (Azerbaijan Press Agency)",
-     "country": "Azerbaijan",
-     "language": "Azerbaijani/English/Russian",
-     "url": "https://en.apa.az/asia/irgc-two-more-oil-tankers-hit-by-explosions-in-strait-of-hormuz-543196",
+     "title": "Tensions Iran-États-Unis : Téhéran durcit ses conditions et maintient la pression sur le détroit d'Ormuz",
+     "source_name": "Alwihda Info",
+     "country": "Chad",
+     "language": "French",
+     "url": "https://www.alwihdainfo.com/tensions-iran-etats-unis-teheran-durcit-ses-conditions-et-maintient-la-pression-sur-le-detroit-dormuz/",
      "source_type": "rss",
-     "age_hours": 8.5
+     "age_hours": 19.2
     }
    ],
    "ripple_effect": {
@@ -299,6 +735,176 @@
     "linked_playbooks": []
    },
    "category_context": null
+  },
+  {
+   "signal_id": "b7d6e6704eeca0e3",
+   "signal_type": "playbook_corroboration",
+   "headline": "WHO chief pushes for truce in Congo as violence hampers Ebola response",
+   "matched_at": "2026-12-19T23:46:06Z",
+   "matched_language": "en",
+   "aspects": [
+    {
+     "id": "science-health.public-health",
+     "score": 2.0
+    }
+   ],
+   "corroboration": {
+    "tier": "playbook_corroboration",
+    "source_count": 3,
+    "country_count": 3,
+    "countries": [
+     "Canada",
+     "China",
+     "Kazakhstan"
+    ],
+    "label": "3 sources across 3 countries",
+    "scraped_fallback_sources_added": 0
+   },
+   "sources": [
+    {
+     "title": "WHO chief pushes for truce in Congo as violence hampers Ebola response",
+     "source_name": "Global News",
+     "country": "Canada",
+     "language": "English",
+     "url": "https://globalnews.ca/news/12199526/who-congo-ebola-response/",
+     "source_type": "rss",
+     "age_hours": 3.3
+    },
+    {
+     "title": "DR Congo battles deadliest Ebola outbreak in its history",
+     "source_name": "Qazinform (Kazinform)",
+     "country": "Kazakhstan",
+     "language": "Kazakh (multilingual: KZ/RU/EN/others)",
+     "url": "https://qazinform.com/news/dr-congo-battles-deadliest-ebola-outbreak-in-its-history-af3380",
+     "source_type": "rss",
+     "age_hours": 3.6
+    },
+    {
+     "title": "WHO boss again visits Ebola-hit DRC as violence hinders response",
+     "source_name": "South China Morning Post",
+     "country": "China",
+     "language": "English",
+     "url": "https://www.scmp.com/news/world/africa/article/3378726/who-boss-again-visits-ebola-hit-drc-violence-hinders-response",
+     "source_type": "rss",
+     "age_hours": 12.6
+    }
+   ],
+   "ripple_effect": {
+    "id": "disease-outbreak-phe-ic",
+    "name": "Disease outbreak with international health emergency",
+    "affected_domains": [],
+    "historical_precedents": [
+     {
+      "period": "2014–2016",
+      "event": "West Africa Ebola outbreak",
+      "what_happened": "The World Health Organization declared a Public Health Emergency of International Concern as Ebola spread across Guinea, Liberia, and Sierra Leone; several airlines suspended routes to the region and some countries imposed travel restrictions.",
+      "market_impact": "The World Bank estimated the outbreak cost the three hardest-hit countries over $2 billion in lost economic output."
+     },
+     {
+      "period": "2016",
+      "event": "Zika virus outbreak",
+      "what_happened": "The WHO declared a Public Health Emergency as Zika spread across the Americas, linked to birth defects; several countries issued travel advisories affecting tourism, notably ahead of the Rio de Janeiro Olympics.",
+      "market_impact": "Tourism-dependent economies in affected regions reported measurable declines in visitor bookings during the advisory period."
+     }
+    ],
+    "possibility_chains": [
+     "A WHO-declared public health emergency has historically triggered travel advisories and, in some cases, temporary route suspensions by airlines.",
+     "Disease outbreaks with international travel warnings have historically reduced tourism and business travel to the affected region for the duration of the advisory.",
+     "Outbreaks affecting agricultural or manufacturing regions have historically disrupted local labor supply and production.",
+     "Vaccine and treatment developers have historically seen increased investment and expedited regulatory review during major outbreaks."
+    ],
+    "why_it_matters": "Zika virus outbreak (2016): Tourism-dependent economies in affected regions reported measurable declines in visitor bookings during the advisory period. A WHO-declared public health emergency has historically triggered travel advisories and, in some cases, temporary route suspensions by airlines.",
+    "linked_playbooks": []
+   },
+   "category_context": null
+  },
+  {
+   "signal_id": "05855bcf909e2ce7",
+   "signal_type": "playbook_single_source",
+   "headline": "A quiénes impacta de verdad el alza del salario mínimo de 2027",
+   "matched_at": "2026-12-19T20:55:00Z",
+   "matched_language": "es",
+   "aspects": [
+    {
+     "id": "society.labor",
+     "score": 6.0
+    }
+   ],
+   "ripple_effect": {
+    "id": "minimum-wage-policy-shift",
+    "name": "Minimum wage policy shift",
+    "affected_domains": [
+     "employment",
+     "consumer-spending",
+     "inflation",
+     "politics"
+    ],
+    "historical_precedents": [
+     {
+      "period": "2012 (origin) – ongoing",
+      "event": "\"Fight for $15\" movement",
+      "what_happened": "The movement began in November 2012 when over 100 fast-food workers walked off the job in New York City demanding a $15 hourly wage and the right to unionize, at a time when the federal minimum wage had been frozen at $7.25 since 2009; it grew into coordinated multi-city strikes, including an April 2015 day of action across more than 200 cities that organizers called the largest protest by low-wage workers in US history.",
+      "market_impact": "By the mid-2020s seventeen US states plus Washington, D.C. had adopted $15-or-higher minimum wages, with organizers estimating roughly 26 million workers received a combined $151 billion in raises traceable to the movement's pressure on state and local policy."
+     },
+     {
+      "period": "2014–2019",
+      "event": "Seattle becomes the first major US city to adopt a $15 minimum wage",
+      "what_happened": "Seattle's city council, led by councilmember Kshama Sawant, passed an ordinance phasing in a $15 minimum wage starting in 2014, with the wage rising further to $15.45 in 2018 and $16 in 2019 under the city's indexing formula.",
+      "market_impact": "University of Washington and other researchers studying Seattle's rollout found no measurable decline in overall employment as the wage floor rose, making Seattle a frequently cited case study in the broader minimum-wage debate."
+     }
+    ],
+    "possibility_chains": [
+     "A minimum wage increase in one large city or state has historically prompted advocacy campaigns citing it as precedent for similar increases elsewhere, spreading policy change faster than pure economic modeling alone would predict.",
+     "Employers in low-margin, labor-intensive sectors (fast food, retail, hospitality) have historically responded to minimum wage increases through some combination of price increases, reduced hours, and accelerated investment in self-service or automation technology, with the mix varying by study and locality.",
+     "Higher minimum wages have historically raised the wage floor workers use as a reference point in unrelated wage negotiations nearby, a \"lighthouse effect\" observed in several minimum-wage studies."
+    ],
+    "why_it_matters": "Seattle becomes the first major US city to adopt a $15 minimum wage (2014–2019): University of Washington and other researchers studying Seattle's rollout found no measurable decline in overall employment as the wage floor rose, making Seattle a frequently cited case study in the broader minimum-wage debate. A minimum wage increase in one large city or state has historically prompted advocacy campaigns citing it as precedent for similar increases elsewhere, spreading policy change faster than pure economic modeling alone would predict.",
+    "linked_playbooks": [
+     {
+      "id": "gig-economy-worker-classification",
+      "name": "Gig-economy worker classification ruling",
+      "affected_domains": [
+       "employment",
+       "technology",
+       "law-regulation",
+       "consumer-spending"
+      ],
+      "why_it_matters": "California's Proposition 22 and its multi-year court challenge (November 2020 – July 2024): The nearly four-year legal uncertainty over Proposition 22's validity was itself a business risk for Uber, Lyft, DoorDash, and Instacart, which had spent over $200 million campaigning for the measure; its eventual affirmation cemented independent-contractor status for California gig drivers and became a template gig companies pushed for in other US states. A court or ballot-measure ruling on gig-worker classification in one jurisdiction has historically become a reference point cited by both labor advocates and gig companies lobbying for similar outcomes elsewhere, spreading the policy debate beyond the original jurisdiction."
+     },
+     {
+      "id": "great-resignation-labor-shortage",
+      "name": "Broad-based voluntary quits wave / labor shortage",
+      "affected_domains": [
+       "employment",
+       "inflation",
+       "consumer-spending"
+      ],
+      "why_it_matters": "The \"Great Resignation\" in the United States (March 2021 – mid-2023): Employers responded with the fastest wage growth in two decades — 4.5% year-over-year in December 2021 — while hospitality, healthcare, and education faced acute staffing shortages that pushed many businesses to accelerate investment in automation and self-service technology; quits rates did not return to pre-pandemic 2019 norms until mid-2023. A sustained period of unusually high voluntary quits has historically coincided with faster wage growth, as employers compete harder to retain and attract staff in a tight labor market."
+     }
+    ]
+   },
+   "category_context": null,
+   "corroboration": {
+    "tier": "single_source",
+    "source_count": 1,
+    "country_count": 1,
+    "countries": [
+     "Colombia"
+    ],
+    "label": "1 source",
+    "scraped_fallback_sources_added": 0
+   },
+   "sources": [
+    {
+     "title": "A quiénes impacta de verdad el alza del salario mínimo de 2027",
+     "source_name": "La Silla Vacía",
+     "country": "Colombia",
+     "language": "Spanish",
+     "url": "https://www.lasillavacia.com/red-de-expertos/red-social/a-quienes-impacta-de-verdad-el-alza-del-salario-minimo-de-2027/",
+     "source_type": "rss",
+     "age_hours": 6.2
+    }
+   ]
   },
   {
    "signal_id": "6f9a73f3e5d83cc2",
@@ -369,7 +975,7 @@
      "language": "English",
      "url": "https://zambianobserver.com/germany-begins-delivering-thousands-of-hx-2-kamikaze-drones-to-natos-45th-armored-brigade-stationed-in-lithuania-near-russia/",
      "source_type": "rss",
-     "age_hours": 1.1
+     "age_hours": 11.8
     },
     {
      "title": "Adapting to drone warfare: Easier said than done - analysisRead more...",
@@ -460,7 +1066,7 @@
      "language": "Russian",
      "url": "https://24.kz/ru/news/social/813082-meditsinskij-turizm-chem-kazakhstan-privlekaet-inostrantsev",
      "source_type": "rss",
-     "age_hours": 1.4
+     "age_hours": 12.1
     },
     {
      "title": "Medical Tourism Takes Centre Stage at All Africa Medical & Wellness ExpoAugust 2, 2026",
@@ -472,88 +1078,6 @@
      "age_hours": null
     }
    ]
-  },
-  {
-   "signal_id": "e03751b17bd2c09b",
-   "signal_type": "playbook_corroboration",
-   "headline": "International News: International Monetary Fund unlocks $755 million in funding to combat Ebola outbreak in Congo",
-   "matched_at": "2026-12-19T14:42:41Z",
-   "matched_language": "en",
-   "aspects": [
-    {
-     "id": "science-health.public-health",
-     "score": 3.0
-    }
-   ],
-   "corroboration": {
-    "tier": "playbook_corroboration",
-    "source_count": 3,
-    "country_count": 3,
-    "countries": [
-     "Australia",
-     "Belize",
-     "China"
-    ],
-    "label": "3 sources across 3 countries",
-    "scraped_fallback_sources_added": 0
-   },
-   "sources": [
-    {
-     "title": "International News: International Monetary Fund unlocks $755 million in funding to combat Ebola outbreak in Congo",
-     "source_name": "Breaking Belize News",
-     "country": "Belize",
-     "language": "English",
-     "url": "https://www.breakingbelizenews.com/2026/12/19/international-news-international-monetary-fund-unlocks-755-million-in-funding-to-combat-ebola-outbreak-in-congo/",
-     "source_type": "rss",
-     "age_hours": 1.7
-    },
-    {
-     "title": "WHO boss again visits Ebola-hit DRC as violence hinders response",
-     "source_name": "South China Morning Post",
-     "country": "China",
-     "language": "English",
-     "url": "https://www.scmp.com/news/world/africa/article/3378726/who-boss-again-visits-ebola-hit-drc-violence-hinders-response",
-     "source_type": "rss",
-     "age_hours": 1.9
-    },
-    {
-     "title": "WHO chief seeks truce as Ebola outbreak worsens",
-     "source_name": "The West Australian",
-     "country": "Australia",
-     "language": "English",
-     "url": "https://thewest.com.au/news/health/who-chief-seeks-truce-as-ebola-outbreak-worsens-c-23322071",
-     "source_type": "rss",
-     "age_hours": 2.8
-    }
-   ],
-   "ripple_effect": {
-    "id": "disease-outbreak-phe-ic",
-    "name": "Disease outbreak with international health emergency",
-    "affected_domains": [],
-    "historical_precedents": [
-     {
-      "period": "2014–2016",
-      "event": "West Africa Ebola outbreak",
-      "what_happened": "The World Health Organization declared a Public Health Emergency of International Concern as Ebola spread across Guinea, Liberia, and Sierra Leone; several airlines suspended routes to the region and some countries imposed travel restrictions.",
-      "market_impact": "The World Bank estimated the outbreak cost the three hardest-hit countries over $2 billion in lost economic output."
-     },
-     {
-      "period": "2016",
-      "event": "Zika virus outbreak",
-      "what_happened": "The WHO declared a Public Health Emergency as Zika spread across the Americas, linked to birth defects; several countries issued travel advisories affecting tourism, notably ahead of the Rio de Janeiro Olympics.",
-      "market_impact": "Tourism-dependent economies in affected regions reported measurable declines in visitor bookings during the advisory period."
-     }
-    ],
-    "possibility_chains": [
-     "A WHO-declared public health emergency has historically triggered travel advisories and, in some cases, temporary route suspensions by airlines.",
-     "Disease outbreaks with international travel warnings have historically reduced tourism and business travel to the affected region for the duration of the advisory.",
-     "Outbreaks affecting agricultural or manufacturing regions have historically disrupted local labor supply and production.",
-     "Vaccine and treatment developers have historically seen increased investment and expedited regulatory review during major outbreaks."
-    ],
-    "why_it_matters": "Zika virus outbreak (2016): Tourism-dependent economies in affected regions reported measurable declines in visitor bookings during the advisory period. A WHO-declared public health emergency has historically triggered travel advisories and, in some cases, temporary route suspensions by airlines.",
-    "linked_playbooks": []
-   },
-   "category_context": null
   },
   {
    "signal_id": "c9eb1614c52f0008",
@@ -610,162 +1134,17 @@
      "language": "English",
      "url": "https://antigua.news/2026/12/19/anthropic-2tn-micron-oracle-weekly-stocks-december-18-2026",
      "source_type": "rss",
-     "age_hours": 2.4
+     "age_hours": 13.1
     }
    ]
   },
   {
-   "signal_id": "5581d700e3034a26",
-   "signal_type": "playbook_corroboration",
-   "headline": "Hollywood comes to Punta Cana: Award-winning Kiki Meléndez to launch production company with private screening and focus group for “La Promesa a los Niños de Cristo”",
-   "matched_at": "2026-12-19T11:00:16Z",
+   "signal_id": "328d65af4f70675c",
+   "signal_type": "playbook_single_source",
+   "headline": "Novos vægttabspille kommer på markedet i Danmark – høj efterspørgsel ventes",
+   "matched_at": "2026-12-19T10:48:12Z",
    "matched_language": "en",
-   "aspects": [
-    {
-     "id": "technology.space",
-     "score": 3.0
-    }
-   ],
-   "corroboration": {
-    "tier": "playbook_corroboration",
-    "source_count": 2,
-    "country_count": 2,
-    "countries": [
-     "Dominican Republic",
-     "Guatemala"
-    ],
-    "label": "2 sources across 2 countries",
-    "scraped_fallback_sources_added": 0
-   },
-   "sources": [
-    {
-     "title": "Hollywood comes to Punta Cana: Award-winning Kiki Meléndez to launch production company with private screening and focus group for “La Promesa a los Niños de Cristo”",
-     "source_name": "Dominican Today",
-     "country": "Dominican Republic",
-     "language": "English",
-     "url": "https://dominicantoday.com/hollywood-comes-to-punta-cana-award-winning-kiki-melendez-to-launch-production-company-with-private-screening-and-focus-group-for-la-promesa-a-los-ninos-de-cristo/",
-     "source_type": "rss",
-     "age_hours": 5.4
-    },
-    {
-     "title": "Pipoldermos, miedo y censura",
-     "source_name": "República",
-     "country": "Guatemala",
-     "language": "Spanish",
-     "url": "https://republica.com/columna-de-opinion/pipoldermos-miedo-y-censura-20261218900",
-     "source_type": "rss",
-     "age_hours": 25.4
-    }
-   ],
-   "ripple_effect": {
-    "id": "territorial-debt-crisis",
-    "name": "US territory / sub-sovereign debt restructuring crisis",
-    "affected_domains": [
-     "government-debt",
-     "public-services",
-     "capital-markets",
-     "pensions"
-    ],
-    "historical_precedents": [
-     {
-      "period": "2014–2022",
-      "event": "Puerto Rico's government-debt crisis and PROMESA restructuring",
-      "what_happened": "Puerto Rico's bonds were downgraded to junk status in February 2014, and Governor García Padilla declared the roughly $74 billion in bond debt (plus $49 billion in unfunded pension liabilities) 'not payable' on June 28, 2015; after Puerto Rico missed a $422 million payment on May 1, 2016, Congress passed PROMESA, which President Obama signed June 30, 2016, creating a federal oversight board with authority over the territory's budget and debt restructuring.",
-      "market_impact": "Puerto Rico's poverty rate reached roughly 45% by mid-2017, unemployment hit 12.4% in December 2016, and its sales tax rose to 11% alongside teacher retirement-age increases (47 to 62) and 10% pension cuts under the oversight board's austerity plan; nearly 70% of US municipal bond funds held Puerto Rico exposure, and its general obligation bonds fell to roughly 32 cents on the dollar after Hurricane Maria in 2017 before the territory exited bankruptcy in March 2022."
-     }
-    ],
-    "possibility_chains": [
-     "A US territory's debt crisis has historically been resolved through federal oversight mechanisms different from either a state (which cannot file Chapter 9 the way cities can) or an independent country (which cannot access IMF facilities), creating restructuring rules unique to the territory's ambiguous status.",
-     "Heavy institutional exposure to a single distressed municipal issuer (in this case, via tax-exempt bond funds that concentrated Puerto Rico debt for its tax advantages) has historically transmitted a regional fiscal crisis into national investment portfolios far from the issuer itself.",
-     "Debt-crisis austerity measures layered on top of a shrinking population and tax base have historically been self-reinforcing, since tax increases and service cuts have tended to accelerate the outward migration that shrank the tax base in the first place."
-    ],
-    "why_it_matters": "Puerto Rico's government-debt crisis and PROMESA restructuring (2014–2022): Puerto Rico's poverty rate reached roughly 45% by mid-2017, unemployment hit 12.4% in December 2016, and its sales tax rose to 11% alongside teacher retirement-age increases (47 to 62) and 10% pension cuts under the oversight board's austerity plan; nearly 70% of US municipal bond funds held Puerto Rico exposure, and its general obligation bonds fell to roughly 32 cents on the dollar after Hurricane Maria in 2017 before the territory exited bankruptcy in March 2022. A US territory's debt crisis has historically been resolved through federal oversight mechanisms different from either a state (which cannot file Chapter 9 the way cities can) or an independent country (which cannot access IMF facilities), creating restructuring rules unique to the territory's ambiguous status.",
-    "linked_playbooks": [
-     {
-      "id": "municipal-bankruptcy",
-      "name": "Major municipal or county bankruptcy",
-      "affected_domains": [
-       "government-debt",
-       "public-services",
-       "infrastructure",
-       "pensions"
-      ],
-      "why_it_matters": "Jefferson County, Alabama bankruptcy (November 2011 – December 2013): The county cut its government workforce by more than 700 employees by May 2012, and the bankruptcy court wrote off more than $1.4 billion of the debt before the county emerged from bankruptcy in December 2013. A municipal bankruptcy driven by a shrinking tax base and rising legacy retiree costs has historically forced a choice between deep pension cuts and finding outside funding (such as philanthropic support) to soften them, since the two options are not fiscally separable."
-     },
-     {
-      "id": "fiscal-austerity-program",
-      "name": "Government austerity program (spending cuts and tax rises)",
-      "affected_domains": [
-       "fiscal-policy",
-       "public-services",
-       "government-debt",
-       "social-programs",
-       "politics"
-      ],
-      "why_it_matters": "Canada's 1995 federal budget under Finance Minister Paul Martin (1995): By shrinking the federal transfer, the reform shifted fiscal pressure onto provincial governments, which had to make their own cuts to health and social assistance spending to absorb the reduced federal contribution. Government austerity programs that cut public sector employment have historically taken years to fully play out in local labor markets, as affected workers and the local businesses that served them adjust gradually rather than all at once."
-     },
-     {
-      "id": "sovereign-debt-default",
-      "name": "Sovereign government debt default",
-      "affected_domains": [
-       "government-debt",
-       "currency",
-       "emerging-markets",
-       "banking"
-      ],
-      "why_it_matters": "Sri Lanka's first sovereign default (April 2022): The default followed foreign reserves falling to just $1.9 billion by March 2022, insufficient to cover the country's import and debt-service needs, and led into an IMF rescue program. A sovereign default has historically triggered a sharp loss of access to international capital markets for the defaulting government, often for years, forcing reliance on domestic financing or multilateral lenders in the interim."
-     }
-    ]
-   },
-   "category_context": null
-  },
-  {
-   "signal_id": "4d4d28caccdae90f",
-   "signal_type": "playbook_corroboration",
-   "headline": "위고비·러닝 열풍에 헬스장 폐업은 시간문제?…실제 상황 어떤지 보니",
-   "matched_at": "2026-12-19T10:53:01Z",
-   "matched_language": "ko",
    "aspects": [],
-   "corroboration": {
-    "tier": "playbook_corroboration",
-    "source_count": 3,
-    "country_count": 2,
-    "countries": [
-     "Denmark",
-     "South Korea"
-    ],
-    "label": "3 sources across 2 countries",
-    "scraped_fallback_sources_added": 1
-   },
-   "sources": [
-    {
-     "title": "위고비·러닝 열풍에 헬스장 폐업은 시간문제?…실제 상황 어떤지 보니",
-     "source_name": "Maeil Business Newspaper (Maeil Kyungjae)",
-     "country": "South Korea",
-     "language": "Korean",
-     "url": "https://www.mk.co.kr/news/economy/12238427",
-     "source_type": "rss",
-     "age_hours": 5.5
-    },
-    {
-     "title": "Novos vægttabspille kommer på markedet i Danmark – høj efterspørgsel ventes",
-     "source_name": "Børsen (Dagbladet Børsen)",
-     "country": "Denmark",
-     "language": "Danish",
-     "url": "https://borsen.dk/nyheder/generelt/novos-vaegttabspille-kommer-pa-markedet-i-danmark-hoj-eftersporgsel-ventes",
-     "source_type": "rss",
-     "age_hours": 5.6
-    },
-    {
-     "title": "Amerikansk gigant udfordrer Novo Nordisk i Danmark med 'dybt problematisk' kampagne",
-     "source_name": "DR (Danmarks Radio)",
-     "country": "Denmark",
-     "language": "Danish",
-     "url": "https://www.dr.dk/nyheder/penge/ny-kampagne-fra-novo-rival-faar-kritik-de-vil-bare-saelge-vaegttabsmedicin",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    }
-   ],
    "ripple_effect": {
     "id": "glp1-obesity-drug-market-shift",
     "name": "GLP-1 obesity/diabetes drugs reshaping healthcare cost and pharma markets",
@@ -817,140 +1196,33 @@
      }
     ]
    },
-   "category_context": null
-  },
-  {
-   "signal_id": "f68eb3553c719502",
-   "signal_type": "playbook_single_source",
-   "headline": "Tensions Iran-États-Unis : Téhéran durcit ses conditions et maintient la pression sur le détroit d'Ormuz",
-   "matched_at": "2026-12-19T07:50:50Z",
-   "matched_language": "fr",
-   "aspects": [
-    {
-     "id": "geopolitics.diplomacy",
-     "score": 2.0
-    }
-   ],
-   "ripple_effect": {
-    "id": "hormuz-gulf-oil-shock",
-    "name": "Persian Gulf oil supply shock",
-    "affected_domains": [],
-    "historical_precedents": [
-     {
-      "period": "1984–1988",
-      "event": "Iran–Iraq \"Tanker War\"",
-      "what_happened": "Iran and Iraq attacked oil tankers transiting the Persian Gulf and Strait of Hormuz, and Iran repeatedly threatened to close the strait.",
-      "market_impact": "Shipping insurance war-risk premiums in the Gulf rose sharply, and the U.S. Navy began escorting reflagged Kuwaiti tankers in 1987 to keep the strait open."
-     },
-     {
-      "period": "September 2019",
-      "event": "Drone and missile attack on Saudi Aramco's Abqaiq and Khurais facilities",
-      "what_happened": "The attack (which Saudi Arabia and the U.S. blamed on Iran, a claim Iran denied) temporarily knocked out roughly half of Saudi Arabia's oil output, about 5% of global supply.",
-      "market_impact": "Brent crude jumped about 15% in a single day — the largest one-day oil price increase since the 1990–91 Gulf War."
-     },
-     {
-      "period": "1990–1991",
-      "event": "Gulf War (Iraqi invasion of Kuwait)",
-      "what_happened": "Iraq's invasion of Kuwait removed a large share of Gulf oil exports from the market and raised fears of a wider regional war.",
-      "market_impact": "Oil prices roughly doubled in the months following the invasion before falling back once the war ended and supply concerns eased."
-     }
-    ],
-    "possibility_chains": [
-     "Roughly a fifth of the world's oil is estimated to pass through the Strait of Hormuz, so a sustained blockage or major disruption there has historically driven crude oil prices sharply higher.",
-     "Because ammonia-based fertilizer production is natural-gas intensive, and natural gas prices often move together with oil, a prolonged energy price spike has historically fed through into higher fertilizer costs over the following months.",
-     "Fertilizer is a major input cost in food production, so energy shocks of this kind have historically been followed — often with a lag — by higher food prices.",
-     "Shipping insurers have historically raised war-risk premiums for vessels transiting the Gulf during periods of heightened tension, adding to the landed cost of oil and other cargo."
-    ],
-    "why_it_matters": "Gulf War (Iraqi invasion of Kuwait) (1990–1991): Oil prices roughly doubled in the months following the invasion before falling back once the war ended and supply concerns eased. Roughly a fifth of the world's oil is estimated to pass through the Strait of Hormuz, so a sustained blockage or major disruption there has historically driven crude oil prices sharply higher.",
-    "linked_playbooks": []
-   },
    "category_context": null,
    "corroboration": {
     "tier": "single_source",
-    "source_count": 8,
-    "country_count": 7,
+    "source_count": 2,
+    "country_count": 1,
     "countries": [
-     "Chad",
-     "Egypt",
-     "Iran",
-     "Iraq",
-     "Israel",
-     "Russia",
-     "Tunisia"
+     "Denmark"
     ],
-    "label": "8 sources across 7 countries",
-    "scraped_fallback_sources_added": 7
+    "label": "2 sources",
+    "scraped_fallback_sources_added": 1
    },
    "sources": [
     {
-     "title": "Tensions Iran-États-Unis : Téhéran durcit ses conditions et maintient la pression sur le détroit d'Ormuz",
-     "source_name": "Alwihda Info",
-     "country": "Chad",
-     "language": "French",
-     "url": "https://www.alwihdainfo.com/tensions-iran-etats-unis-teheran-durcit-ses-conditions-et-maintient-la-pression-sur-le-detroit-dormuz/",
+     "title": "Novos vægttabspille kommer på markedet i Danmark – høj efterspørgsel ventes",
+     "source_name": "Børsen (Dagbladet Børsen)",
+     "country": "Denmark",
+     "language": "Danish",
+     "url": "https://borsen.dk/nyheder/generelt/novos-vaegttabspille-kommer-pa-markedet-i-danmark-hoj-eftersporgsel-ventes",
      "source_type": "rss",
-     "age_hours": 8.5
+     "age_hours": 16.3
     },
     {
-     "title": "عاجل.. 6 سفن فقط عبرت مضيق هرمز خلال يوم مع تلاشي آمال التوصل لاتفاق سلام",
-     "source_name": "Al-Dostor",
-     "country": "Egypt",
-     "language": "Arabic",
-     "url": "https://www.dostor.org/5664668",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    },
-    {
-     "title": "أمين المجلس الأعلى للأمن القومي: لن يفتح مضيق هرمز ما لم تقبل الولايات المتحدة شروط إيران",
-     "source_name": "Jawhara FM",
-     "country": "Tunisia",
-     "language": "Arabic/French",
-     "url": "https://www.jawharafm.net/ar/article/أمين-المجلس-الأعلى-للأمن-القومي-لن-يفتح-مضيق-هرمز-ما-لم-تقبل-الولايات-المتحدة-شروط-إيران/106/297518",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    },
-    {
-     "title": "Iran is not Venezuela: Hormuz Strait and limits of US power",
-     "source_name": "Tehran Times",
-     "country": "Iran",
-     "language": "English",
-     "url": "https://www.tehrantimes.com/news/529008/Iran-is-not-Venezuela-Hormuz-Strait-and-limits-of-US-power",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    },
-    {
-     "title": "Trump:'I’m the last person to trust Iran, they’ve lied constantly'President Trump rejects assertions he trusts Iran, claims total US control of Strait of Hormuz.",
-     "source_name": "Arutz Sheva (Israel National News)",
-     "country": "Israel",
-     "language": "Hebrew/English",
-     "url": "https://www.israelnationalnews.com/news/431583",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    },
-    {
-     "title": "Oil Prices Extend Rally as Strait of Hormuz Reopening Hopes Fade",
-     "source_name": "Kurdistan24",
-     "country": "Iraq",
-     "language": "Kurdish/English",
-     "url": "https://www.kurdistan24.net/en/story/931751/oil-prices-extend-rally-as-strait-of-hormuz-reopening-hopes-fade",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    },
-    {
-     "title": "Trump claims US has ‘total control’ of the Strait of Hormuz, warning Iran it could be ‘blown away’ if it acts",
-     "source_name": "i24NEWS",
-     "country": "Israel",
-     "language": "English/French/Arabic",
-     "url": "https://www.i24news.tv/en/news/israel/defense/artc-i-don-t-trust-iran-they-lied-constantly-we-have-total-control-over-the-strait-trump-declares-live-blog",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    },
-    {
-     "title": "Strait of Hormuz developments",
-     "source_name": "TASS",
-     "country": "Russia",
-     "language": "English (Russian version at tass.ru)",
-     "url": "https://tass.com/situation-around-the-strait-of-hormuz",
+     "title": "Amerikansk gigant udfordrer Novo Nordisk i Danmark med 'dybt problematisk' kampagne",
+     "source_name": "DR (Danmarks Radio)",
+     "country": "Denmark",
+     "language": "Danish",
+     "url": "https://www.dr.dk/nyheder/penge/ny-kampagne-fra-novo-rival-faar-kritik-de-vil-bare-saelge-vaegttabsmedicin",
      "source_type": "scraped_fallback",
      "age_hours": null
     }
@@ -1033,68 +1305,7 @@
      "language": "Russian (English at meduza.io/en)",
      "url": "https://meduza.io/news/2026/12/19/ukrainskie-bespilotniki-atakovali-rostov-na-donu-povrezhdeny-mnogoetazhnye-doma",
      "source_type": "rss",
-     "age_hours": 9.2
-    }
-   ]
-  },
-  {
-   "signal_id": "a9025a68d81d4c41",
-   "signal_type": "playbook_single_source",
-   "headline": "Middle East war: US tightens sanctions on Iran as Houthis target Saudi energy facilities",
-   "matched_at": "2026-12-19T03:37:20Z",
-   "matched_language": "en",
-   "aspects": [
-    {
-     "id": "geopolitics.conflicts",
-     "score": 3.0
-    }
-   ],
-   "ripple_effect": {
-    "id": "major-economy-sanctions",
-    "name": "Sanctions imposed on a major economy",
-    "affected_domains": [],
-    "historical_precedents": [
-     {
-      "period": "2022",
-      "event": "Western sanctions on Russia following its invasion of Ukraine",
-      "what_happened": "The U.S., EU, and allies imposed sweeping sanctions on Russia's financial system, energy exports, and access to Western technology, and froze a large share of Russia's foreign-currency reserves.",
-      "market_impact": "European natural gas prices spiked to record highs as Russian pipeline gas supply to Europe fell sharply over the following year, and European governments spent heavily to secure alternative energy supplies and shield consumers from higher bills."
-     },
-     {
-      "period": "2010s",
-      "event": "International sanctions on Iran over its nuclear program",
-      "what_happened": "A series of U.S. and international sanctions restricted Iran's ability to sell oil and access the global banking system.",
-      "market_impact": "Iranian oil exports fell sharply, though global oil prices were also affected by supply from other producers filling the gap; Iran's own currency and economy experienced significant strain during the most restrictive sanctions periods."
-     }
-    ],
-    "possibility_chains": [
-     "Sanctions targeting a major energy or commodity exporter have historically tightened global supply of that commodity, which has often (though not always, depending on how much other producers can offset the loss) pushed prices higher.",
-     "Sanctioned countries have historically sought alternative trading partners and payment systems over time, a process that has typically reduced — but not eliminated — the sanctions' economic impact the longer they remain in place.",
-     "Countries or companies that depended heavily on trade with the sanctioned economy have historically faced their own adjustment costs, not just the sanctioned party."
-    ],
-    "why_it_matters": "International sanctions on Iran over its nuclear program (2010s): Iranian oil exports fell sharply, though global oil prices were also affected by supply from other producers filling the gap; Iran's own currency and economy experienced significant strain during the most restrictive sanctions periods. Sanctions targeting a major energy or commodity exporter have historically tightened global supply of that commodity, which has often (though not always, depending on how much other producers can offset the loss) pushed prices higher.",
-    "linked_playbooks": []
-   },
-   "category_context": null,
-   "corroboration": {
-    "tier": "single_source",
-    "source_count": 1,
-    "country_count": 1,
-    "countries": [
-     "United Arab Emirates"
-    ],
-    "label": "1 source",
-    "scraped_fallback_sources_added": 0
-   },
-   "sources": [
-    {
-     "title": "Middle East war: US tightens sanctions on Iran as Houthis target Saudi energy facilities",
-     "source_name": "Gulf News",
-     "country": "United Arab Emirates",
-     "language": "English",
-     "url": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300",
-     "source_type": "rss",
-     "age_hours": 12.8
+     "age_hours": 19.9
     }
    ]
   },
@@ -1187,7 +1398,7 @@
      "language": "English",
      "url": "https://lovefm.com/oas-will-need-new-mandate-to-continue-role-after-icj-ruling/",
      "source_type": "rss",
-     "age_hours": 13.2
+     "age_hours": 23.9
     }
    ]
   },
@@ -1280,409 +1491,7 @@
      "language": "English",
      "url": "https://lovefm.com/belize-and-guatemala-to-meet-in-washington-to-prepare-for-icj-ruling/",
      "source_type": "rss",
-     "age_hours": 13.4
-    }
-   ]
-  },
-  {
-   "signal_id": "de58148a4331c6be",
-   "signal_type": "playbook_single_source",
-   "headline": "Ministros de ocho países piden impedir escalada en el Golfo y abrir el estrecho de Ormuz",
-   "matched_at": "2026-12-19T01:05:32Z",
-   "matched_language": "es",
-   "aspects": [],
-   "ripple_effect": {
-    "id": "hormuz-gulf-oil-shock",
-    "name": "Persian Gulf oil supply shock",
-    "affected_domains": [],
-    "historical_precedents": [
-     {
-      "period": "1984–1988",
-      "event": "Iran–Iraq \"Tanker War\"",
-      "what_happened": "Iran and Iraq attacked oil tankers transiting the Persian Gulf and Strait of Hormuz, and Iran repeatedly threatened to close the strait.",
-      "market_impact": "Shipping insurance war-risk premiums in the Gulf rose sharply, and the U.S. Navy began escorting reflagged Kuwaiti tankers in 1987 to keep the strait open."
-     },
-     {
-      "period": "September 2019",
-      "event": "Drone and missile attack on Saudi Aramco's Abqaiq and Khurais facilities",
-      "what_happened": "The attack (which Saudi Arabia and the U.S. blamed on Iran, a claim Iran denied) temporarily knocked out roughly half of Saudi Arabia's oil output, about 5% of global supply.",
-      "market_impact": "Brent crude jumped about 15% in a single day — the largest one-day oil price increase since the 1990–91 Gulf War."
-     },
-     {
-      "period": "1990–1991",
-      "event": "Gulf War (Iraqi invasion of Kuwait)",
-      "what_happened": "Iraq's invasion of Kuwait removed a large share of Gulf oil exports from the market and raised fears of a wider regional war.",
-      "market_impact": "Oil prices roughly doubled in the months following the invasion before falling back once the war ended and supply concerns eased."
-     }
-    ],
-    "possibility_chains": [
-     "Roughly a fifth of the world's oil is estimated to pass through the Strait of Hormuz, so a sustained blockage or major disruption there has historically driven crude oil prices sharply higher.",
-     "Because ammonia-based fertilizer production is natural-gas intensive, and natural gas prices often move together with oil, a prolonged energy price spike has historically fed through into higher fertilizer costs over the following months.",
-     "Fertilizer is a major input cost in food production, so energy shocks of this kind have historically been followed — often with a lag — by higher food prices.",
-     "Shipping insurers have historically raised war-risk premiums for vessels transiting the Gulf during periods of heightened tension, adding to the landed cost of oil and other cargo."
-    ],
-    "why_it_matters": "Gulf War (Iraqi invasion of Kuwait) (1990–1991): Oil prices roughly doubled in the months following the invasion before falling back once the war ended and supply concerns eased. Roughly a fifth of the world's oil is estimated to pass through the Strait of Hormuz, so a sustained blockage or major disruption there has historically driven crude oil prices sharply higher.",
-    "linked_playbooks": []
-   },
-   "category_context": null,
-   "corroboration": {
-    "tier": "single_source",
-    "source_count": 8,
-    "country_count": 7,
-    "countries": [
-     "Egypt",
-     "Honduras",
-     "Iran",
-     "Iraq",
-     "Israel",
-     "Russia",
-     "Tunisia"
-    ],
-    "label": "8 sources across 7 countries",
-    "scraped_fallback_sources_added": 7
-   },
-   "sources": [
-    {
-     "title": "Ministros de ocho países piden impedir escalada en el Golfo y abrir el estrecho de Ormuz",
-     "source_name": "Hondudiario",
-     "country": "Honduras",
-     "language": "Spanish",
-     "url": "https://www.hondudiario.com/2026/12/18/ministros-de-ocho-paises-piden-impedir-escalada-en-el-golfo-y-abrir-el-estrecho-de-ormuz/",
-     "source_type": "rss",
-     "age_hours": 15.3
-    },
-    {
-     "title": "عاجل.. 6 سفن فقط عبرت مضيق هرمز خلال يوم مع تلاشي آمال التوصل لاتفاق سلام",
-     "source_name": "Al-Dostor",
-     "country": "Egypt",
-     "language": "Arabic",
-     "url": "https://www.dostor.org/5664668",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    },
-    {
-     "title": "أمين المجلس الأعلى للأمن القومي: لن يفتح مضيق هرمز ما لم تقبل الولايات المتحدة شروط إيران",
-     "source_name": "Jawhara FM",
-     "country": "Tunisia",
-     "language": "Arabic/French",
-     "url": "https://www.jawharafm.net/ar/article/أمين-المجلس-الأعلى-للأمن-القومي-لن-يفتح-مضيق-هرمز-ما-لم-تقبل-الولايات-المتحدة-شروط-إيران/106/297518",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    },
-    {
-     "title": "Iran is not Venezuela: Hormuz Strait and limits of US power",
-     "source_name": "Tehran Times",
-     "country": "Iran",
-     "language": "English",
-     "url": "https://www.tehrantimes.com/news/529008/Iran-is-not-Venezuela-Hormuz-Strait-and-limits-of-US-power",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    },
-    {
-     "title": "Trump:'I’m the last person to trust Iran, they’ve lied constantly'President Trump rejects assertions he trusts Iran, claims total US control of Strait of Hormuz.",
-     "source_name": "Arutz Sheva (Israel National News)",
-     "country": "Israel",
-     "language": "Hebrew/English",
-     "url": "https://www.israelnationalnews.com/news/431583",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    },
-    {
-     "title": "Oil Prices Extend Rally as Strait of Hormuz Reopening Hopes Fade",
-     "source_name": "Kurdistan24",
-     "country": "Iraq",
-     "language": "Kurdish/English",
-     "url": "https://www.kurdistan24.net/en/story/931751/oil-prices-extend-rally-as-strait-of-hormuz-reopening-hopes-fade",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    },
-    {
-     "title": "Trump claims US has ‘total control’ of the Strait of Hormuz, warning Iran it could be ‘blown away’ if it acts",
-     "source_name": "i24NEWS",
-     "country": "Israel",
-     "language": "English/French/Arabic",
-     "url": "https://www.i24news.tv/en/news/israel/defense/artc-i-don-t-trust-iran-they-lied-constantly-we-have-total-control-over-the-strait-trump-declares-live-blog",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    },
-    {
-     "title": "Strait of Hormuz developments",
-     "source_name": "TASS",
-     "country": "Russia",
-     "language": "English (Russian version at tass.ru)",
-     "url": "https://tass.com/situation-around-the-strait-of-hormuz",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    }
-   ]
-  },
-  {
-   "signal_id": "d5927ac8d3108693",
-   "signal_type": "playbook_single_source",
-   "headline": "Trade continuity amid ME conflict: MoC proposes alternative maritime, feeder corridors",
-   "matched_at": "2026-12-18T22:55:42Z",
-   "matched_language": "en",
-   "aspects": [
-    {
-     "id": "geopolitics.conflicts",
-     "score": 3.0
-    }
-   ],
-   "ripple_effect": {
-    "id": "hormuz-gulf-oil-shock",
-    "name": "Persian Gulf oil supply shock",
-    "affected_domains": [],
-    "historical_precedents": [
-     {
-      "period": "1984–1988",
-      "event": "Iran–Iraq \"Tanker War\"",
-      "what_happened": "Iran and Iraq attacked oil tankers transiting the Persian Gulf and Strait of Hormuz, and Iran repeatedly threatened to close the strait.",
-      "market_impact": "Shipping insurance war-risk premiums in the Gulf rose sharply, and the U.S. Navy began escorting reflagged Kuwaiti tankers in 1987 to keep the strait open."
-     },
-     {
-      "period": "September 2019",
-      "event": "Drone and missile attack on Saudi Aramco's Abqaiq and Khurais facilities",
-      "what_happened": "The attack (which Saudi Arabia and the U.S. blamed on Iran, a claim Iran denied) temporarily knocked out roughly half of Saudi Arabia's oil output, about 5% of global supply.",
-      "market_impact": "Brent crude jumped about 15% in a single day — the largest one-day oil price increase since the 1990–91 Gulf War."
-     },
-     {
-      "period": "1990–1991",
-      "event": "Gulf War (Iraqi invasion of Kuwait)",
-      "what_happened": "Iraq's invasion of Kuwait removed a large share of Gulf oil exports from the market and raised fears of a wider regional war.",
-      "market_impact": "Oil prices roughly doubled in the months following the invasion before falling back once the war ended and supply concerns eased."
-     }
-    ],
-    "possibility_chains": [
-     "Roughly a fifth of the world's oil is estimated to pass through the Strait of Hormuz, so a sustained blockage or major disruption there has historically driven crude oil prices sharply higher.",
-     "Because ammonia-based fertilizer production is natural-gas intensive, and natural gas prices often move together with oil, a prolonged energy price spike has historically fed through into higher fertilizer costs over the following months.",
-     "Fertilizer is a major input cost in food production, so energy shocks of this kind have historically been followed — often with a lag — by higher food prices.",
-     "Shipping insurers have historically raised war-risk premiums for vessels transiting the Gulf during periods of heightened tension, adding to the landed cost of oil and other cargo."
-    ],
-    "why_it_matters": "Gulf War (Iraqi invasion of Kuwait) (1990–1991): Oil prices roughly doubled in the months following the invasion before falling back once the war ended and supply concerns eased. Roughly a fifth of the world's oil is estimated to pass through the Strait of Hormuz, so a sustained blockage or major disruption there has historically driven crude oil prices sharply higher.",
-    "linked_playbooks": []
-   },
-   "category_context": null,
-   "corroboration": {
-    "tier": "single_source",
-    "source_count": 8,
-    "country_count": 7,
-    "countries": [
-     "Egypt",
-     "Iran",
-     "Iraq",
-     "Israel",
-     "Pakistan",
-     "Russia",
-     "Tunisia"
-    ],
-    "label": "8 sources across 7 countries",
-    "scraped_fallback_sources_added": 7
-   },
-   "sources": [
-    {
-     "title": "Trade continuity amid ME conflict: MoC proposes alternative maritime, feeder corridors",
-     "source_name": "Business Recorder",
-     "country": "Pakistan",
-     "language": "English",
-     "url": "https://www.brecorder.com/news/40454355/trade-continuity-amid-me-conflict-moc-proposes-alternative-maritime-feeder-corridors",
-     "source_type": "rss",
-     "age_hours": 17.4
-    },
-    {
-     "title": "عاجل.. 6 سفن فقط عبرت مضيق هرمز خلال يوم مع تلاشي آمال التوصل لاتفاق سلام",
-     "source_name": "Al-Dostor",
-     "country": "Egypt",
-     "language": "Arabic",
-     "url": "https://www.dostor.org/5664668",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    },
-    {
-     "title": "أمين المجلس الأعلى للأمن القومي: لن يفتح مضيق هرمز ما لم تقبل الولايات المتحدة شروط إيران",
-     "source_name": "Jawhara FM",
-     "country": "Tunisia",
-     "language": "Arabic/French",
-     "url": "https://www.jawharafm.net/ar/article/أمين-المجلس-الأعلى-للأمن-القومي-لن-يفتح-مضيق-هرمز-ما-لم-تقبل-الولايات-المتحدة-شروط-إيران/106/297518",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    },
-    {
-     "title": "Iran is not Venezuela: Hormuz Strait and limits of US power",
-     "source_name": "Tehran Times",
-     "country": "Iran",
-     "language": "English",
-     "url": "https://www.tehrantimes.com/news/529008/Iran-is-not-Venezuela-Hormuz-Strait-and-limits-of-US-power",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    },
-    {
-     "title": "Trump:'I’m the last person to trust Iran, they’ve lied constantly'President Trump rejects assertions he trusts Iran, claims total US control of Strait of Hormuz.",
-     "source_name": "Arutz Sheva (Israel National News)",
-     "country": "Israel",
-     "language": "Hebrew/English",
-     "url": "https://www.israelnationalnews.com/news/431583",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    },
-    {
-     "title": "Oil Prices Extend Rally as Strait of Hormuz Reopening Hopes Fade",
-     "source_name": "Kurdistan24",
-     "country": "Iraq",
-     "language": "Kurdish/English",
-     "url": "https://www.kurdistan24.net/en/story/931751/oil-prices-extend-rally-as-strait-of-hormuz-reopening-hopes-fade",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    },
-    {
-     "title": "Trump claims US has ‘total control’ of the Strait of Hormuz, warning Iran it could be ‘blown away’ if it acts",
-     "source_name": "i24NEWS",
-     "country": "Israel",
-     "language": "English/French/Arabic",
-     "url": "https://www.i24news.tv/en/news/israel/defense/artc-i-don-t-trust-iran-they-lied-constantly-we-have-total-control-over-the-strait-trump-declares-live-blog",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    },
-    {
-     "title": "Strait of Hormuz developments",
-     "source_name": "TASS",
-     "country": "Russia",
-     "language": "English (Russian version at tass.ru)",
-     "url": "https://tass.com/situation-around-the-strait-of-hormuz",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    }
-   ]
-  },
-  {
-   "signal_id": "12b4b9dbb68ca199",
-   "signal_type": "playbook_single_source",
-   "headline": "El Japó accelera el seu rearmament davant l’amenaça de la Xina, Rússia i Corea del Nord",
-   "matched_at": "2026-12-18T18:02:51Z",
-   "matched_language": "en",
-   "aspects": [],
-   "ripple_effect": {
-    "id": "defense-spending-rearmament-surge",
-    "name": "National rearmament / defense spending surge",
-    "affected_domains": [
-     "defense",
-     "fiscal-policy",
-     "manufacturing",
-     "geopolitics"
-    ],
-    "historical_precedents": [
-     {
-      "period": "February 2022 – 2024",
-      "event": "Germany's 'Zeitenwende' defense policy shift",
-      "what_happened": "In a speech to the Bundestag on 27 February 2022, three days after Russia's invasion of Ukraine, Chancellor Olaf Scholz announced a one-time €100 billion special fund to modernize Germany's armed forces and committed Germany to spending over 2% of GDP on defense, a NATO membership guideline Germany had not previously met. By 2024, Germany had reached NATO's 2%-of-GDP defense spending target.",
-      "market_impact": "The announcement marked a historic reversal of Germany's post-WWII restraint on military spending and was followed by German defense contractors reporting substantially higher order backlogs in subsequent years."
-     }
-    ],
-    "possibility_chains": [
-     "A major security shock in a region has historically prompted neighboring or allied countries to announce sizable defense spending increases in the following weeks, even though actually building and delivering new military hardware has typically taken years.",
-     "Sustained higher defense spending commitments have historically boosted revenue and order backlogs for domestic and allied defense contractors, with the effect showing up in company earnings over subsequent quarters and years.",
-     "Countries that historically kept defense spending below alliance guidelines have, following a major rearmament announcement, faced years of budget and industrial-capacity planning to translate the announced spending into delivered equipment."
-    ],
-    "why_it_matters": "Germany's 'Zeitenwende' defense policy shift (February 2022 – 2024): The announcement marked a historic reversal of Germany's post-WWII restraint on military spending and was followed by German defense contractors reporting substantially higher order backlogs in subsequent years. A major security shock in a region has historically prompted neighboring or allied countries to announce sizable defense spending increases in the following weeks, even though actually building and delivering new military hardware has typically taken years.",
-    "linked_playbooks": [
-     {
-      "id": "nato-alliance-expansion",
-      "name": "NATO alliance expansion / enlargement",
-      "affected_domains": [
-       "defense",
-       "diplomacy",
-       "geopolitics"
-      ],
-      "why_it_matters": "Finland and Sweden's accession following Russia's invasion of Ukraine (2022–2024): Russia's Defense Ministry said Finland's accession significantly increased the risk of a wider conflict in Europe and doubled the length of NATO's border with Russia, while President Putin publicly dismissed the accessions as posing no direct threat to Russia; both new members proceeded with defense-spending commitments tied to NATO membership. NATO enlargement that extends the alliance's border with Russia has historically drawn public objections from Moscow, though the accessions themselves have not, to date, triggered direct military confrontation between Russia and the alliance."
-     },
-     {
-      "id": "arms-control-treaty-collapse",
-      "name": "Major arms control treaty withdrawal or collapse",
-      "affected_domains": [
-       "defense",
-       "diplomacy",
-       "geopolitics",
-       "law-regulation"
-      ],
-      "why_it_matters": "Intermediate-Range Nuclear Forces (INF) Treaty signing and collapse (1987–2019): Both the U.S. and Russia became free to develop and deploy previously-banned intermediate-range missile systems; Russia subsequently advanced hypersonic and Kalibr missile programs, and the collapse renewed debate over the future of New START, the last remaining major U.S.-Russia arms control agreement. The collapse of a major arms control treaty has historically prompted both sides to resume or accelerate development of previously-restricted weapons systems, a process that has typically unfolded over years given weapons-development timelines."
-     }
-    ]
-   },
-   "category_context": null,
-   "corroboration": {
-    "tier": "single_source",
-    "source_count": 1,
-    "country_count": 1,
-    "countries": [
-     "Andorra"
-    ],
-    "label": "1 source",
-    "scraped_fallback_sources_added": 0
-   },
-   "sources": [
-    {
-     "title": "El Japó accelera el seu rearmament davant l’amenaça de la Xina, Rússia i Corea del Nord",
-     "source_name": "La Veu Lliure",
-     "country": "Andorra",
-     "language": "Catalan",
-     "url": "https://laveulliure.ad/ca/article/el-japo-accelera-el-seu-rearmament-davant-lamenaca-de-la-xina-russia-i-corea-del-nord",
-     "source_type": "rss",
-     "age_hours": 22.3
-    }
-   ]
-  },
-  {
-   "signal_id": "cfd0b456e87f6770",
-   "signal_type": "playbook_single_source",
-   "headline": "RDC/ Minas de cobalto usado em baterias expõem moradores a radiação superior à de Fukushima e Chernobyl",
-   "matched_at": "2026-12-18T15:50:28Z",
-   "matched_language": "pt",
-   "aspects": [],
-   "ripple_effect": {
-    "id": "manufacturing-hub-natural-disaster",
-    "name": "Natural disaster hitting a manufacturing hub",
-    "affected_domains": [],
-    "historical_precedents": [
-     {
-      "period": "March 2011",
-      "event": "Japan's Tōhoku earthquake, tsunami, and Fukushima nuclear disaster",
-      "what_happened": "The disaster killed thousands of people and forced widespread factory shutdowns across Japan, which was and remains a major supplier of automotive parts and specialized electronic components.",
-      "market_impact": "Global automakers, including outside Japan, had to slow or halt production for weeks due to parts shortages, and some categories of electronic components saw temporary global shortages and price increases."
-     },
-     {
-      "period": "July–November 2011",
-      "event": "Thailand floods",
-      "what_happened": "Months of monsoon flooding submerged major industrial estates north of Bangkok that housed a large share of the world's hard-disk-drive manufacturing along with numerous automotive-parts factories, forcing an extended shutdown of dozens of plants.",
-      "market_impact": "Global hard-drive prices roughly doubled for several months due to the shortage, and several Japanese automakers had to cut production at plants worldwide because of parts sourced from the flooded factories."
-     }
-    ],
-    "possibility_chains": [
-     "A natural disaster affecting a region that supplies a specialized, hard-to-substitute component has historically caused production disruptions for manufacturers worldwide, not just locally, given how concentrated some supply chains are geographically.",
-     "Disruptions of this kind have historically prompted affected companies to review and diversify their supplier base over the following months and years, though meaningful diversification has typically taken longer than the disruption itself.",
-     "Recovery timelines have historically depended heavily on how specialized and geographically concentrated the affected manufacturing capacity was — highly specialized hubs (e.g. certain semiconductor fabrication) have taken longer to recover than more easily relocated production."
-    ],
-    "why_it_matters": "Thailand floods (July–November 2011): Global hard-drive prices roughly doubled for several months due to the shortage, and several Japanese automakers had to cut production at plants worldwide because of parts sourced from the flooded factories. A natural disaster affecting a region that supplies a specialized, hard-to-substitute component has historically caused production disruptions for manufacturers worldwide, not just locally, given how concentrated some supply chains are geographically.",
-    "linked_playbooks": []
-   },
-   "category_context": null,
-   "corroboration": {
-    "tier": "single_source",
-    "source_count": 1,
-    "country_count": 1,
-    "countries": [
-     "Guinea-Bissau"
-    ],
-    "label": "1 source",
-    "scraped_fallback_sources_added": 0
-   },
-   "sources": [
-    {
-     "title": "RDC/ Minas de cobalto usado em baterias expõem moradores a radiação superior à de Fukushima e Chernobyl",
-     "source_name": "Agência de Notícias da Guiné (ANG)",
-     "country": "Guinea-Bissau",
-     "language": "Portuguese",
-     "url": "https://ang.gw/rdc-minas-de-cobalto-usado-em-baterias-expoem-moradores-a-radiacao-superior-a-de-fukushima-e-chernobyl/",
-     "source_type": "rss",
-     "age_hours": 24.5
+     "age_hours": 24.1
     }
    ]
   }
