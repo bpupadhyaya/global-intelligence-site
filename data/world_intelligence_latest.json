@@ -1,58 +1,490 @@
 {
  "schema_version": "1.0.0",
- "generated_at": "2026-12-24T18:10:21Z",
+ "generated_at": "2026-12-25T04:04:45Z",
  "note": "World Intelligence signals: multilingual aspect + ripple-effect playbook matching (with one-hop linked_playbooks chains) and cross-source corroboration, run against every country-outlet feed discovered in data/country_feeds.json, PLUS scraped_headlines_fallback.json headline scrapes for feed-less outlets (source_type 'scraped_fallback' vs 'rss' -- scraped items can only ADD corroboration to a signal an RSS item already established as real, never create one on their own, since scraped headlines have no reliable publish timestamp). Zero-cost, zero-LLM, keyword-matching + curated playbook data only. NOT yet wired into data/briefing.json / the live Briefing tab — a standalone, additive dataset for now.",
  "stats": {
   "outlets_total_with_feed": 1149,
-  "outlets_ok": 1005,
-  "outlets_failed": 144,
-  "fresh_items": 11787,
-  "items_matched_aspect": 1865,
-  "items_matched_ripple_playbook": 34,
-  "items_with_linked_playbook_chain": 19,
+  "outlets_ok": 1015,
+  "outlets_failed": 134,
+  "fresh_items": 11487,
+  "items_matched_aspect": 1810,
+  "items_matched_ripple_playbook": 35,
+  "items_with_linked_playbook_chain": 16,
   "corroboration_clusters_total": 48,
   "corroboration_clusters_playbook": 7,
   "corroboration_clusters_topic_momentum": 41,
   "signals_total": 17,
   "matched_language_distribution": {
-   "en": 6750,
-   "es": 1279,
-   "fr": 1213,
-   "ar": 636,
-   "ru": 481,
-   "de": 340,
+   "en": 6614,
+   "es": 1192,
+   "fr": 1166,
+   "ar": 618,
+   "ru": 506,
+   "de": 325,
    "id": 240,
    "tr": 195,
-   "pt": 162,
+   "pt": 153,
    "vi": 150,
-   "zh": 81,
-   "it": 67,
+   "zh": 79,
+   "it": 59,
    "ko": 50,
-   "bn": 49,
+   "bn": 50,
    "ur": 47,
    "hi": 25,
-   "sw": 12,
-   "ja": 10
+   "ja": 10,
+   "sw": 8
   },
-  "fetch_elapsed_seconds": 47.4,
-  "total_elapsed_seconds": 126.2,
+  "fetch_elapsed_seconds": 45.6,
+  "total_elapsed_seconds": 126.8,
   "outlets_total_scraped_fallback": 567,
   "outlets_total_combined": 1716,
   "scraped_fallback_items_loaded": 7389,
   "scraped_fallback_items_matched": 1420,
-  "outlets_scraped_fallback_contributing": 12
+  "outlets_scraped_fallback_contributing": 13
  },
  "signals": [
   {
-   "signal_id": "3cf7c5c0e2c9429b",
+   "signal_id": "0c6c214528f2b19d",
+   "signal_type": "playbook_corroboration",
+   "headline": "رغم التوترات الجيوسياسية واضطراب مضيق هرمز.. قطاع الطاقة العالمي يضيف 1.3 مليون وظيفة جديدة، والكهرباء تقود النمو",
+   "matched_at": "2026-12-25T04:00:00Z",
+   "matched_language": "ar",
+   "aspects": [],
+   "corroboration": {
+    "tier": "playbook_corroboration",
+    "source_count": 14,
+    "country_count": 11,
+    "countries": [
+     "Azerbaijan",
+     "Egypt",
+     "El Salvador",
+     "Iran",
+     "Iraq",
+     "Israel",
+     "Pakistan",
+     "Palestine",
+     "Russia",
+     "Syria",
+     "Tunisia"
+    ],
+    "label": "14 sources across 11 countries",
+    "scraped_fallback_sources_added": 7
+   },
+   "sources": [
+    {
+     "title": "رغم التوترات الجيوسياسية واضطراب مضيق هرمز.. قطاع الطاقة العالمي يضيف 1.3 مليون وظيفة جديدة، والكهرباء تقود النمو",
+     "source_name": "Sada El Balad",
+     "country": "Egypt",
+     "language": "Arabic",
+     "url": "https://www.elbalad.news/7230961",
+     "source_type": "rss",
+     "age_hours": 0.1
+    },
+    {
+     "title": "تصعيد في مضيق هرمز يهدد أمن الملاحة ويثير مخاوف إقليمية",
+     "source_name": "Al-Quds",
+     "country": "Palestine",
+     "language": "Arabic",
+     "url": "https://alquds.com/ar/posts/532295-us-iran-hormuz-strait-tensions",
+     "source_type": "rss",
+     "age_hours": 2.5
+    },
+    {
+     "title": "UKMTO reports another tanker attack in Strait of Hormuz",
+     "source_name": "APA (Azerbaijan Press Agency)",
+     "country": "Azerbaijan",
+     "language": "Azerbaijani/English/Russian",
+     "url": "https://en.apa.az/asia/ukmto-reports-another-tanker-attack-in-strait-of-hormuz-544341",
+     "source_type": "rss",
+     "age_hours": 9.3
+    },
+    {
+     "title": "فرانس اور ایرانی صدور کا رابطہ؛ دھمکیوں اور پابندیوں کے ماحول میں مذاکرات ممکن نہیں: مسعود پزشکیان",
+     "source_name": "Aaj News",
+     "country": "Pakistan",
+     "language": "Urdu",
+     "url": "https://www.aaj.tv/news/30531841/pezeshkian-no-talks-threats-sanctions-france-iran-contact",
+     "source_type": "rss",
+     "age_hours": 12.2
+    },
+    {
+     "title": "تصعيد بحري قبالة عُمان.. ضحايا في هجمات وغموض يلف طبيعة الاستهداف",
+     "source_name": "Al-Watan",
+     "country": "Syria",
+     "language": "Arabic",
+     "url": "https://alwatan.sy/%d8%aa%d8%b5%d8%b9%d9%8a%d8%af-%d8%a8%d8%ad%d8%b1%d9%8a-%d9%82%d8%a8%d8%a7%d9%84%d8%a9-%d8%b9%d9%8f%d9%85%d8%a7%d9%86-%d8%b6%d8%ad%d8%a7%d9%8a%d8%a7-%d9%81%d9%8a-%d9%87%d8%ac%d9%85%d8%a7%d8%aa/",
+     "source_type": "rss",
+     "age_hours": 15.4
+    },
+    {
+     "title": "Irán informa que tres buques cisterna chocaron con minas cerca de Ormuz",
+     "source_name": "Diario Co Latino",
+     "country": "El Salvador",
+     "language": "Spanish",
+     "url": "https://www.diariocolatino.com/iran-informa-que-tres-buques-cisterna-chocaron-con-minas-cerca-de-ormuz/",
+     "source_type": "rss",
+     "age_hours": 18.1
+    },
+    {
+     "title": "تصعيد في هرمز.. استهداف ناقلات نفط ومسيرة أميركية وسط تهديدات ترامب لطهران",
+     "source_name": "Palestine News Network (PNN)",
+     "country": "Palestine",
+     "language": "Arabic (also English)",
+     "url": "https://pnn.ps/news/731767",
+     "source_type": "rss",
+     "age_hours": 19.6
+    },
+    {
+     "title": "عاجل.. 6 سفن فقط عبرت مضيق هرمز خلال يوم مع تلاشي آمال التوصل لاتفاق سلام",
+     "source_name": "Al-Dostor",
+     "country": "Egypt",
+     "language": "Arabic",
+     "url": "https://www.dostor.org/5664668",
+     "source_type": "scraped_fallback",
+     "age_hours": null
+    },
+    {
+     "title": "أمين المجلس الأعلى للأمن القومي: لن يفتح مضيق هرمز ما لم تقبل الولايات المتحدة شروط إيران",
+     "source_name": "Jawhara FM",
+     "country": "Tunisia",
+     "language": "Arabic/French",
+     "url": "https://www.jawharafm.net/ar/article/أمين-المجلس-الأعلى-للأمن-القومي-لن-يفتح-مضيق-هرمز-ما-لم-تقبل-الولايات-المتحدة-شروط-إيران/106/297518",
+     "source_type": "scraped_fallback",
+     "age_hours": null
+    },
+    {
+     "title": "Iran is not Venezuela: Hormuz Strait and limits of US power",
+     "source_name": "Tehran Times",
+     "country": "Iran",
+     "language": "English",
+     "url": "https://www.tehrantimes.com/news/529008/Iran-is-not-Venezuela-Hormuz-Strait-and-limits-of-US-power",
+     "source_type": "scraped_fallback",
+     "age_hours": null
+    }
+   ],
+   "ripple_effect": {
+    "id": "hormuz-gulf-oil-shock",
+    "name": "Persian Gulf oil supply shock",
+    "affected_domains": [],
+    "historical_precedents": [
+     {
+      "period": "1984–1988",
+      "event": "Iran–Iraq \"Tanker War\"",
+      "what_happened": "Iran and Iraq attacked oil tankers transiting the Persian Gulf and Strait of Hormuz, and Iran repeatedly threatened to close the strait.",
+      "market_impact": "Shipping insurance war-risk premiums in the Gulf rose sharply, and the U.S. Navy began escorting reflagged Kuwaiti tankers in 1987 to keep the strait open."
+     },
+     {
+      "period": "September 2019",
+      "event": "Drone and missile attack on Saudi Aramco's Abqaiq and Khurais facilities",
+      "what_happened": "The attack (which Saudi Arabia and the U.S. blamed on Iran, a claim Iran denied) temporarily knocked out roughly half of Saudi Arabia's oil output, about 5% of global supply.",
+      "market_impact": "Brent crude jumped about 15% in a single day — the largest one-day oil price increase since the 1990–91 Gulf War."
+     },
+     {
+      "period": "1990–1991",
+      "event": "Gulf War (Iraqi invasion of Kuwait)",
+      "what_happened": "Iraq's invasion of Kuwait removed a large share of Gulf oil exports from the market and raised fears of a wider regional war.",
+      "market_impact": "Oil prices roughly doubled in the months following the invasion before falling back once the war ended and supply concerns eased."
+     }
+    ],
+    "possibility_chains": [
+     "Roughly a fifth of the world's oil is estimated to pass through the Strait of Hormuz, so a sustained blockage or major disruption there has historically driven crude oil prices sharply higher.",
+     "Because ammonia-based fertilizer production is natural-gas intensive, and natural gas prices often move together with oil, a prolonged energy price spike has historically fed through into higher fertilizer costs over the following months.",
+     "Fertilizer is a major input cost in food production, so energy shocks of this kind have historically been followed — often with a lag — by higher food prices.",
+     "Shipping insurers have historically raised war-risk premiums for vessels transiting the Gulf during periods of heightened tension, adding to the landed cost of oil and other cargo."
+    ],
+    "why_it_matters": "Gulf War (Iraqi invasion of Kuwait) (1990–1991): Oil prices roughly doubled in the months following the invasion before falling back once the war ended and supply concerns eased. Roughly a fifth of the world's oil is estimated to pass through the Strait of Hormuz, so a sustained blockage or major disruption there has historically driven crude oil prices sharply higher.",
+    "linked_playbooks": []
+   },
+   "category_context": null
+  },
+  {
+   "signal_id": "aad62fcd229b1eeb",
    "signal_type": "playbook_single_source",
-   "headline": "Öğrenci ve tedavi vizesine 3 günlük mesai",
-   "matched_at": "2026-12-24T18:06:22Z",
-   "matched_language": "tr",
+   "headline": "Four Malaysians rescued by China Coast Guard after yacht breaks down in South China Sea",
+   "matched_at": "2026-12-25T02:18:00Z",
+   "matched_language": "en",
+   "aspects": [],
+   "ripple_effect": {
+    "id": "south-china-sea-dispute",
+    "name": "South China Sea territorial and shipping dispute",
+    "affected_domains": [
+     "shipping-transportation",
+     "energy",
+     "diplomacy",
+     "geopolitics",
+     "trade"
+    ],
+    "historical_precedents": [
+     {
+      "period": "2013–2016",
+      "event": "Philippines v. China Permanent Court of Arbitration case",
+      "what_happened": "The Philippines brought a case to the Permanent Court of Arbitration in The Hague in January 2013 challenging China's expansive 'nine-dash line' claim over most of the South China Sea. The tribunal ruled on 12 July 2016 that China's historic-rights claim had no lawful basis under the UN Convention on the Law of the Sea, and that none of the disputed Spratly Islands features qualified as islands generating their own exclusive economic zone.",
+      "market_impact": "China rejected the ruling as null and void and continued its island-building and patrol activities in the disputed waters. The ruling did not resolve the underlying dispute, and multiple claimant states (Vietnam, Malaysia, Brunei, Taiwan) continue to assert overlapping claims to parts of the same waters, through which a large share of global seaborne trade transits."
+     }
+    ],
+    "possibility_chains": [
+     "Escalation of naval or coast guard confrontations in the South China Sea has historically raised shipping insurers' and carriers' attention to route risk in a corridor that carries a very large share of world seaborne trade, given the absence, so far, of a sustained blockade in the disputed waters.",
+     "Legal rulings against a claimant state in international tribunals have historically been rejected by the losing party when core territorial claims are involved, meaning such rulings have tended to shape diplomatic and legal leverage over years rather than immediately resolve the dispute.",
+     "Long-running territorial disputes in contested waters have historically constrained joint oil and gas exploration in the same areas, since companies are typically reluctant to invest amid unresolved sovereignty claims."
+    ],
+    "why_it_matters": "Philippines v. China Permanent Court of Arbitration case (2013–2016): China rejected the ruling as null and void and continued its island-building and patrol activities in the disputed waters. The ruling did not resolve the underlying dispute, and multiple claimant states (Vietnam, Malaysia, Brunei, Taiwan) continue to assert overlapping claims to parts of the same waters, through which a large share of global seaborne trade transits. Escalation of naval or coast guard confrontations in the South China Sea has historically raised shipping insurers' and carriers' attention to route risk in a corridor that carries a very large share of world seaborne trade, given the absence, so far, of a sustained blockade in the disputed waters.",
+    "linked_playbooks": [
+     {
+      "id": "shipping-chokepoint-disruption",
+      "name": "Critical shipping route disruption",
+      "affected_domains": [],
+      "why_it_matters": "Houthi attacks on commercial shipping in the Red Sea (Late 2023 – ongoing): Many major shipping lines rerouted around Africa's Cape of Good Hope, adding roughly 10–14 days to typical Asia–Europe voyages and pushing container freight rates sharply higher on affected routes. Disruption to a major shipping chokepoint has historically forced vessels onto longer alternate routes, raising fuel and time costs that carriers have often passed on as higher freight rates."
+     },
+     {
+      "id": "international-court-ruling-dispute",
+      "name": "International court ruling on a territorial or trade dispute",
+      "affected_domains": [
+       "law-regulation",
+       "diplomacy",
+       "geopolitics",
+       "energy",
+       "trade"
+      ],
+      "why_it_matters": "Philippines v. China South China Sea arbitration (2013–2016): China rejected the ruling outright and continued its activities in the disputed waters, showing that, unlike the Bakassi case where the losing party ultimately complied, an international ruling does not automatically compel compliance from a major power that rejects the tribunal's jurisdiction. International court rulings on territorial or maritime disputes have historically been complied with when the losing government has a political and diplomatic interest in maintaining its standing with the court system, as in the Bakassi case, but have been rejected outright by major powers unwilling to accept binding third-party jurisdiction over sovereignty claims, as in the South China Sea case."
+     },
+     {
+      "id": "taiwan-strait-tension",
+      "name": "Taiwan Strait military and political tension",
+      "affected_domains": [
+       "defense",
+       "shipping-transportation",
+       "technology",
+       "diplomacy",
+       "geopolitics",
+       "manufacturing"
+      ],
+      "why_it_matters": "China's military exercises following U.S. House Speaker Nancy Pelosi's visit to Taiwan (August 2022): Airlines and shipping operators rerouted some flights and vessels around the announced exercise and exclusion zones surrounding Taiwan for the duration of the drills. Periods of heightened Taiwan Strait tension have historically prompted temporary rerouting of commercial shipping and air traffic around announced exercise or exclusion zones, given Taiwan's location on major East Asia air and sea routes."
+     }
+    ]
+   },
+   "category_context": null,
+   "corroboration": {
+    "tier": "single_source",
+    "source_count": 3,
+    "country_count": 3,
+    "countries": [
+     "China",
+     "Indonesia",
+     "Malaysia"
+    ],
+    "label": "3 sources across 3 countries",
+    "scraped_fallback_sources_added": 2
+   },
+   "sources": [
+    {
+     "title": "Four Malaysians rescued by China Coast Guard after yacht breaks down in South China Sea",
+     "source_name": "The Vibes",
+     "country": "Malaysia",
+     "language": "English",
+     "url": "https://www.thevibes.com/articles/world/131167/four-malaysians-rescued-by-china-coast-guard-after-yacht-breaks-down-in-south-china-sea",
+     "source_type": "rss",
+     "age_hours": 1.8
+    },
+    {
+     "title": "一年近200艘军舰、数万架次军机，谁在海上“窥伺”？ “在战略互信不足与风险管控机制短板相互叠加下，普通常态互动容易向高风险互动演变。” 据“南海战略态势感知计划”披露数据，2025年共有18个域外国家，累计近两百艘军舰在西太平洋海域活动，域外国家军机超两万架次。",
+     "source_name": "Southern Weekly",
+     "country": "China",
+     "language": "Chinese",
+     "url": "https://www.infzm.com/contents/328196?source=133&source_1=998",
+     "source_type": "scraped_fallback",
+     "age_hours": null
+    },
+    {
+     "title": "Academia Why Beijing must play a long game in South China Sea",
+     "source_name": "The Jakarta Post",
+     "country": "Indonesia",
+     "language": "English",
+     "url": "https://www.thejakartapost.com/opinion/2026/08/12/why-beijing-must-play-a-long-game-in-south-china-sea?utm_source=(direct)&utm_medium=home_latest",
+     "source_type": "scraped_fallback",
+     "age_hours": null
+    }
+   ]
+  },
+  {
+   "signal_id": "eb501ba57603c159",
+   "signal_type": "playbook_corroboration",
+   "headline": "Perang Dagang Ditunda! AS dan China Sepakat Perpanjang Gencatan Senjata 6 Bulan",
+   "matched_at": "2026-12-25T02:10:37Z",
+   "matched_language": "id",
    "aspects": [
     {
-     "id": "science-health.medicine",
+     "id": "geopolitics.conflicts",
+     "score": 6.0
+    },
+    {
+     "id": "economy.trade",
      "score": 3.0
+    },
+    {
+     "id": "geopolitics.defense",
+     "score": 3.0
+    }
+   ],
+   "corroboration": {
+    "tier": "playbook_corroboration",
+    "source_count": 7,
+    "country_count": 6,
+    "countries": [
+     "Brazil",
+     "Indonesia",
+     "Pakistan",
+     "Singapore",
+     "Switzerland",
+     "United States"
+    ],
+    "label": "7 sources across 6 countries",
+    "scraped_fallback_sources_added": 1
+   },
+   "sources": [
+    {
+     "title": "Perang Dagang Ditunda! AS dan China Sepakat Perpanjang Gencatan Senjata 6 Bulan",
+     "source_name": "Sindonews",
+     "country": "Indonesia",
+     "language": "Indonesian",
+     "url": "https://ekbis.sindonews.com/read/1787131/33/perang-dagang-ditunda-as-dan-china-sepakat-perpanjang-gencatan-senjata-6-bulan-1798164769",
+     "source_type": "rss",
+     "age_hours": 1.9
+    },
+    {
+     "title": "Trump says he'll sign bill to tighten AI chip export restrictions",
+     "source_name": "CBS News",
+     "country": "United States",
+     "language": "English",
+     "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-to-tighten-ai-chip-export-restrictions/",
+     "source_type": "rss",
+     "age_hours": 3.1
+    },
+    {
+     "title": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
+     "source_name": "The New York Times",
+     "country": "United States",
+     "language": "English",
+     "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
+     "source_type": "rss",
+     "age_hours": 4.5
+    },
+    {
+     "title": "Retrospectiva 2026: guerras e tarifaço marcaram cenário internacional",
+     "source_name": "TV Brasil (EBC)",
+     "country": "Brazil",
+     "language": "Portuguese",
+     "url": "https://tvbrasil.ebc.com.br/reporter-brasil/2026/12/retrospectiva-2026-guerras-e-tarifaco-marcaram-cenario-internacional",
+     "source_type": "rss",
+     "age_hours": 5.0
+    },
+    {
+     "title": "Malgré le durcissement des exportations de puces adopté par le Congrès, Washington et Pékin prolongent une trêve commerciale fragilisée",
+     "source_name": "Le Temps",
+     "country": "Switzerland",
+     "language": "French",
+     "url": "https://www.letemps.ch/economie/malgre-le-durcissement-des-exportations-de-puces-adopte-par-le-congres-washington-et-pekin-prolongent-une-treve-commerciale-fragilisee",
+     "source_type": "rss",
+     "age_hours": 11.0
+    },
+    {
+     "title": "امریکا اور چین تجارتی جنگ بندی میں مزید چھ ماہ کی توسیع",
+     "source_name": "Aaj News",
+     "country": "Pakistan",
+     "language": "Urdu",
+     "url": "https://www.aaj.tv/news/30531741/",
+     "source_type": "rss",
+     "age_hours": 23.9
+    },
+    {
+     "title": "Southeast Asia remains 'a clear priority' despite concerns over Trump tariffs: US envoy to ASEAN",
+     "source_name": "CNA (Channel NewsAsia)",
+     "country": "Singapore",
+     "language": "English",
+     "url": "https://www.channelnewsasia.com/world/us-ambassador-asean-southeast-asia-tariffs-south-china-sea-myanmar-6311526",
+     "source_type": "scraped_fallback",
+     "age_hours": null
+    }
+   ],
+   "ripple_effect": {
+    "id": "major-tariff-trade-war",
+    "name": "Major tariff escalation / trade war",
+    "affected_domains": [],
+    "historical_precedents": [
+     {
+      "period": "2018–2019",
+      "event": "U.S.–China trade war",
+      "what_happened": "The U.S. imposed tariffs on hundreds of billions of dollars of Chinese goods, and China retaliated with its own tariffs, including on U.S. agricultural exports.",
+      "market_impact": "U.S. soybean exports to China fell sharply, and the U.S. government paid out tens of billions of dollars in subsidies to farmers hurt by the retaliation; global manufacturers reported higher input costs and supply-chain uncertainty through the period."
+     },
+     {
+      "period": "1930",
+      "event": "Smoot-Hawley Tariff Act",
+      "what_happened": "The U.S. raised tariffs on over 20,000 imported goods to some of the highest levels in a century; Canada, France, and other major trading partners retaliated with their own tariffs within months.",
+      "market_impact": "World trade volumes fell by roughly two-thirds over the following four years; widely cited by economists as having deepened and prolonged the Great Depression globally, not just in the U.S. — the clearest historical example that a major tariff escalation's damage isn't confined to the two countries directly involved."
+     },
+     {
+      "period": "September 2010 – 2011",
+      "event": "China's rare earth export restrictions on Japan",
+      "what_happened": "After Japan detained a Chinese trawler captain following a collision near the disputed Senkaku/Diaoyu Islands, China informally slowed rare earth mineral shipments to Japan without declaring a formal ban.",
+      "market_impact": "China's rare earth exports fell roughly 77% year-on-year by September 2011, and global prices spiked several-fold (cerium oxide rose from around $4.70/kg in April 2010 to around $36/kg that October). The U.S. filed a WTO case in 2012; the WTO ruled against China in 2014, and China dropped its export quotas in 2015 — but the episode had already pushed Japan and other importers to diversify sourcing and boost recycling."
+     }
+    ],
+    "possibility_chains": [
+     "New tariffs have historically raised the cost of the affected imported goods, at least part of which has often been passed on to consumers or absorbed as lower profit margins by importers.",
+     "Retaliatory tariffs targeting a country's agricultural or manufacturing exports have historically hurt the specific industries and regions most exposed to that export market.",
+     "Extended periods of tariff uncertainty have historically led some companies to shift or diversify supply chains toward other countries, a process that has typically played out over one to several years, not weeks."
+    ],
+    "why_it_matters": "China's rare earth export restrictions on Japan (September 2010 – 2011): China's rare earth exports fell roughly 77% year-on-year by September 2011, and global prices spiked several-fold (cerium oxide rose from around $4.70/kg in April 2010 to around $36/kg that October). The U.S. filed a WTO case in 2012; the WTO ruled against China in 2014, and China dropped its export quotas in 2015 — but the episode had already pushed Japan and other importers to diversify sourcing and boost recycling. New tariffs have historically raised the cost of the affected imported goods, at least part of which has often been passed on to consumers or absorbed as lower profit margins by importers.",
+    "linked_playbooks": []
+   },
+   "category_context": null
+  },
+  {
+   "signal_id": "e8c41be283588af7",
+   "signal_type": "playbook_corroboration",
+   "headline": "Xây dựng điểm đến uy tín về du lịch y tế",
+   "matched_at": "2026-12-25T01:58:31Z",
+   "matched_language": "vi",
+   "aspects": [],
+   "corroboration": {
+    "tier": "playbook_corroboration",
+    "source_count": 3,
+    "country_count": 3,
+    "countries": [
+     "Belarus",
+     "Nigeria",
+     "Vietnam"
+    ],
+    "label": "3 sources across 3 countries",
+    "scraped_fallback_sources_added": 1
+   },
+   "sources": [
+    {
+     "title": "Xây dựng điểm đến uy tín về du lịch y tế",
+     "source_name": "Nhân Dân",
+     "country": "Vietnam",
+     "language": "Vietnamese",
+     "url": "https://nhandan.vn/xay-dung-diem-den-uy-tin-ve-du-lich-y-te-post1013136.html",
+     "source_type": "rss",
+     "age_hours": 2.1
+    },
+    {
+     "title": "За счет чего в Беларуси развивается медицинский туризм, рассказал доктор медицинских наук",
+     "source_name": "BelTA",
+     "country": "Belarus",
+     "language": "Russian (Belarusian/English/other options)",
+     "url": "https://belta.by/society/view/za-schet-chego-v-belarusi-razvivaetsja-meditsinskij-turizm-rasskazal-doktor-meditsinskih-nauk-817244-2026/",
+     "source_type": "rss",
+     "age_hours": 8.1
+    },
+    {
+     "title": "Medical Tourism Takes Centre Stage at All Africa Medical & Wellness ExpoAugust 2, 2026",
+     "source_name": "Nigerian Television Authority (NTA)",
+     "country": "Nigeria",
+     "language": "English",
+     "url": "https://www.nta.ng/news/the-editors-picks/medical-tourism-takes-centre-stage-at-all-africa-medical-wellness-expo",
+     "source_type": "scraped_fallback",
+     "age_hours": null
     }
    ],
    "ripple_effect": {
@@ -106,288 +538,164 @@
      }
     ]
    },
-   "category_context": null,
-   "corroboration": {
-    "tier": "single_source",
-    "source_count": 2,
-    "country_count": 2,
-    "countries": [
-     "Nigeria",
-     "Turkey"
-    ],
-    "label": "2 sources across 2 countries",
-    "scraped_fallback_sources_added": 1
-   },
-   "sources": [
-    {
-     "title": "Öğrenci ve tedavi vizesine 3 günlük mesai",
-     "source_name": "Yeni Şafak",
-     "country": "Turkey",
-     "language": "Turkish (also EN/AR/FR/RU/UR editions)",
-     "url": "https://www.yenisafak.com/gundem/ogrenci-ve-tedavi-vizesine-3-gunluk-mesai-4885823",
-     "source_type": "rss",
-     "age_hours": 0.1
-    },
-    {
-     "title": "Medical Tourism Takes Centre Stage at All Africa Medical & Wellness ExpoAugust 2, 2026",
-     "source_name": "Nigerian Television Authority (NTA)",
-     "country": "Nigeria",
-     "language": "English",
-     "url": "https://www.nta.ng/news/the-editors-picks/medical-tourism-takes-centre-stage-at-all-africa-medical-wellness-expo",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    }
-   ]
+   "category_context": null
   },
   {
-   "signal_id": "0c6c214528f2b19d",
+   "signal_id": "128f8b7ba2727df1",
    "signal_type": "playbook_corroboration",
-   "headline": "Son dakika...Hürmüz Boğazı'nda patlama",
-   "matched_at": "2026-12-24T18:02:53Z",
-   "matched_language": "tr",
-   "aspects": [],
+   "headline": "12/24: CBS Evening News",
+   "matched_at": "2026-12-24T23:30:00Z",
+   "matched_language": "en",
+   "aspects": [
+    {
+     "id": "technology.ai",
+     "score": 2.0
+    }
+   ],
    "corroboration": {
     "tier": "playbook_corroboration",
-    "source_count": 15,
-    "country_count": 13,
+    "source_count": 4,
+    "country_count": 4,
     "countries": [
-     "Egypt",
-     "El Salvador",
-     "Germany",
-     "Indonesia",
-     "Iran",
-     "Iraq",
-     "Israel",
-     "Pakistan",
+     "Azerbaijan",
+     "Costa Rica",
      "Palestine",
-     "Russia",
-     "Syria",
-     "Tunisia",
-     "Turkey"
+     "United States"
     ],
-    "label": "15 sources across 13 countries",
-    "scraped_fallback_sources_added": 7
+    "label": "4 sources across 4 countries",
+    "scraped_fallback_sources_added": 0
    },
    "sources": [
     {
-     "title": "Son dakika...Hürmüz Boğazı'nda patlama",
-     "source_name": "Sözcü",
-     "country": "Turkey",
-     "language": "Turkish",
-     "url": "https://www.sozcu.com.tr/son-dakika-hurmuz-bogazi-nda-patlama-p393441",
+     "title": "12/24: CBS Evening News",
+     "source_name": "CBS News",
+     "country": "United States",
+     "language": "English",
+     "url": "https://www.cbsnews.com/video/122426-cbs-evening-news/",
      "source_type": "rss",
-     "age_hours": 0.1
+     "age_hours": 4.6
     },
     {
-     "title": "İran ordusu: Hürmüz Boğazı’nda mayına çarpan petrol tankerinde patlama meydana geldi",
-     "source_name": "Anadolu Agency (AA)",
-     "country": "Turkey",
-     "language": "Turkish/English (multilingual)",
-     "url": "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazi-nda-mayina-carpan-petrol-tankerinde-patlama-meydana-geldi/4170340",
-     "source_type": "rss",
-     "age_hours": 0.1
-    },
-    {
-     "title": "Mengintip Bunker Drone Iran: Produksi Massal FPV dan Selat Hormuz Membara",
-     "source_name": "Media Indonesia",
-     "country": "Indonesia",
-     "language": "Indonesian",
-     "url": "https://mediaindonesia.com/internasional/971290/mengintip-bunker-drone-iran-produksi-massal-fpv-dan-selat-hormuz-membara",
-     "source_type": "rss",
-     "age_hours": 1.7
-    },
-    {
-     "title": "فرانس اور ایرانی صدور کا رابطہ؛ دھمکیوں اور پابندیوں کے ماحول میں مذاکرات ممکن نہیں: مسعود پزشکیان",
-     "source_name": "Aaj News",
-     "country": "Pakistan",
-     "language": "Urdu",
-     "url": "https://www.aaj.tv/news/30531841/pezeshkian-no-talks-threats-sanctions-france-iran-contact",
-     "source_type": "rss",
-     "age_hours": 2.3
-    },
-    {
-     "title": "تصعيد بحري قبالة عُمان.. ضحايا في هجمات وغموض يلف طبيعة الاستهداف",
-     "source_name": "Al-Watan",
-     "country": "Syria",
+     "title": "ترمب يعتزم توقيع قانون لتشديد ضوابط تصدير الرقائق إلى الصين",
+     "source_name": "Al-Quds",
+     "country": "Palestine",
      "language": "Arabic",
-     "url": "https://alwatan.sy/%d8%aa%d8%b5%d8%b9%d9%8a%d8%af-%d8%a8%d8%ad%d8%b1%d9%8a-%d9%82%d8%a8%d8%a7%d9%84%d8%a9-%d8%b9%d9%8f%d9%85%d8%a7%d9%86-%d8%b6%d8%ad%d8%a7%d9%8a%d8%a7-%d9%81%d9%8a-%d9%87%d8%ac%d9%85%d8%a7%d8%aa/",
+     "url": "https://alquds.com/ar/posts/532265-trump-to-sign-chip-export-controls-china",
      "source_type": "rss",
-     "age_hours": 5.5
+     "age_hours": 4.7
     },
     {
-     "title": "Trends im Nahen Osten 2027: Der Iran-Krieg ist keinesfalls vorüber",
-     "source_name": "n-tv",
-     "country": "Germany",
-     "language": "German",
-     "url": "https://www.n-tv.de/politik/Der-Iran-Krieg-ist-keinesfalls-vorueber-id31669212.html",
+     "title": "Trump descarta vetar proyecto de ley que endurece los controles a la exportación de chips",
+     "source_name": "La Nación",
+     "country": "Costa Rica",
+     "language": "Spanish",
+     "url": "https://www.nacion.com/el-mundo/trump-descarta-vetar-proyecto-de-ley-que-endurece/RDI2D5JGTVEUPE5R4G5HFA5HZA/story/",
      "source_type": "rss",
      "age_hours": 7.5
     },
     {
-     "title": "Irán informa que tres buques cisterna chocaron con minas cerca de Ormuz",
-     "source_name": "Diario Co Latino",
-     "country": "El Salvador",
-     "language": "Spanish",
-     "url": "https://www.diariocolatino.com/iran-informa-que-tres-buques-cisterna-chocaron-con-minas-cerca-de-ormuz/",
+     "title": "Trump to sign bill tightening chip export controls",
+     "source_name": "APA (Azerbaijan Press Agency)",
+     "country": "Azerbaijan",
+     "language": "Azerbaijani/English/Russian",
+     "url": "https://en.apa.az/america/trump-to-sign-bill-tightening-chip-export-controls-544345",
      "source_type": "rss",
-     "age_hours": 8.2
-    },
-    {
-     "title": "تصعيد في هرمز.. استهداف ناقلات نفط ومسيرة أميركية وسط تهديدات ترامب لطهران",
-     "source_name": "Palestine News Network (PNN)",
-     "country": "Palestine",
-     "language": "Arabic (also English)",
-     "url": "https://pnn.ps/news/731767",
-     "source_type": "rss",
-     "age_hours": 9.7
-    },
-    {
-     "title": "عاجل.. 6 سفن فقط عبرت مضيق هرمز خلال يوم مع تلاشي آمال التوصل لاتفاق سلام",
-     "source_name": "Al-Dostor",
-     "country": "Egypt",
-     "language": "Arabic",
-     "url": "https://www.dostor.org/5664668",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    },
-    {
-     "title": "أمين المجلس الأعلى للأمن القومي: لن يفتح مضيق هرمز ما لم تقبل الولايات المتحدة شروط إيران",
-     "source_name": "Jawhara FM",
-     "country": "Tunisia",
-     "language": "Arabic/French",
-     "url": "https://www.jawharafm.net/ar/article/أمين-المجلس-الأعلى-للأمن-القومي-لن-يفتح-مضيق-هرمز-ما-لم-تقبل-الولايات-المتحدة-شروط-إيران/106/297518",
-     "source_type": "scraped_fallback",
-     "age_hours": null
+     "age_hours": 8.5
     }
    ],
    "ripple_effect": {
-    "id": "hormuz-gulf-oil-shock",
-    "name": "Persian Gulf oil supply shock",
+    "id": "chip-export-controls",
+    "name": "Semiconductor export controls",
     "affected_domains": [],
     "historical_precedents": [
      {
-      "period": "1984–1988",
-      "event": "Iran–Iraq \"Tanker War\"",
-      "what_happened": "Iran and Iraq attacked oil tankers transiting the Persian Gulf and Strait of Hormuz, and Iran repeatedly threatened to close the strait.",
-      "market_impact": "Shipping insurance war-risk premiums in the Gulf rose sharply, and the U.S. Navy began escorting reflagged Kuwaiti tankers in 1987 to keep the strait open."
+      "period": "October 2022 and following",
+      "event": "U.S. export controls on advanced semiconductors and chipmaking equipment to China",
+      "what_happened": "The U.S. restricted sales of advanced AI chips and the equipment used to manufacture leading-edge semiconductors to Chinese customers, later tightening the rules further.",
+      "market_impact": "Affected chipmakers reported lost China revenue in subsequent earnings, and China accelerated its own domestic chipmaking investment; some equipment makers had to write down inventory that could no longer be shipped."
      },
      {
-      "period": "September 2019",
-      "event": "Drone and missile attack on Saudi Aramco's Abqaiq and Khurais facilities",
-      "what_happened": "The attack (which Saudi Arabia and the U.S. blamed on Iran, a claim Iran denied) temporarily knocked out roughly half of Saudi Arabia's oil output, about 5% of global supply.",
-      "market_impact": "Brent crude jumped about 15% in a single day — the largest one-day oil price increase since the 1990–91 Gulf War."
-     },
-     {
-      "period": "1990–1991",
-      "event": "Gulf War (Iraqi invasion of Kuwait)",
-      "what_happened": "Iraq's invasion of Kuwait removed a large share of Gulf oil exports from the market and raised fears of a wider regional war.",
-      "market_impact": "Oil prices roughly doubled in the months following the invasion before falling back once the war ended and supply concerns eased."
+      "period": "July 2019",
+      "event": "Japan's export controls on South Korea",
+      "what_happened": "Amid a diplomatic dispute over WWII-era forced-labor compensation rulings, Japan imposed export-license requirements (with roughly a 90-day review) on three materials critical to semiconductor and display manufacturing — fluorinated polyimide, photoresist, and hydrogen fluoride — that South Korea sourced 84.5% and 93.2% of (for polyimide and photoresist respectively) from Japan.",
+      "market_impact": "Samsung and SK Hynix, which together accounted for roughly 72% of global DRAM output at the time, faced procurement uncertainty; Samsung reported a 12.4% year-on-year operating profit decline in Q3 2019, partly linked to the disruption. South Korea responded by diversifying sourcing to Belgium, the U.S., and Taiwan and accelerating domestic material production — showing that critical-material export controls, not just chip export bans, are a lever any technologically advanced exporter can use, not only the U.S."
      }
     ],
     "possibility_chains": [
-     "Roughly a fifth of the world's oil is estimated to pass through the Strait of Hormuz, so a sustained blockage or major disruption there has historically driven crude oil prices sharply higher.",
-     "Because ammonia-based fertilizer production is natural-gas intensive, and natural gas prices often move together with oil, a prolonged energy price spike has historically fed through into higher fertilizer costs over the following months.",
-     "Fertilizer is a major input cost in food production, so energy shocks of this kind have historically been followed — often with a lag — by higher food prices.",
-     "Shipping insurers have historically raised war-risk premiums for vessels transiting the Gulf during periods of heightened tension, adding to the landed cost of oil and other cargo."
+     "Export controls on a critical technology have historically prompted the restricted country to accelerate investment in domestic alternatives, a process that has typically taken years rather than months to meaningfully close the gap.",
+     "Companies that derive significant revenue from the restricted market have historically seen near-term earnings impact disclosed in their next quarterly results.",
+     "Tighter controls on one link in a global supply chain (such as chipmaking equipment) have historically had ripple effects on downstream industries that depend on the restricted technology, including automakers and consumer electronics makers."
     ],
-    "why_it_matters": "Gulf War (Iraqi invasion of Kuwait) (1990–1991): Oil prices roughly doubled in the months following the invasion before falling back once the war ended and supply concerns eased. Roughly a fifth of the world's oil is estimated to pass through the Strait of Hormuz, so a sustained blockage or major disruption there has historically driven crude oil prices sharply higher.",
+    "why_it_matters": "Japan's export controls on South Korea (July 2019): Samsung and SK Hynix, which together accounted for roughly 72% of global DRAM output at the time, faced procurement uncertainty; Samsung reported a 12.4% year-on-year operating profit decline in Q3 2019, partly linked to the disruption. South Korea responded by diversifying sourcing to Belgium, the U.S., and Taiwan and accelerating domestic material production — showing that critical-material export controls, not just chip export bans, are a lever any technologically advanced exporter can use, not only the U.S. Export controls on a critical technology have historically prompted the restricted country to accelerate investment in domestic alternatives, a process that has typically taken years rather than months to meaningfully close the gap.",
     "linked_playbooks": []
    },
    "category_context": null
   },
   {
-   "signal_id": "b8976dc2e845bb30",
-   "signal_type": "playbook_corroboration",
-   "headline": "زيادة الحد الأدنى للأجور أول يوليو 2027.. مدبولي يفجر مفاجأة سارة للموظفين",
-   "matched_at": "2026-12-24T17:55:30Z",
-   "matched_language": "ar",
+   "signal_id": "3e7ecb07355afad7",
+   "signal_type": "playbook_single_source",
+   "headline": "QEH aims to keep beds free for Christmas amid nursing shortage",
+   "matched_at": "2026-12-24T20:45:20Z",
+   "matched_language": "en",
    "aspects": [
     {
-     "id": "society.labor",
+     "id": "business.supply-chains",
      "score": 3.0
     }
    ],
-   "corroboration": {
-    "tier": "playbook_corroboration",
-    "source_count": 3,
-    "country_count": 3,
-    "countries": [
-     "Brazil",
-     "Egypt",
-     "Georgia"
-    ],
-    "label": "3 sources across 3 countries",
-    "scraped_fallback_sources_added": 0
-   },
-   "sources": [
-    {
-     "title": "زيادة الحد الأدنى للأجور أول يوليو 2027.. مدبولي يفجر مفاجأة سارة للموظفين",
-     "source_name": "Sada El Balad",
-     "country": "Egypt",
-     "language": "Arabic",
-     "url": "https://www.elbalad.news/7230752",
-     "source_type": "rss",
-     "age_hours": 0.2
-    },
-    {
-     "title": "Governo confirma aumento do salário mínimo para R$ 1.743 em 2027",
-     "source_name": "Veja",
-     "country": "Brazil",
-     "language": "Portuguese",
-     "url": "https://veja.abril.com.br/economia/governo-confirma-aumento-do-salario-minimo-para-r-1-743-em-2027/",
-     "source_type": "rss",
-     "age_hours": 2.5
-    },
-    {
-     "title": "Azerbaijan raises minimum wage to $290 a month",
-     "source_name": "OC Media",
-     "country": "Georgia",
-     "language": "English",
-     "url": "https://oc-media.org/azerbaijan-raises-minimum-wage-to-290-a-month/",
-     "source_type": "rss",
-     "age_hours": 7.0
-    }
-   ],
    "ripple_effect": {
-    "id": "minimum-wage-policy-shift",
-    "name": "Minimum wage policy shift",
+    "id": "nursing-shortage-workforce-crisis",
+    "name": "Structural nursing and healthcare workforce shortage",
     "affected_domains": [
+     "public-health",
+     "healthcare",
+     "labor",
      "employment",
-     "consumer-spending",
-     "inflation",
-     "politics"
+     "migration"
     ],
     "historical_precedents": [
      {
-      "period": "2012 (origin) – ongoing",
-      "event": "\"Fight for $15\" movement",
-      "what_happened": "The movement began in November 2012 when over 100 fast-food workers walked off the job in New York City demanding a $15 hourly wage and the right to unionize, at a time when the federal minimum wage had been frozen at $7.25 since 2009; it grew into coordinated multi-city strikes, including an April 2015 day of action across more than 200 cities that organizers called the largest protest by low-wage workers in US history.",
-      "market_impact": "By the mid-2020s seventeen US states plus Washington, D.C. had adopted $15-or-higher minimum wages, with organizers estimating roughly 26 million workers received a combined $151 billion in raises traceable to the movement's pressure on state and local policy."
+      "period": "2019–2024",
+      "event": "US hospital RN vacancy rate rise through and after the COVID-19 pandemic",
+      "what_happened": "US hospital registered-nurse vacancy rates rose by roughly 50% between 2019 and 2023, averaging about 16% in 2023 with 62% of hospitals reporting vacancy rates of at least 12.5%, before easing to about 9.9% by 2024 as pandemic-era attrition partly stabilized.",
+      "market_impact": "The American Hospital Association estimated the cost of replacing a single departed US nurse at $30,000–$64,000, and hospitals leaned heavily on higher-cost travel and agency nursing (roughly 25,500 travel nurses active in the US at the time) to fill gaps, pushing up per-shift labor costs system-wide during the shortage years."
      },
      {
-      "period": "2014–2019",
-      "event": "Seattle becomes the first major US city to adopt a $15 minimum wage",
-      "what_happened": "Seattle's city council, led by councilmember Kshama Sawant, passed an ordinance phasing in a $15 minimum wage starting in 2014, with the wage rising further to $15.45 in 2018 and $16 in 2019 under the city's indexing formula.",
-      "market_impact": "University of Washington and other researchers studying Seattle's rollout found no measurable decline in overall employment as the wage floor rose, making Seattle a frequently cited case study in the broader minimum-wage debate."
+      "period": "2022",
+      "event": "Canadian emergency department closures during the post-pandemic nursing shortage",
+      "what_happened": "Canada saw its first emergency-room closures since 2006 begin in March 2022, escalating to dozens of forced ER closures nationwide by September 2022, as health-sector job vacancies had risen 56.9% since 2019 (reaching about 100,300 by 2021) and intensive-care units, including Toronto General's, hit full capacity in August 2022.",
+      "market_impact": "The closures forced patients to travel further for emergency care and added strain to neighboring hospitals absorbing diverted patients, becoming a significant domestic political issue over healthcare funding and federal-provincial negotiations in Canada during 2022–2023."
      }
     ],
     "possibility_chains": [
-     "A minimum wage increase in one large city or state has historically prompted advocacy campaigns citing it as precedent for similar increases elsewhere, spreading policy change faster than pure economic modeling alone would predict.",
-     "Employers in low-margin, labor-intensive sectors (fast food, retail, hospitality) have historically responded to minimum wage increases through some combination of price increases, reduced hours, and accelerated investment in self-service or automation technology, with the mix varying by study and locality.",
-     "Higher minimum wages have historically raised the wage floor workers use as a reference point in unrelated wage negotiations nearby, a \"lighthouse effect\" observed in several minimum-wage studies."
+     "A healthcare system relying on internationally-trained nurses recruited from lower-wage countries has historically created a remittance-and-brain-drain dynamic in the sending country even as it eased the shortage in the receiving country.",
+     "Sustained nurse understaffing has historically been linked in workforce studies to higher burnout-driven attrition, risking a self-reinforcing shortage cycle rather than a one-time gap that resolves on its own.",
+     "Nurse-to-patient ratio mandates, such as those California adopted in 2004, have historically been a recurring policy proposal during shortage periods, contested by hospital associations citing cost and by nursing unions citing patient safety."
     ],
-    "why_it_matters": "Seattle becomes the first major US city to adopt a $15 minimum wage (2014–2019): University of Washington and other researchers studying Seattle's rollout found no measurable decline in overall employment as the wage floor rose, making Seattle a frequently cited case study in the broader minimum-wage debate. A minimum wage increase in one large city or state has historically prompted advocacy campaigns citing it as precedent for similar increases elsewhere, spreading policy change faster than pure economic modeling alone would predict.",
+    "why_it_matters": "Canadian emergency department closures during the post-pandemic nursing shortage (2022): The closures forced patients to travel further for emergency care and added strain to neighboring hospitals absorbing diverted patients, becoming a significant domestic political issue over healthcare funding and federal-provincial negotiations in Canada during 2022–2023. A healthcare system relying on internationally-trained nurses recruited from lower-wage countries has historically created a remittance-and-brain-drain dynamic in the sending country even as it eased the shortage in the receiving country.",
     "linked_playbooks": [
      {
-      "id": "gig-economy-worker-classification",
-      "name": "Gig-economy worker classification ruling",
+      "id": "healthcare-worker-strike",
+      "name": "Large-scale healthcare worker strike",
       "affected_domains": [
-       "employment",
-       "technology",
-       "law-regulation",
-       "consumer-spending"
+       "labor",
+       "public-health",
+       "consumer-spending",
+       "politics"
       ],
-      "why_it_matters": "California's Proposition 22 and its multi-year court challenge (November 2020 – July 2024): The nearly four-year legal uncertainty over Proposition 22's validity was itself a business risk for Uber, Lyft, DoorDash, and Instacart, which had spent over $200 million campaigning for the measure; its eventual affirmation cemented independent-contractor status for California gig drivers and became a template gig companies pushed for in other US states. A court or ballot-measure ruling on gig-worker classification in one jurisdiction has historically become a reference point cited by both labor advocates and gig companies lobbying for similar outcomes elsewhere, spreading the policy debate beyond the original jurisdiction."
+      "why_it_matters": "NHS pay disputes and strikes, United Kingdom (2022–2024): The strikes forced the cancellation or postponement of large numbers of scheduled NHS appointments, procedures, and surgeries during each strike day, adding to an already elevated NHS treatment backlog inherited from the pandemic. A large healthcare-worker strike has historically forced hospitals to postpone non-emergency procedures and appointments for its duration, extending existing treatment backlogs rather than simply pausing them."
+     },
+     {
+      "id": "rural-hospital-closure-wave",
+      "name": "Rural hospital closure wave",
+      "affected_domains": [
+       "public-health",
+       "healthcare",
+       "rural-employment",
+       "real-estate",
+       "fiscal-policy"
+      ],
+      "why_it_matters": "US rural hospital closures and conversions tracked by the UNC Cecil G. Sheps Center (January 2005 – 2025): Communities losing their only local hospital have been documented to see reduced access to emergency and obstetric care; many recent closures instead converted to the newer federal Rural Emergency Hospital designation, which lets a facility keep operating as a freestanding emergency department without inpatient beds rather than closing outright. Hospitals in US states that did not expand Medicaid have historically shown a higher closure rate, since uncompensated-care burden in those states was not offset by expanded coverage."
      },
      {
       "id": "great-resignation-labor-shortage",
@@ -401,390 +709,34 @@
      }
     ]
    },
-   "category_context": null
-  },
-  {
-   "signal_id": "05ed17abd49d3975",
-   "signal_type": "playbook_corroboration",
-   "headline": "Urgent warning to anyone planning to pause Ozempic for Christmas dinner: 'Intense' new side effects from skipping just ONE dose... unintended alcohol repercussion... and 'irreversible' weight gain",
-   "matched_at": "2026-12-24T17:13:09Z",
-   "matched_language": "en",
-   "aspects": [],
-   "corroboration": {
-    "tier": "playbook_corroboration",
-    "source_count": 4,
-    "country_count": 4,
-    "countries": [
-     "Denmark",
-     "Poland",
-     "Sweden",
-     "United Kingdom"
-    ],
-    "label": "4 sources across 4 countries",
-    "scraped_fallback_sources_added": 1
-   },
-   "sources": [
-    {
-     "title": "Urgent warning to anyone planning to pause Ozempic for Christmas dinner: 'Intense' new side effects from skipping just ONE dose... unintended alcohol repercussion... and 'irreversible' weight gain",
-     "source_name": "Daily Mail",
-     "country": "United Kingdom",
-     "language": "English",
-     "url": "https://www.dailymail.com/health/article-15386675/pause-ozempic-christmas-warning-effects-alcohol-weight.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-     "source_type": "rss",
-     "age_hours": 0.9
-    },
-    {
-     "title": "Viktminskningstabletter lanseras – öppnar för ny patientgrupp",
-     "source_name": "TV4 (Sweden)",
-     "country": "Sweden",
-     "language": "Swedish",
-     "url": "https://www.tv4.se/artikel/2ZHPIOwHouUGoYik6q02wo/viktminskningstabletter-lanseras-i-sverige-oeppnar-foer-ny-patientgrupp",
-     "source_type": "rss",
-     "age_hours": 2.3
-    },
-    {
-     "title": "Ozempic może zniszczyć twoje święta. Nie pozwól mu",
-     "source_name": "Newsweek Polska",
-     "country": "Poland",
-     "language": "Polish",
-     "url": "https://www.newsweek.pl/zdrowie-i-nauka/zdrowie/ozempic-moze-zniszczyc-twoje-swieta-eksperci-radza-jak-tego-uniknac/nklt4ex",
-     "source_type": "rss",
-     "age_hours": 12.6
-    },
-    {
-     "title": "Amerikansk gigant udfordrer Novo Nordisk i Danmark med 'dybt problematisk' kampagne",
-     "source_name": "DR (Danmarks Radio)",
-     "country": "Denmark",
-     "language": "Danish",
-     "url": "https://www.dr.dk/nyheder/penge/ny-kampagne-fra-novo-rival-faar-kritik-de-vil-bare-saelge-vaegttabsmedicin",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    }
-   ],
-   "ripple_effect": {
-    "id": "glp1-obesity-drug-market-shift",
-    "name": "GLP-1 obesity/diabetes drugs reshaping healthcare cost and pharma markets",
-    "affected_domains": [
-     "public-health",
-     "healthcare",
-     "pharmaceuticals",
-     "capital-markets",
-     "insurance"
-    ],
-    "historical_precedents": [
-     {
-      "period": "2022–2025",
-      "event": "Novo Nordisk's Ozempic/Wegovy-driven rise to Europe's most valuable company, then competitive erosion",
-      "what_happened": "Demand for Novo Nordisk's GLP-1 drugs Ozempic (approved for diabetes, widely used off-label for weight loss) and Wegovy (approved for obesity) grew so rapidly that weight-loss drugs made up 55% of the company's 2023 revenue and its first-half 2023 profit rose 45% year-over-year; by March 2024 the company reached a $604 billion market capitalization, the 12th most valuable company in the world, and by April 2024 its roughly $570 billion market cap exceeded the size of Denmark's entire economy, with its roughly $2.3 billion Danish corporate tax bill alone driving nearly all of Denmark's measured economic growth that year.",
-      "market_impact": "US list prices for these drugs ran far above prices charged elsewhere (Ozempic around $969/month in the US versus $155 in Canada and $59 in Germany; Wegovy around $1,349/month in the US versus $140 in Germany and $92 in the UK), fueling a US health-insurance and employer-benefit-design debate over covering the drugs at scale; by July 2025, rising competitor pressure had pushed Novo down to the fifth most valuable drugmaker by market cap, prompting a CEO change effective August 7, 2025."
-     }
-    ],
-    "possibility_chains": [
-     "A single drug class becoming a large share of a national economy's growth, as with Novo Nordisk and Denmark, has historically made that country's headline GDP figures unusually sensitive to one company's product cycle.",
-     "Insurers and employers facing a costly new high-demand drug class have historically responded first with coverage restrictions (prior authorization, BMI thresholds) before broadening access as production scales and price competition emerges.",
-     "A manufacturer's inability to keep pace with demand for a breakout drug has historically triggered shortages, compounding-pharmacy workarounds, and counterfeit-product risk in the gap before supply catches up."
-    ],
-    "why_it_matters": "Novo Nordisk's Ozempic/Wegovy-driven rise to Europe's most valuable company, then competitive erosion (2022–2025): US list prices for these drugs ran far above prices charged elsewhere (Ozempic around $969/month in the US versus $155 in Canada and $59 in Germany; Wegovy around $1,349/month in the US versus $140 in Germany and $92 in the UK), fueling a US health-insurance and employer-benefit-design debate over covering the drugs at scale; by July 2025, rising competitor pressure had pushed Novo down to the fifth most valuable drugmaker by market cap, prompting a CEO change effective August 7, 2025. A single drug class becoming a large share of a national economy's growth, as with Novo Nordisk and Denmark, has historically made that country's headline GDP figures unusually sensitive to one company's product cycle.",
-    "linked_playbooks": [
-     {
-      "id": "pharmaceutical-patent-cliff",
-      "name": "Pharmaceutical patent cliff and blockbuster drug revenue loss",
-      "affected_domains": [
-       "public-health",
-       "healthcare",
-       "pharmaceuticals",
-       "capital-markets",
-       "regulation"
-      ],
-      "why_it_matters": "Lipitor (atorvastatin) patent expiration (1996–2012 (US patent expired November 30, 2011)): Generic prices stayed relatively elevated during that initial exclusivity window, then fell sharply once additional manufacturers entered in May 2012, pushing a month's supply down toward standard generic pricing of $10 or less — illustrating the two-stage price collapse (moderate initial generic discount, then a much steeper one once multiple generic makers compete) that characterizes a typical pharmaceutical patent-cliff event. A cluster of blockbuster drugs (defined in the industry as over $1 billion in annual sales) losing patent protection in the same multi-year window has historically pushed large pharmaceutical companies toward M&A, portfolio diversification, and 'evergreening' strategies (new formulations or delivery mechanisms) to offset the revenue drop."
-     },
-     {
-      "id": "aging-population-healthcare-cost-capacity",
-      "name": "Aging population driving healthcare system cost and capacity pressure",
-      "affected_domains": [
-       "public-health",
-       "healthcare",
-       "fiscal-policy",
-       "demographics",
-       "pensions"
-      ],
-      "why_it_matters": "Japan's healthcare spending rise under a super-aged population (2008–2018): Japan introduced a dedicated long-term care insurance system (Kaigo-Hoken), funded partly by a roughly 2% income contribution from residents over 40 and administered by municipal governments, specifically to fund elderly care costs separately from general health insurance as the aging-driven cost pressure became structural rather than cyclical; by 2016 the system was allocating tens of billions of dollars annually toward long-term care expenditures. A country crossing the 'super-aged society' threshold (21%+ population 65+) has historically required either new dedicated funding mechanisms, as with Japan's long-term-care insurance, or rising general healthcare spending as a share of GDP, or both."
-     }
-    ]
-   },
-   "category_context": null
-  },
-  {
-   "signal_id": "7afec5e00857fe29",
-   "signal_type": "playbook_single_source",
-   "headline": "Senator Richard Blumenthal looked straight at Vladimir Putin from the floor of the United States Senate and told him, “You will not conquer Ukraine",
-   "matched_at": "2026-12-24T17:09:35Z",
-   "matched_language": "en",
-   "aspects": [
-    {
-     "id": "politics.legislation",
-     "score": 3.0
-    }
-   ],
-   "ripple_effect": {
-    "id": "major-economy-sanctions",
-    "name": "Sanctions imposed on a major economy",
-    "affected_domains": [],
-    "historical_precedents": [
-     {
-      "period": "2022",
-      "event": "Western sanctions on Russia following its invasion of Ukraine",
-      "what_happened": "The U.S., EU, and allies imposed sweeping sanctions on Russia's financial system, energy exports, and access to Western technology, and froze a large share of Russia's foreign-currency reserves.",
-      "market_impact": "European natural gas prices spiked to record highs as Russian pipeline gas supply to Europe fell sharply over the following year, and European governments spent heavily to secure alternative energy supplies and shield consumers from higher bills."
-     },
-     {
-      "period": "2010s",
-      "event": "International sanctions on Iran over its nuclear program",
-      "what_happened": "A series of U.S. and international sanctions restricted Iran's ability to sell oil and access the global banking system.",
-      "market_impact": "Iranian oil exports fell sharply, though global oil prices were also affected by supply from other producers filling the gap; Iran's own currency and economy experienced significant strain during the most restrictive sanctions periods."
-     }
-    ],
-    "possibility_chains": [
-     "Sanctions targeting a major energy or commodity exporter have historically tightened global supply of that commodity, which has often (though not always, depending on how much other producers can offset the loss) pushed prices higher.",
-     "Sanctioned countries have historically sought alternative trading partners and payment systems over time, a process that has typically reduced — but not eliminated — the sanctions' economic impact the longer they remain in place.",
-     "Countries or companies that depended heavily on trade with the sanctioned economy have historically faced their own adjustment costs, not just the sanctioned party."
-    ],
-    "why_it_matters": "International sanctions on Iran over its nuclear program (2010s): Iranian oil exports fell sharply, though global oil prices were also affected by supply from other producers filling the gap; Iran's own currency and economy experienced significant strain during the most restrictive sanctions periods. Sanctions targeting a major energy or commodity exporter have historically tightened global supply of that commodity, which has often (though not always, depending on how much other producers can offset the loss) pushed prices higher.",
-    "linked_playbooks": []
-   },
    "category_context": null,
    "corroboration": {
     "tier": "single_source",
     "source_count": 1,
     "country_count": 1,
     "countries": [
-     "Zambia"
+     "Barbados"
     ],
     "label": "1 source",
     "scraped_fallback_sources_added": 0
    },
    "sources": [
     {
-     "title": "Senator Richard Blumenthal looked straight at Vladimir Putin from the floor of the United States Senate and told him, “You will not conquer Ukraine",
-     "source_name": "Zambian Observer",
-     "country": "Zambia",
+     "title": "QEH aims to keep beds free for Christmas amid nursing shortage",
+     "source_name": "Barbados Today",
+     "country": "Barbados",
      "language": "English",
-     "url": "https://zambianobserver.com/senator-richard-blumenthal-looked-straight-at-vladimir-putin-from-the-floor-of-the-united-states-senate-and-told-him-you-will-not-conquer-ukraine/",
+     "url": "https://barbadostoday.bb/2026/12/24/qeh-aims-to-keep-beds-free-for-christmas-amid-nursing-shortage/",
      "source_type": "rss",
-     "age_hours": 1.0
+     "age_hours": 7.3
     }
    ]
   },
   {
-   "signal_id": "eb501ba57603c159",
+   "signal_id": "1e2b8e7a63500ee8",
    "signal_type": "playbook_corroboration",
-   "headline": "Malgré le durcissement des exportations de puces adopté par le Congrès, Washington et Pékin prolongent une trêve commerciale fragilisée",
-   "matched_at": "2026-12-24T17:06:52Z",
-   "matched_language": "fr",
-   "aspects": [
-    {
-     "id": "politics.legislation",
-     "score": 3.0
-    }
-   ],
-   "corroboration": {
-    "tier": "playbook_corroboration",
-    "source_count": 4,
-    "country_count": 4,
-    "countries": [
-     "Mexico",
-     "Pakistan",
-     "Singapore",
-     "Switzerland"
-    ],
-    "label": "4 sources across 4 countries",
-    "scraped_fallback_sources_added": 1
-   },
-   "sources": [
-    {
-     "title": "Malgré le durcissement des exportations de puces adopté par le Congrès, Washington et Pékin prolongent une trêve commerciale fragilisée",
-     "source_name": "Le Temps",
-     "country": "Switzerland",
-     "language": "French",
-     "url": "https://www.letemps.ch/economie/malgre-le-durcissement-des-exportations-de-puces-adopte-par-le-congres-washington-et-pekin-prolongent-une-treve-commerciale-fragilisee",
-     "source_type": "rss",
-     "age_hours": 1.1
-    },
-    {
-     "title": "China y EU extienden su tregua arancelaria pese a las tensiones",
-     "source_name": "El Sol de México (Organización Editorial Mexicana)",
-     "country": "Mexico",
-     "language": "Spanish",
-     "url": "https://oem.com.mx/elsoldemexico/finanzas/china-y-eu-extienden-su-tregua-arancelaria-pese-a-las-tensiones-33720584",
-     "source_type": "rss",
-     "age_hours": 9.9
-    },
-    {
-     "title": "امریکا اور چین تجارتی جنگ بندی میں مزید چھ ماہ کی توسیع",
-     "source_name": "Aaj News",
-     "country": "Pakistan",
-     "language": "Urdu",
-     "url": "https://www.aaj.tv/news/30531741/",
-     "source_type": "rss",
-     "age_hours": 14.0
-    },
-    {
-     "title": "Southeast Asia remains 'a clear priority' despite concerns over Trump tariffs: US envoy to ASEAN",
-     "source_name": "CNA (Channel NewsAsia)",
-     "country": "Singapore",
-     "language": "English",
-     "url": "https://www.channelnewsasia.com/world/us-ambassador-asean-southeast-asia-tariffs-south-china-sea-myanmar-6311526",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    }
-   ],
-   "ripple_effect": {
-    "id": "major-tariff-trade-war",
-    "name": "Major tariff escalation / trade war",
-    "affected_domains": [],
-    "historical_precedents": [
-     {
-      "period": "2018–2019",
-      "event": "U.S.–China trade war",
-      "what_happened": "The U.S. imposed tariffs on hundreds of billions of dollars of Chinese goods, and China retaliated with its own tariffs, including on U.S. agricultural exports.",
-      "market_impact": "U.S. soybean exports to China fell sharply, and the U.S. government paid out tens of billions of dollars in subsidies to farmers hurt by the retaliation; global manufacturers reported higher input costs and supply-chain uncertainty through the period."
-     },
-     {
-      "period": "1930",
-      "event": "Smoot-Hawley Tariff Act",
-      "what_happened": "The U.S. raised tariffs on over 20,000 imported goods to some of the highest levels in a century; Canada, France, and other major trading partners retaliated with their own tariffs within months.",
-      "market_impact": "World trade volumes fell by roughly two-thirds over the following four years; widely cited by economists as having deepened and prolonged the Great Depression globally, not just in the U.S. — the clearest historical example that a major tariff escalation's damage isn't confined to the two countries directly involved."
-     },
-     {
-      "period": "September 2010 – 2011",
-      "event": "China's rare earth export restrictions on Japan",
-      "what_happened": "After Japan detained a Chinese trawler captain following a collision near the disputed Senkaku/Diaoyu Islands, China informally slowed rare earth mineral shipments to Japan without declaring a formal ban.",
-      "market_impact": "China's rare earth exports fell roughly 77% year-on-year by September 2011, and global prices spiked several-fold (cerium oxide rose from around $4.70/kg in April 2010 to around $36/kg that October). The U.S. filed a WTO case in 2012; the WTO ruled against China in 2014, and China dropped its export quotas in 2015 — but the episode had already pushed Japan and other importers to diversify sourcing and boost recycling."
-     }
-    ],
-    "possibility_chains": [
-     "New tariffs have historically raised the cost of the affected imported goods, at least part of which has often been passed on to consumers or absorbed as lower profit margins by importers.",
-     "Retaliatory tariffs targeting a country's agricultural or manufacturing exports have historically hurt the specific industries and regions most exposed to that export market.",
-     "Extended periods of tariff uncertainty have historically led some companies to shift or diversify supply chains toward other countries, a process that has typically played out over one to several years, not weeks."
-    ],
-    "why_it_matters": "China's rare earth export restrictions on Japan (September 2010 – 2011): China's rare earth exports fell roughly 77% year-on-year by September 2011, and global prices spiked several-fold (cerium oxide rose from around $4.70/kg in April 2010 to around $36/kg that October). The U.S. filed a WTO case in 2012; the WTO ruled against China in 2014, and China dropped its export quotas in 2015 — but the episode had already pushed Japan and other importers to diversify sourcing and boost recycling. New tariffs have historically raised the cost of the affected imported goods, at least part of which has often been passed on to consumers or absorbed as lower profit margins by importers.",
-    "linked_playbooks": []
-   },
-   "category_context": null
-  },
-  {
-   "signal_id": "601a4e50dffd98c2",
-   "signal_type": "playbook_single_source",
-   "headline": "BCRP aprueba medidas de austeridad para 2027: ¿qué gastos y contrataciones estarán restringidos?",
-   "matched_at": "2026-12-24T15:47:51Z",
-   "matched_language": "es",
-   "aspects": [],
-   "ripple_effect": {
-    "id": "fiscal-austerity-program",
-    "name": "Government austerity program (spending cuts and tax rises)",
-    "affected_domains": [
-     "fiscal-policy",
-     "public-services",
-     "government-debt",
-     "social-programs",
-     "politics"
-    ],
-    "historical_precedents": [
-     {
-      "period": "2010–2019",
-      "event": "UK austerity programme under Chancellor George Osborne",
-      "what_happened": "Following his June 2010 budget, the Conservative-led coalition pursued roughly £110 billion in combined spending cuts and tax increases aimed at eliminating the structural deficit, including over £30 billion in welfare cuts, a 2011–2013 public sector pay freeze, and reductions that cut local government funding by an estimated 60% over the decade.",
-      "market_impact": "About 220,000 local authority jobs were eliminated and nearly 800 public libraries closed between 2010 and 2020; a 2017 University College London study published in BMJ Open found that annual health-funding growth fell from 3.8% in the 2000s to 0.41% after 2010, and researchers linked the slowdown in health and social care spending to a rise in mortality-rate growth over the same period."
-     },
-     {
-      "period": "1995",
-      "event": "Canada's 1995 federal budget under Finance Minister Paul Martin",
-      "what_happened": "Facing a $30 billion federal deficit, Canada's budget cut program spending by a planned 18.9% by 1997–98, eliminated dozens of federal agencies and business subsidies (including a $560 million annual rail subsidy), and merged two separate federal transfer programs into a single, reduced Canada Health and Social Transfer block grant to the provinces.",
-      "market_impact": "By shrinking the federal transfer, the reform shifted fiscal pressure onto provincial governments, which had to make their own cuts to health and social assistance spending to absorb the reduced federal contribution."
-     }
-    ],
-    "possibility_chains": [
-     "Government austerity programs that cut public sector employment have historically taken years to fully play out in local labor markets, as affected workers and the local businesses that served them adjust gradually rather than all at once.",
-     "Cuts concentrated in health and social services have historically been linked by researchers to slower improvement (or reversal) in public health outcomes, though isolating austerity's specific contribution from other factors has remained a subject of academic debate.",
-     "Federal-level austerity that reduces transfers to regional or local governments has historically pushed the political and fiscal burden of further cuts down to those lower levels of government, which have fewer tools (such as currency issuance or unlimited borrowing) to absorb the shortfall."
-    ],
-    "why_it_matters": "Canada's 1995 federal budget under Finance Minister Paul Martin (1995): By shrinking the federal transfer, the reform shifted fiscal pressure onto provincial governments, which had to make their own cuts to health and social assistance spending to absorb the reduced federal contribution. Government austerity programs that cut public sector employment have historically taken years to fully play out in local labor markets, as affected workers and the local businesses that served them adjust gradually rather than all at once.",
-    "linked_playbooks": [
-     {
-      "id": "imf-bailout-program",
-      "name": "IMF bailout or rescue program for a sovereign",
-      "affected_domains": [
-       "government-debt",
-       "currency",
-       "emerging-markets",
-       "employment"
-      ],
-      "why_it_matters": "Sri Lanka's IMF Extended Fund Facility after its 2022 default (2022–2024): The program aimed to raise Sri Lanka's tax-to-GDP ratio from 8.1% in 2021 to 15% by 2025, but the accompanying austerity coincided with unemployment rising from 5.7% to 8.3% between 2022 and 2023. IMF rescue programs have historically come attached to austerity conditions (tax increases, spending cuts, structural reforms) that have often produced short-term economic pain — higher unemployment, reduced public services — even where they are intended to restore longer-term stability."
-     },
-     {
-      "id": "eurozone-periphery-debt-crisis",
-      "name": "Eurozone periphery sovereign bond crisis",
-      "affected_domains": [
-       "government-debt",
-       "banking",
-       "currency",
-       "capital-markets"
-      ],
-      "why_it_matters": "Mario Draghi's 'whatever it takes' pledge (July 2012): The pledge is widely credited as the turning point in the crisis, prompting a steady decline in borrowing costs for Spain, Italy, and other periphery economies in the following months, even though the OMT program itself was never actually activated. Rising bond yields in one eurozone member has historically raised borrowing costs in other members seen as having similar debt vulnerabilities, a contagion dynamic distinct from a single-country crisis."
-     },
-     {
-      "id": "pension-reform-unrest",
-      "name": "Pension/retirement-age reform triggers unrest",
-      "affected_domains": [
-       "social-programs",
-       "pensions",
-       "politics",
-       "fiscal-policy",
-       "labor"
-      ],
-      "why_it_matters": "France's 2010 pension reform under President Sarkozy (September–October 2010): The strikes shut down all twelve of mainland France's oil refineries, leaving roughly one in four fuel stations dry nationwide, and cancelled about half of long-distance trains and up to 50% of flights at major airports before the government passed the reform largely unchanged. Government proposals to raise the statutory retirement age have historically triggered some of the largest and most sustained street protests and strikes a country experiences, often mobilizing unions well beyond those directly representing older workers."
-     },
-     {
-      "id": "municipal-bankruptcy",
-      "name": "Major municipal or county bankruptcy",
-      "affected_domains": [
-       "government-debt",
-       "public-services",
-       "infrastructure",
-       "pensions"
-      ],
-      "why_it_matters": "Jefferson County, Alabama bankruptcy (November 2011 – December 2013): The county cut its government workforce by more than 700 employees by May 2012, and the bankruptcy court wrote off more than $1.4 billion of the debt before the county emerged from bankruptcy in December 2013. A municipal bankruptcy driven by a shrinking tax base and rising legacy retiree costs has historically forced a choice between deep pension cuts and finding outside funding (such as philanthropic support) to soften them, since the two options are not fiscally separable."
-     }
-    ]
-   },
-   "category_context": null,
-   "corroboration": {
-    "tier": "single_source",
-    "source_count": 1,
-    "country_count": 1,
-    "countries": [
-     "Peru"
-    ],
-    "label": "1 source",
-    "scraped_fallback_sources_added": 0
-   },
-   "sources": [
-    {
-     "title": "BCRP aprueba medidas de austeridad para 2027: ¿qué gastos y contrataciones estarán restringidos?",
-     "source_name": "RPP Noticias",
-     "country": "Peru",
-     "language": "Spanish",
-     "url": "https://rpp.pe/economia/economia/bcrp-aprueba-medidas-de-austeridad-para-2027-que-gastos-y-contrataciones-estaran-restringidos-noticia-1724245",
-     "source_type": "rss",
-     "age_hours": 2.4
-    }
-   ]
-  },
-  {
-   "signal_id": "afa7d54acbc462fc",
-   "signal_type": "playbook_corroboration",
-   "headline": "La resistencia de Residencias Caribe: seis meses bajo los escombros para rescatar el último cuerpo",
-   "matched_at": "2026-12-24T15:00:00Z",
+   "headline": "La doble okupación a M., ex funcionario de Hacienda de 75 años, en el centro de Madrid: \"Toda la vida trabajando para el Estado y ahora me lo paga así\"",
+   "matched_at": "2026-12-24T19:41:24Z",
    "matched_language": "es",
    "aspects": [],
    "corroboration": {
@@ -792,7 +744,7 @@
     "source_count": 2,
     "country_count": 2,
     "countries": [
-     "Guatemala",
+     "Spain",
      "Venezuela"
     ],
     "label": "2 sources across 2 countries",
@@ -800,22 +752,22 @@
    },
    "sources": [
     {
+     "title": "La doble okupación a M., ex funcionario de Hacienda de 75 años, en el centro de Madrid: \"Toda la vida trabajando para el Estado y ahora me lo paga así\"",
+     "source_name": "El Mundo",
+     "country": "Spain",
+     "language": "Spanish",
+     "url": "https://www.elmundo.es/madrid/2026/12/24/6b2cf7cefc6c83a37b8b4576.html",
+     "source_type": "rss",
+     "age_hours": 8.4
+    },
+    {
      "title": "La resistencia de Residencias Caribe: seis meses bajo los escombros para rescatar el último cuerpo",
      "source_name": "Efecto Cocuyo",
      "country": "Venezuela",
      "language": "Spanish",
      "url": "https://efectococuyo.com/la-humanidad/la-resistencia-de-residencias-caribe-seis-meses-bajo-los-escombros-para-rescatar-el-ultimo-cuerpo/",
      "source_type": "rss",
-     "age_hours": 3.2
-    },
-    {
-     "title": "El nacimiento ganador del concurso de Prensa Libre es una promesa de amor en Navidad que ilumina toda una cuadra en La Reformita",
-     "source_name": "Prensa Libre",
-     "country": "Guatemala",
-     "language": "Spanish",
-     "url": "https://www.prensalibre.com/vida/escenario/el-nacimiento-ganador-del-concurso-de-prensa-libre-es-una-promesa-de-amor-en-navidad-que-ilumina-toda-una-cuadra-en-la-reformita/",
-     "source_type": "rss",
-     "age_hours": 8.2
+     "age_hours": 8.6
     }
    ],
    "ripple_effect": {
@@ -881,252 +833,139 @@
    "category_context": null
   },
   {
-   "signal_id": "1cb09ad691665eec",
-   "signal_type": "playbook_corroboration",
-   "headline": "Musk’s SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-   "matched_at": "2026-12-24T14:10:07Z",
+   "signal_id": "6afc37cc2a83fccb",
+   "signal_type": "playbook_single_source",
+   "headline": "Connaught Hospital Launches Antimicrobial Stewardship Program to Combat Patient Safety",
+   "matched_at": "2026-12-24T18:49:42Z",
    "matched_language": "en",
-   "aspects": [
-    {
-     "id": "technology.space",
-     "score": 6.0
-    }
-   ],
-   "corroboration": {
-    "tier": "playbook_corroboration",
-    "source_count": 4,
-    "country_count": 4,
-    "countries": [
-     "Israel",
-     "Russia",
-     "Saint Kitts and Nevis",
-     "Ukraine"
+   "aspects": [],
+   "ripple_effect": {
+    "id": "antimicrobial-resistance-economic-threat",
+    "name": "Antimicrobial resistance as an economic threat",
+    "affected_domains": [
+     "public-health",
+     "healthcare",
+     "pharmaceuticals",
+     "agriculture",
+     "regulation"
     ],
-    "label": "4 sources across 4 countries",
+    "historical_precedents": [
+     {
+      "period": "2019",
+      "event": "Global burden-of-disease estimate for bacterial antimicrobial resistance",
+      "what_happened": "A global analysis found bacterial antimicrobial resistance (AMR) was directly responsible for an estimated 1.27 million deaths worldwide in 2019 and was associated with roughly 4.95 million deaths that year overall, with Sub-Saharan Africa (23.7 per 100,000) and South Asia (21.5 per 100,000) recording the highest death rates.",
+      "market_impact": "The World Bank projected that, left unaddressed, AMR could raise global healthcare costs by roughly $1 trillion and cause annual global economic losses of $1–3.4 trillion by 2030, while the WHO has cited projections warning of up to 10 million deaths a year globally by 2050 without intervention."
+     },
+     {
+      "period": "2015",
+      "event": "European Centre for Disease Prevention and Control (ECDC) EU/EEA burden estimate",
+      "what_happened": "ECDC documented 671,689 infections in the EU and European Economic Area caused by antibiotic-resistant bacteria in 2015.",
+      "market_impact": "Those infections were estimated to have caused 33,110 deaths that year — a toll comparable to the combined burden of several other major infectious diseases in the EU — and contributed to sustained EU-level policy pushes for new antibiotic development incentives given weak commercial returns on new antibiotics held in reserve rather than sold at volume."
+     }
+    ],
+    "possibility_chains": [
+     "Weak commercial incentives for new antibiotic R&D — since new antibiotics are typically held in reserve for resistant cases rather than sold at high volume — have historically led several large drugmakers to exit antibiotic development entirely.",
+     "Hospitals facing rising drug-resistant infection rates have historically incurred longer average patient stays and higher per-case treatment costs than for equivalent non-resistant infections.",
+     "Agricultural antibiotic use, which is large relative to human medical use, has historically been a recurring target of AMR-focused regulation once resistance trends draw sustained policy attention."
+    ],
+    "why_it_matters": "European Centre for Disease Prevention and Control (ECDC) EU/EEA burden estimate (2015): Those infections were estimated to have caused 33,110 deaths that year — a toll comparable to the combined burden of several other major infectious diseases in the EU — and contributed to sustained EU-level policy pushes for new antibiotic development incentives given weak commercial returns on new antibiotics held in reserve rather than sold at volume. Weak commercial incentives for new antibiotic R&D — since new antibiotics are typically held in reserve for resistant cases rather than sold at high volume — have historically led several large drugmakers to exit antibiotic development entirely.",
+    "linked_playbooks": [
+     {
+      "id": "sterile-injectable-drug-quality-crisis",
+      "name": "Sterile injectable / compounded drug contamination crisis",
+      "affected_domains": [
+       "public-health",
+       "healthcare",
+       "pharmaceuticals",
+       "regulation",
+       "manufacturing"
+      ],
+      "why_it_matters": "New England Compounding Center (NECC) fungal meningitis outbreak (August–October 2012): NECC's president and head pharmacist were later convicted on racketeering charges (sentenced in 2017 to 9 and 8 years respectively), a $200 million civil settlement was approved for victims and families in May 2015, and Congress responded with the Drug Quality and Security Act, signed November 27, 2013, giving the FDA new authority to regulate large-scale compounding pharmacies. A quality or contamination failure at a single concentrated generic or injectable-drug manufacturer has historically caused shortages that ripple across the whole national market for that drug, given how concentrated sterile injectable manufacturing is among a small number of plants."
+     },
+     {
+      "id": "pharmaceutical-patent-cliff",
+      "name": "Pharmaceutical patent cliff and blockbuster drug revenue loss",
+      "affected_domains": [
+       "public-health",
+       "healthcare",
+       "pharmaceuticals",
+       "capital-markets",
+       "regulation"
+      ],
+      "why_it_matters": "Lipitor (atorvastatin) patent expiration (1996–2012 (US patent expired November 30, 2011)): Generic prices stayed relatively elevated during that initial exclusivity window, then fell sharply once additional manufacturers entered in May 2012, pushing a month's supply down toward standard generic pricing of $10 or less — illustrating the two-stage price collapse (moderate initial generic discount, then a much steeper one once multiple generic makers compete) that characterizes a typical pharmaceutical patent-cliff event. A cluster of blockbuster drugs (defined in the industry as over $1 billion in annual sales) losing patent protection in the same multi-year window has historically pushed large pharmaceutical companies toward M&A, portfolio diversification, and 'evergreening' strategies (new formulations or delivery mechanisms) to offset the revenue drop."
+     }
+    ]
+   },
+   "category_context": null,
+   "corroboration": {
+    "tier": "single_source",
+    "source_count": 2,
+    "country_count": 2,
+    "countries": [
+     "Jamaica",
+     "Sierra Leone"
+    ],
+    "label": "2 sources across 2 countries",
     "scraped_fallback_sources_added": 1
    },
    "sources": [
     {
-     "title": "Musk’s SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-     "source_name": "WINN Media (WINN FM 98.9)",
-     "country": "Saint Kitts and Nevis",
+     "title": "Connaught Hospital Launches Antimicrobial Stewardship Program to Combat Patient Safety",
+     "source_name": "Sierraloaded",
+     "country": "Sierra Leone",
      "language": "English",
-     "url": "https://www.winnmediaskn.com/musks-spacex-says-it-restricted-satellite-speeds-in-ukraine-over-drone-warfare/",
+     "url": "https://sierraloaded.sl/local/connaught-hospital-launch-antimicrobial/",
      "source_type": "rss",
-     "age_hours": 4.0
+     "age_hours": 9.2
     },
     {
-     "title": "Russia Unlikely to Attack NATO at This Stage, Alliance Says It Is Learning From Ukraine",
-     "source_name": "Kyiv Post",
-     "country": "Ukraine",
+     "title": "CARPHA lab to strengthen regional fight against antimicrobial resistance",
+     "source_name": "Jamaica Gleaner",
+     "country": "Jamaica",
      "language": "English",
-     "url": "https://www.kyivpost.com/post/93816",
-     "source_type": "rss",
-     "age_hours": 10.3
-    },
-    {
-     "title": "Ukraine ‘extensively’ misused Starlink for drone warfare – SpaceX",
-     "source_name": "RT (Russia Today)",
-     "country": "Russia",
-     "language": "English (multiple language editions)",
-     "url": "https://rt-english.com/news/650522-spacex-ukraine-stralink-violations/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-     "source_type": "rss",
-     "age_hours": 14.3
-    },
-    {
-     "title": "Adapting to drone warfare: Easier said than done - analysisRead more...",
-     "source_name": "i24NEWS",
-     "country": "Israel",
-     "language": "English/French/Arabic",
-     "url": "https://www.i24news.tv/en/news/analysis-opinion/artc-adapting-to-drone-warfare-easier-said-than-done-analysis",
+     "url": "https://jamaica-gleaner.com/article/news/20260812/carpha-lab-strengthen-regional-fight-against-antimicrobial-resistance",
      "source_type": "scraped_fallback",
      "age_hours": null
     }
-   ],
-   "ripple_effect": {
-    "id": "military-drone-technology-defense-disruption",
-    "name": "Cheap military drone technology and defense-industry disruption",
-    "affected_domains": [
-     "defense",
-     "national-security",
-     "manufacturing",
-     "geopolitics"
-    ],
-    "historical_precedents": [
-     {
-      "period": "September - November 2020",
-      "event": "Azerbaijan's drone-led offensive in the Second Nagorno-Karabakh War",
-      "what_happened": "During the 2020 Nagorno-Karabakh war, Azerbaijan made extensive use of Turkish Bayraktar TB2 armed reconnaissance drones and Israeli loitering munitions, using drones to locate Armenian and Artsakh military positions and supply routes for follow-on artillery strikes; the war ended with an Armenian defeat and a Russian-brokered ceasefire on November 10, 2020.",
-      "market_impact": "Azerbaijan's widespread and effective drone use was widely credited as crucial in determining the conflict's outcome; the Bayraktar TB2 subsequently became one of the most export-successful combat drones in the world, with new orders and deliveries following from Morocco, Ethiopia, Kyrgyzstan, Somalia, Pakistan, Poland, the UAE, and more than a dozen other countries within the following two years, and having logged over 1 million cumulative flight hours globally by December 2024."
-     }
-    ],
-    "possibility_chains": [
-     "A conflict that demonstrates the battlefield effectiveness of a relatively low-cost weapons technology has historically prompted a wave of export orders for that technology from countries observing the outcome, well beyond the original combatants.",
-     "The demonstrated success of cheap, expendable drones against expensive legacy military hardware (armor, air-defense systems) has historically prompted defense ministries to reallocate procurement budgets toward drone and counter-drone capabilities.",
-     "Rapid proliferation of an effective new weapons technology among smaller or less-resourced military powers has historically narrowed the capability gap with larger conventional militaries faster than traditional arms-procurement cycles would predict."
-    ],
-    "why_it_matters": "Azerbaijan's drone-led offensive in the Second Nagorno-Karabakh War (September - November 2020): Azerbaijan's widespread and effective drone use was widely credited as crucial in determining the conflict's outcome; the Bayraktar TB2 subsequently became one of the most export-successful combat drones in the world, with new orders and deliveries following from Morocco, Ethiopia, Kyrgyzstan, Somalia, Pakistan, Poland, the UAE, and more than a dozen other countries within the following two years, and having logged over 1 million cumulative flight hours globally by December 2024. A conflict that demonstrates the battlefield effectiveness of a relatively low-cost weapons technology has historically prompted a wave of export orders for that technology from countries observing the outcome, well beyond the original combatants.",
-    "linked_playbooks": [
-     {
-      "id": "defense-spending-rearmament-surge",
-      "name": "National rearmament / defense spending surge",
-      "affected_domains": [
-       "defense",
-       "fiscal-policy",
-       "manufacturing",
-       "geopolitics"
-      ],
-      "why_it_matters": "Germany's 'Zeitenwende' defense policy shift (February 2022 – 2024): The announcement marked a historic reversal of Germany's post-WWII restraint on military spending and was followed by German defense contractors reporting substantially higher order backlogs in subsequent years. A major security shock in a region has historically prompted neighboring or allied countries to announce sizable defense spending increases in the following weeks, even though actually building and delivering new military hardware has typically taken years."
-     }
-    ]
-   },
-   "category_context": null
+   ]
   },
   {
-   "signal_id": "753e9ac631f26d40",
-   "signal_type": "playbook_corroboration",
-   "headline": "‘Very difficult’ Miami talks – and the US-China trade truce that nearly unravelled",
-   "matched_at": "2026-12-24T13:59:06Z",
+   "signal_id": "7afec5e00857fe29",
+   "signal_type": "playbook_single_source",
+   "headline": "Senator Richard Blumenthal looked straight at Vladimir Putin from the floor of the United States Senate and told him, “You will not conquer Ukraine",
+   "matched_at": "2026-12-24T17:09:35Z",
    "matched_language": "en",
    "aspects": [
     {
-     "id": "geopolitics.diplomacy",
+     "id": "politics.legislation",
      "score": 3.0
-    },
-    {
-     "id": "economy.trade",
-     "score": 2.0
-    }
-   ],
-   "corroboration": {
-    "tier": "playbook_corroboration",
-    "source_count": 2,
-    "country_count": 2,
-    "countries": [
-     "China",
-     "United States"
-    ],
-    "label": "2 sources across 2 countries",
-    "scraped_fallback_sources_added": 0
-   },
-   "sources": [
-    {
-     "title": "‘Very difficult’ Miami talks – and the US-China trade truce that nearly unravelled",
-     "source_name": "South China Morning Post",
-     "country": "China",
-     "language": "English",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3379280/very-difficult-miami-talks-and-us-china-trade-truce-nearly-unravelled",
-     "source_type": "rss",
-     "age_hours": 4.2
-    },
-    {
-     "title": "Trump announces extension of Chinese trade deal",
-     "source_name": "NBC News",
-     "country": "United States",
-     "language": "English",
-     "url": "https://www.nbcnews.com/nightly-news/video/trump-announces-extension-of-chinese-trade-deal-275819077937",
-     "source_type": "rss",
-     "age_hours": 17.5
     }
    ],
    "ripple_effect": {
-    "id": "chip-export-controls",
-    "name": "Semiconductor export controls",
+    "id": "major-economy-sanctions",
+    "name": "Sanctions imposed on a major economy",
     "affected_domains": [],
     "historical_precedents": [
      {
-      "period": "October 2022 and following",
-      "event": "U.S. export controls on advanced semiconductors and chipmaking equipment to China",
-      "what_happened": "The U.S. restricted sales of advanced AI chips and the equipment used to manufacture leading-edge semiconductors to Chinese customers, later tightening the rules further.",
-      "market_impact": "Affected chipmakers reported lost China revenue in subsequent earnings, and China accelerated its own domestic chipmaking investment; some equipment makers had to write down inventory that could no longer be shipped."
+      "period": "2022",
+      "event": "Western sanctions on Russia following its invasion of Ukraine",
+      "what_happened": "The U.S., EU, and allies imposed sweeping sanctions on Russia's financial system, energy exports, and access to Western technology, and froze a large share of Russia's foreign-currency reserves.",
+      "market_impact": "European natural gas prices spiked to record highs as Russian pipeline gas supply to Europe fell sharply over the following year, and European governments spent heavily to secure alternative energy supplies and shield consumers from higher bills."
      },
      {
-      "period": "July 2019",
-      "event": "Japan's export controls on South Korea",
-      "what_happened": "Amid a diplomatic dispute over WWII-era forced-labor compensation rulings, Japan imposed export-license requirements (with roughly a 90-day review) on three materials critical to semiconductor and display manufacturing — fluorinated polyimide, photoresist, and hydrogen fluoride — that South Korea sourced 84.5% and 93.2% of (for polyimide and photoresist respectively) from Japan.",
-      "market_impact": "Samsung and SK Hynix, which together accounted for roughly 72% of global DRAM output at the time, faced procurement uncertainty; Samsung reported a 12.4% year-on-year operating profit decline in Q3 2019, partly linked to the disruption. South Korea responded by diversifying sourcing to Belgium, the U.S., and Taiwan and accelerating domestic material production — showing that critical-material export controls, not just chip export bans, are a lever any technologically advanced exporter can use, not only the U.S."
+      "period": "2010s",
+      "event": "International sanctions on Iran over its nuclear program",
+      "what_happened": "A series of U.S. and international sanctions restricted Iran's ability to sell oil and access the global banking system.",
+      "market_impact": "Iranian oil exports fell sharply, though global oil prices were also affected by supply from other producers filling the gap; Iran's own currency and economy experienced significant strain during the most restrictive sanctions periods."
      }
     ],
     "possibility_chains": [
-     "Export controls on a critical technology have historically prompted the restricted country to accelerate investment in domestic alternatives, a process that has typically taken years rather than months to meaningfully close the gap.",
-     "Companies that derive significant revenue from the restricted market have historically seen near-term earnings impact disclosed in their next quarterly results.",
-     "Tighter controls on one link in a global supply chain (such as chipmaking equipment) have historically had ripple effects on downstream industries that depend on the restricted technology, including automakers and consumer electronics makers."
+     "Sanctions targeting a major energy or commodity exporter have historically tightened global supply of that commodity, which has often (though not always, depending on how much other producers can offset the loss) pushed prices higher.",
+     "Sanctioned countries have historically sought alternative trading partners and payment systems over time, a process that has typically reduced — but not eliminated — the sanctions' economic impact the longer they remain in place.",
+     "Countries or companies that depended heavily on trade with the sanctioned economy have historically faced their own adjustment costs, not just the sanctioned party."
     ],
-    "why_it_matters": "Japan's export controls on South Korea (July 2019): Samsung and SK Hynix, which together accounted for roughly 72% of global DRAM output at the time, faced procurement uncertainty; Samsung reported a 12.4% year-on-year operating profit decline in Q3 2019, partly linked to the disruption. South Korea responded by diversifying sourcing to Belgium, the U.S., and Taiwan and accelerating domestic material production — showing that critical-material export controls, not just chip export bans, are a lever any technologically advanced exporter can use, not only the U.S. Export controls on a critical technology have historically prompted the restricted country to accelerate investment in domestic alternatives, a process that has typically taken years rather than months to meaningfully close the gap.",
+    "why_it_matters": "International sanctions on Iran over its nuclear program (2010s): Iranian oil exports fell sharply, though global oil prices were also affected by supply from other producers filling the gap; Iran's own currency and economy experienced significant strain during the most restrictive sanctions periods. Sanctions targeting a major energy or commodity exporter have historically tightened global supply of that commodity, which has often (though not always, depending on how much other producers can offset the loss) pushed prices higher.",
     "linked_playbooks": []
-   },
-   "category_context": null
-  },
-  {
-   "signal_id": "a51e869156389709",
-   "signal_type": "playbook_single_source",
-   "headline": "Guinée-Bissau: grâce pour neuf condamnés, dont sept militaires impliqués dans le putsch manqué de 2022",
-   "matched_at": "2026-12-24T13:01:00Z",
-   "matched_language": "fr",
-   "aspects": [
-    {
-     "id": "politics.leadership",
-     "score": 2.0
-    }
-   ],
-   "ripple_effect": {
-    "id": "coup-regime-change-trade",
-    "name": "Coup or abrupt regime change disrupting trade relationships",
-    "affected_domains": [
-     "geopolitics",
-     "trade",
-     "mining-raw-materials",
-     "currency",
-     "banking-financial-stability",
-     "diplomacy"
-    ],
-    "historical_precedents": [
-     {
-      "period": "July 2023",
-      "event": "Niger military coup",
-      "what_happened": "On 26 July 2023, General Abdourahamane Tchiani led the presidential guard in removing President Mohamed Bazoum and installed a military council. The regional bloc ECOWAS responded with an ultimatum, then sanctions including closed land and air borders, a no-fly zone on commercial flights, suspension of financial transactions, and asset freezes; Nigeria cut electricity supply to Niger on 2 August 2023.",
-      "market_impact": "The West African regional central bank cancelled a planned 30 billion CFA franc (about $51 million) bond issuance for Niger, and the World Bank suspended disbursements to the country. Niger is a significant global uranium exporter, and the coup raised questions over the operations of French nuclear fuel company Orano's mining activities there."
-     },
-     {
-      "period": "February 2021",
-      "event": "Myanmar military coup",
-      "what_happened": "Senior General Min Aung Hlaing seized power on 1 February 2021, detaining civilian leader Aung San Suu Kyi and other elected officials. The Biden administration imposed sanctions on military leaders on 11 February 2021 and froze $1 billion in Myanmar government assets held in the U.S.",
-      "market_impact": "Foreign direct investment into Myanmar fell 22% to $3.8 billion in fiscal year 2020, and major foreign investors withdrew: Japan's Kirin ended a $1.7 billion brewery joint venture, Thailand's Amata halted a $1 billion industrial zone project, and India's Adani Ports terminated a $127 million port investment. The Yangon Stock Exchange suspended trading, and property sales reportedly dropped by nearly 100%."
-     }
-    ],
-    "possibility_chains": [
-     "A coup in a country that is a significant exporter of a specific commodity has historically raised questions about the continuity of that country's mining, energy, or agricultural exports, even when physical production is not immediately disrupted.",
-     "Coups have historically triggered sanctions and suspended aid or financing from regional blocs and international lenders, adding fiscal strain on top of the immediate political disruption.",
-     "Foreign companies operating in a country that experiences a coup have historically paused or withdrawn planned investment until the new government's posture toward existing contracts and foreign ownership becomes clearer."
-    ],
-    "why_it_matters": "Myanmar military coup (February 2021): Foreign direct investment into Myanmar fell 22% to $3.8 billion in fiscal year 2020, and major foreign investors withdrew: Japan's Kirin ended a $1.7 billion brewery joint venture, Thailand's Amata halted a $1 billion industrial zone project, and India's Adani Ports terminated a $127 million port investment. The Yangon Stock Exchange suspended trading, and property sales reportedly dropped by nearly 100%. A coup in a country that is a significant exporter of a specific commodity has historically raised questions about the continuity of that country's mining, energy, or agricultural exports, even when physical production is not immediately disrupted.",
-    "linked_playbooks": [
-     {
-      "id": "major-economy-sanctions",
-      "name": "Sanctions imposed on a major economy",
-      "affected_domains": [],
-      "why_it_matters": "International sanctions on Iran over its nuclear program (2010s): Iranian oil exports fell sharply, though global oil prices were also affected by supply from other producers filling the gap; Iran's own currency and economy experienced significant strain during the most restrictive sanctions periods. Sanctions targeting a major energy or commodity exporter have historically tightened global supply of that commodity, which has often (though not always, depending on how much other producers can offset the loss) pushed prices higher."
-     },
-     {
-      "id": "diplomatic-rupture-major-power",
-      "name": "Diplomatic rupture between major regional powers",
-      "affected_domains": [
-       "diplomacy",
-       "trade",
-       "shipping-transportation",
-       "currency",
-       "geopolitics",
-       "banking-financial-stability"
-      ],
-      "why_it_matters": "Saudi Arabia severs relations with Iran (January 2016): The rupture deepened the broader Saudi-Iran regional rivalry playing out through proxy conflicts in Yemen, Syria, and elsewhere; relations were not restored until a China-brokered agreement announced 10 March 2023, with embassies reopening in Riyadh in June 2023 and Tehran in August 2023. A sudden severing of diplomatic relations between neighboring major economies has historically disrupted direct trade, aviation, and financial flows between them, forcing rerouting of commerce through third countries at added cost."
-     },
-     {
-      "id": "currency-crisis",
-      "name": "Sharp currency devaluation / currency crisis",
-      "affected_domains": [],
-      "why_it_matters": "Turkish lira crisis (2018): The lira lost roughly 30–40% of its value against the U.S. dollar over the year, sharply raising the cost of imports and foreign-currency debt for Turkish businesses. A sharp currency devaluation has historically made imported goods, including fuel and food, significantly more expensive for consumers and businesses in the affected country."
-     }
-    ]
    },
    "category_context": null,
    "corroboration": {
@@ -1134,22 +973,221 @@
     "source_count": 1,
     "country_count": 1,
     "countries": [
-     "Senegal"
+     "Zambia"
     ],
     "label": "1 source",
     "scraped_fallback_sources_added": 0
    },
    "sources": [
     {
-     "title": "Guinée-Bissau: grâce pour neuf condamnés, dont sept militaires impliqués dans le putsch manqué de 2022",
-     "source_name": "Dakaractu",
-     "country": "Senegal",
-     "language": "French",
-     "url": "https://www.dakaractu.com/Guinee-Bissau-grace-pour-neuf-condamnes-dont-sept-militaires-impliques-dans-le-putsch-manque-de-2022_a279633.html",
+     "title": "Senator Richard Blumenthal looked straight at Vladimir Putin from the floor of the United States Senate and told him, “You will not conquer Ukraine",
+     "source_name": "Zambian Observer",
+     "country": "Zambia",
+     "language": "English",
+     "url": "https://zambianobserver.com/senator-richard-blumenthal-looked-straight-at-vladimir-putin-from-the-floor-of-the-united-states-senate-and-told-him-you-will-not-conquer-ukraine/",
      "source_type": "rss",
-     "age_hours": 5.1
+     "age_hours": 10.9
     }
    ]
+  },
+  {
+   "signal_id": "05ed17abd49d3975",
+   "signal_type": "playbook_corroboration",
+   "headline": "Viktminskningstabletter lanseras – öppnar för ny patientgrupp",
+   "matched_at": "2026-12-24T15:50:39Z",
+   "matched_language": "en",
+   "aspects": [],
+   "corroboration": {
+    "tier": "playbook_corroboration",
+    "source_count": 3,
+    "country_count": 3,
+    "countries": [
+     "Denmark",
+     "Poland",
+     "Sweden"
+    ],
+    "label": "3 sources across 3 countries",
+    "scraped_fallback_sources_added": 1
+   },
+   "sources": [
+    {
+     "title": "Viktminskningstabletter lanseras – öppnar för ny patientgrupp",
+     "source_name": "TV4 (Sweden)",
+     "country": "Sweden",
+     "language": "Swedish",
+     "url": "https://www.tv4.se/artikel/2ZHPIOwHouUGoYik6q02wo/viktminskningstabletter-lanseras-i-sverige-oeppnar-foer-ny-patientgrupp",
+     "source_type": "rss",
+     "age_hours": 12.2
+    },
+    {
+     "title": "Ozempic może zniszczyć twoje święta. Nie pozwól mu",
+     "source_name": "Newsweek Polska",
+     "country": "Poland",
+     "language": "Polish",
+     "url": "https://www.newsweek.pl/zdrowie-i-nauka/zdrowie/ozempic-moze-zniszczyc-twoje-swieta-eksperci-radza-jak-tego-uniknac/nklt4ex",
+     "source_type": "rss",
+     "age_hours": 22.5
+    },
+    {
+     "title": "Amerikansk gigant udfordrer Novo Nordisk i Danmark med 'dybt problematisk' kampagne",
+     "source_name": "DR (Danmarks Radio)",
+     "country": "Denmark",
+     "language": "Danish",
+     "url": "https://www.dr.dk/nyheder/penge/ny-kampagne-fra-novo-rival-faar-kritik-de-vil-bare-saelge-vaegttabsmedicin",
+     "source_type": "scraped_fallback",
+     "age_hours": null
+    }
+   ],
+   "ripple_effect": {
+    "id": "glp1-obesity-drug-market-shift",
+    "name": "GLP-1 obesity/diabetes drugs reshaping healthcare cost and pharma markets",
+    "affected_domains": [
+     "public-health",
+     "healthcare",
+     "pharmaceuticals",
+     "capital-markets",
+     "insurance"
+    ],
+    "historical_precedents": [
+     {
+      "period": "2022–2025",
+      "event": "Novo Nordisk's Ozempic/Wegovy-driven rise to Europe's most valuable company, then competitive erosion",
+      "what_happened": "Demand for Novo Nordisk's GLP-1 drugs Ozempic (approved for diabetes, widely used off-label for weight loss) and Wegovy (approved for obesity) grew so rapidly that weight-loss drugs made up 55% of the company's 2023 revenue and its first-half 2023 profit rose 45% year-over-year; by March 2024 the company reached a $604 billion market capitalization, the 12th most valuable company in the world, and by April 2024 its roughly $570 billion market cap exceeded the size of Denmark's entire economy, with its roughly $2.3 billion Danish corporate tax bill alone driving nearly all of Denmark's measured economic growth that year.",
+      "market_impact": "US list prices for these drugs ran far above prices charged elsewhere (Ozempic around $969/month in the US versus $155 in Canada and $59 in Germany; Wegovy around $1,349/month in the US versus $140 in Germany and $92 in the UK), fueling a US health-insurance and employer-benefit-design debate over covering the drugs at scale; by July 2025, rising competitor pressure had pushed Novo down to the fifth most valuable drugmaker by market cap, prompting a CEO change effective August 7, 2025."
+     }
+    ],
+    "possibility_chains": [
+     "A single drug class becoming a large share of a national economy's growth, as with Novo Nordisk and Denmark, has historically made that country's headline GDP figures unusually sensitive to one company's product cycle.",
+     "Insurers and employers facing a costly new high-demand drug class have historically responded first with coverage restrictions (prior authorization, BMI thresholds) before broadening access as production scales and price competition emerges.",
+     "A manufacturer's inability to keep pace with demand for a breakout drug has historically triggered shortages, compounding-pharmacy workarounds, and counterfeit-product risk in the gap before supply catches up."
+    ],
+    "why_it_matters": "Novo Nordisk's Ozempic/Wegovy-driven rise to Europe's most valuable company, then competitive erosion (2022–2025): US list prices for these drugs ran far above prices charged elsewhere (Ozempic around $969/month in the US versus $155 in Canada and $59 in Germany; Wegovy around $1,349/month in the US versus $140 in Germany and $92 in the UK), fueling a US health-insurance and employer-benefit-design debate over covering the drugs at scale; by July 2025, rising competitor pressure had pushed Novo down to the fifth most valuable drugmaker by market cap, prompting a CEO change effective August 7, 2025. A single drug class becoming a large share of a national economy's growth, as with Novo Nordisk and Denmark, has historically made that country's headline GDP figures unusually sensitive to one company's product cycle.",
+    "linked_playbooks": [
+     {
+      "id": "pharmaceutical-patent-cliff",
+      "name": "Pharmaceutical patent cliff and blockbuster drug revenue loss",
+      "affected_domains": [
+       "public-health",
+       "healthcare",
+       "pharmaceuticals",
+       "capital-markets",
+       "regulation"
+      ],
+      "why_it_matters": "Lipitor (atorvastatin) patent expiration (1996–2012 (US patent expired November 30, 2011)): Generic prices stayed relatively elevated during that initial exclusivity window, then fell sharply once additional manufacturers entered in May 2012, pushing a month's supply down toward standard generic pricing of $10 or less — illustrating the two-stage price collapse (moderate initial generic discount, then a much steeper one once multiple generic makers compete) that characterizes a typical pharmaceutical patent-cliff event. A cluster of blockbuster drugs (defined in the industry as over $1 billion in annual sales) losing patent protection in the same multi-year window has historically pushed large pharmaceutical companies toward M&A, portfolio diversification, and 'evergreening' strategies (new formulations or delivery mechanisms) to offset the revenue drop."
+     },
+     {
+      "id": "aging-population-healthcare-cost-capacity",
+      "name": "Aging population driving healthcare system cost and capacity pressure",
+      "affected_domains": [
+       "public-health",
+       "healthcare",
+       "fiscal-policy",
+       "demographics",
+       "pensions"
+      ],
+      "why_it_matters": "Japan's healthcare spending rise under a super-aged population (2008–2018): Japan introduced a dedicated long-term care insurance system (Kaigo-Hoken), funded partly by a roughly 2% income contribution from residents over 40 and administered by municipal governments, specifically to fund elderly care costs separately from general health insurance as the aging-driven cost pressure became structural rather than cyclical; by 2016 the system was allocating tens of billions of dollars annually toward long-term care expenditures. A country crossing the 'super-aged society' threshold (21%+ population 65+) has historically required either new dedicated funding mechanisms, as with Japan's long-term-care insurance, or rising general healthcare spending as a share of GDP, or both."
+     }
+    ]
+   },
+   "category_context": null
+  },
+  {
+   "signal_id": "b8976dc2e845bb30",
+   "signal_type": "playbook_corroboration",
+   "headline": "Governo confirma aumento do salário mínimo para R$ 1.743 em 2027",
+   "matched_at": "2026-12-24T15:39:30Z",
+   "matched_language": "pt",
+   "aspects": [
+    {
+     "id": "society.labor",
+     "score": 6.0
+    }
+   ],
+   "corroboration": {
+    "tier": "playbook_corroboration",
+    "source_count": 2,
+    "country_count": 2,
+    "countries": [
+     "Brazil",
+     "Georgia"
+    ],
+    "label": "2 sources across 2 countries",
+    "scraped_fallback_sources_added": 0
+   },
+   "sources": [
+    {
+     "title": "Governo confirma aumento do salário mínimo para R$ 1.743 em 2027",
+     "source_name": "Veja",
+     "country": "Brazil",
+     "language": "Portuguese",
+     "url": "https://veja.abril.com.br/economia/governo-confirma-aumento-do-salario-minimo-para-r-1-743-em-2027/",
+     "source_type": "rss",
+     "age_hours": 12.4
+    },
+    {
+     "title": "Azerbaijan raises minimum wage to $290 a month",
+     "source_name": "OC Media",
+     "country": "Georgia",
+     "language": "English",
+     "url": "https://oc-media.org/azerbaijan-raises-minimum-wage-to-290-a-month/",
+     "source_type": "rss",
+     "age_hours": 16.9
+    }
+   ],
+   "ripple_effect": {
+    "id": "minimum-wage-policy-shift",
+    "name": "Minimum wage policy shift",
+    "affected_domains": [
+     "employment",
+     "consumer-spending",
+     "inflation",
+     "politics"
+    ],
+    "historical_precedents": [
+     {
+      "period": "2012 (origin) – ongoing",
+      "event": "\"Fight for $15\" movement",
+      "what_happened": "The movement began in November 2012 when over 100 fast-food workers walked off the job in New York City demanding a $15 hourly wage and the right to unionize, at a time when the federal minimum wage had been frozen at $7.25 since 2009; it grew into coordinated multi-city strikes, including an April 2015 day of action across more than 200 cities that organizers called the largest protest by low-wage workers in US history.",
+      "market_impact": "By the mid-2020s seventeen US states plus Washington, D.C. had adopted $15-or-higher minimum wages, with organizers estimating roughly 26 million workers received a combined $151 billion in raises traceable to the movement's pressure on state and local policy."
+     },
+     {
+      "period": "2014–2019",
+      "event": "Seattle becomes the first major US city to adopt a $15 minimum wage",
+      "what_happened": "Seattle's city council, led by councilmember Kshama Sawant, passed an ordinance phasing in a $15 minimum wage starting in 2014, with the wage rising further to $15.45 in 2018 and $16 in 2019 under the city's indexing formula.",
+      "market_impact": "University of Washington and other researchers studying Seattle's rollout found no measurable decline in overall employment as the wage floor rose, making Seattle a frequently cited case study in the broader minimum-wage debate."
+     }
+    ],
+    "possibility_chains": [
+     "A minimum wage increase in one large city or state has historically prompted advocacy campaigns citing it as precedent for similar increases elsewhere, spreading policy change faster than pure economic modeling alone would predict.",
+     "Employers in low-margin, labor-intensive sectors (fast food, retail, hospitality) have historically responded to minimum wage increases through some combination of price increases, reduced hours, and accelerated investment in self-service or automation technology, with the mix varying by study and locality.",
+     "Higher minimum wages have historically raised the wage floor workers use as a reference point in unrelated wage negotiations nearby, a \"lighthouse effect\" observed in several minimum-wage studies."
+    ],
+    "why_it_matters": "Seattle becomes the first major US city to adopt a $15 minimum wage (2014–2019): University of Washington and other researchers studying Seattle's rollout found no measurable decline in overall employment as the wage floor rose, making Seattle a frequently cited case study in the broader minimum-wage debate. A minimum wage increase in one large city or state has historically prompted advocacy campaigns citing it as precedent for similar increases elsewhere, spreading policy change faster than pure economic modeling alone would predict.",
+    "linked_playbooks": [
+     {
+      "id": "gig-economy-worker-classification",
+      "name": "Gig-economy worker classification ruling",
+      "affected_domains": [
+       "employment",
+       "technology",
+       "law-regulation",
+       "consumer-spending"
+      ],
+      "why_it_matters": "California's Proposition 22 and its multi-year court challenge (November 2020 – July 2024): The nearly four-year legal uncertainty over Proposition 22's validity was itself a business risk for Uber, Lyft, DoorDash, and Instacart, which had spent over $200 million campaigning for the measure; its eventual affirmation cemented independent-contractor status for California gig drivers and became a template gig companies pushed for in other US states. A court or ballot-measure ruling on gig-worker classification in one jurisdiction has historically become a reference point cited by both labor advocates and gig companies lobbying for similar outcomes elsewhere, spreading the policy debate beyond the original jurisdiction."
+     },
+     {
+      "id": "great-resignation-labor-shortage",
+      "name": "Broad-based voluntary quits wave / labor shortage",
+      "affected_domains": [
+       "employment",
+       "inflation",
+       "consumer-spending"
+      ],
+      "why_it_matters": "The \"Great Resignation\" in the United States (March 2021 – mid-2023): Employers responded with the fastest wage growth in two decades — 4.5% year-over-year in December 2021 — while hospitality, healthcare, and education faced acute staffing shortages that pushed many businesses to accelerate investment in automation and self-service technology; quits rates did not return to pre-pandemic 2019 norms until mid-2023. A sustained period of unusually high voluntary quits has historically coincided with faster wage growth, as employers compete harder to retain and attract staff in a tight labor market."
+     }
+    ]
+   },
+   "category_context": null
   },
   {
    "signal_id": "b9873c320da6f88b",
@@ -1232,7 +1270,7 @@
      "language": "English",
      "url": "https://timeskuwait.com/jazeera-airways-launches-new-year-sale-with-up-to-30-off-all-seats-on-all-flights/",
      "source_type": "rss",
-     "age_hours": 5.2
+     "age_hours": 15.2
     }
    ]
   },
@@ -1311,114 +1349,7 @@
      "language": "English",
      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
      "source_type": "rss",
-     "age_hours": 8.1
-    }
-   ]
-  },
-  {
-   "signal_id": "41a6c8b142926cf7",
-   "signal_type": "playbook_single_source",
-   "headline": "China patrols near Sabina Shoal in push for routine presence in contested waters",
-   "matched_at": "2026-12-24T09:18:46Z",
-   "matched_language": "en",
-   "aspects": [],
-   "ripple_effect": {
-    "id": "south-china-sea-dispute",
-    "name": "South China Sea territorial and shipping dispute",
-    "affected_domains": [
-     "shipping-transportation",
-     "energy",
-     "diplomacy",
-     "geopolitics",
-     "trade"
-    ],
-    "historical_precedents": [
-     {
-      "period": "2013–2016",
-      "event": "Philippines v. China Permanent Court of Arbitration case",
-      "what_happened": "The Philippines brought a case to the Permanent Court of Arbitration in The Hague in January 2013 challenging China's expansive 'nine-dash line' claim over most of the South China Sea. The tribunal ruled on 12 July 2016 that China's historic-rights claim had no lawful basis under the UN Convention on the Law of the Sea, and that none of the disputed Spratly Islands features qualified as islands generating their own exclusive economic zone.",
-      "market_impact": "China rejected the ruling as null and void and continued its island-building and patrol activities in the disputed waters. The ruling did not resolve the underlying dispute, and multiple claimant states (Vietnam, Malaysia, Brunei, Taiwan) continue to assert overlapping claims to parts of the same waters, through which a large share of global seaborne trade transits."
-     }
-    ],
-    "possibility_chains": [
-     "Escalation of naval or coast guard confrontations in the South China Sea has historically raised shipping insurers' and carriers' attention to route risk in a corridor that carries a very large share of world seaborne trade, given the absence, so far, of a sustained blockade in the disputed waters.",
-     "Legal rulings against a claimant state in international tribunals have historically been rejected by the losing party when core territorial claims are involved, meaning such rulings have tended to shape diplomatic and legal leverage over years rather than immediately resolve the dispute.",
-     "Long-running territorial disputes in contested waters have historically constrained joint oil and gas exploration in the same areas, since companies are typically reluctant to invest amid unresolved sovereignty claims."
-    ],
-    "why_it_matters": "Philippines v. China Permanent Court of Arbitration case (2013–2016): China rejected the ruling as null and void and continued its island-building and patrol activities in the disputed waters. The ruling did not resolve the underlying dispute, and multiple claimant states (Vietnam, Malaysia, Brunei, Taiwan) continue to assert overlapping claims to parts of the same waters, through which a large share of global seaborne trade transits. Escalation of naval or coast guard confrontations in the South China Sea has historically raised shipping insurers' and carriers' attention to route risk in a corridor that carries a very large share of world seaborne trade, given the absence, so far, of a sustained blockade in the disputed waters.",
-    "linked_playbooks": [
-     {
-      "id": "shipping-chokepoint-disruption",
-      "name": "Critical shipping route disruption",
-      "affected_domains": [],
-      "why_it_matters": "Houthi attacks on commercial shipping in the Red Sea (Late 2023 – ongoing): Many major shipping lines rerouted around Africa's Cape of Good Hope, adding roughly 10–14 days to typical Asia–Europe voyages and pushing container freight rates sharply higher on affected routes. Disruption to a major shipping chokepoint has historically forced vessels onto longer alternate routes, raising fuel and time costs that carriers have often passed on as higher freight rates."
-     },
-     {
-      "id": "international-court-ruling-dispute",
-      "name": "International court ruling on a territorial or trade dispute",
-      "affected_domains": [
-       "law-regulation",
-       "diplomacy",
-       "geopolitics",
-       "energy",
-       "trade"
-      ],
-      "why_it_matters": "Philippines v. China South China Sea arbitration (2013–2016): China rejected the ruling outright and continued its activities in the disputed waters, showing that, unlike the Bakassi case where the losing party ultimately complied, an international ruling does not automatically compel compliance from a major power that rejects the tribunal's jurisdiction. International court rulings on territorial or maritime disputes have historically been complied with when the losing government has a political and diplomatic interest in maintaining its standing with the court system, as in the Bakassi case, but have been rejected outright by major powers unwilling to accept binding third-party jurisdiction over sovereignty claims, as in the South China Sea case."
-     },
-     {
-      "id": "taiwan-strait-tension",
-      "name": "Taiwan Strait military and political tension",
-      "affected_domains": [
-       "defense",
-       "shipping-transportation",
-       "technology",
-       "diplomacy",
-       "geopolitics",
-       "manufacturing"
-      ],
-      "why_it_matters": "China's military exercises following U.S. House Speaker Nancy Pelosi's visit to Taiwan (August 2022): Airlines and shipping operators rerouted some flights and vessels around the announced exercise and exclusion zones surrounding Taiwan for the duration of the drills. Periods of heightened Taiwan Strait tension have historically prompted temporary rerouting of commercial shipping and air traffic around announced exercise or exclusion zones, given Taiwan's location on major East Asia air and sea routes."
-     }
-    ]
-   },
-   "category_context": null,
-   "corroboration": {
-    "tier": "single_source",
-    "source_count": 3,
-    "country_count": 2,
-    "countries": [
-     "China",
-     "Indonesia"
-    ],
-    "label": "3 sources across 2 countries",
-    "scraped_fallback_sources_added": 2
-   },
-   "sources": [
-    {
-     "title": "China patrols near Sabina Shoal in push for routine presence in contested waters",
-     "source_name": "South China Morning Post",
-     "country": "China",
-     "language": "English",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3379263/china-patrols-near-sabina-shoal-push-routine-presence-contested-waters",
-     "source_type": "rss",
-     "age_hours": 8.8
-    },
-    {
-     "title": "一年近200艘军舰、数万架次军机，谁在海上“窥伺”？ “在战略互信不足与风险管控机制短板相互叠加下，普通常态互动容易向高风险互动演变。” 据“南海战略态势感知计划”披露数据，2025年共有18个域外国家，累计近两百艘军舰在西太平洋海域活动，域外国家军机超两万架次。",
-     "source_name": "Southern Weekly",
-     "country": "China",
-     "language": "Chinese",
-     "url": "https://www.infzm.com/contents/328196?source=133&source_1=998",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    },
-    {
-     "title": "Academia Why Beijing must play a long game in South China Sea",
-     "source_name": "The Jakarta Post",
-     "country": "Indonesia",
-     "language": "English",
-     "url": "https://www.thejakartapost.com/opinion/2026/08/12/why-beijing-must-play-a-long-game-in-south-china-sea?utm_source=(direct)&utm_medium=home_latest",
-     "source_type": "scraped_fallback",
-     "age_hours": null
+     "age_hours": 18.0
     }
    ]
   },
@@ -1489,7 +1420,7 @@
      "language": "Arabic",
      "url": "https://akhbarlibya24.net/2026/12/24/%d8%a7%d9%84%d8%b0%d9%87%d8%a8-%d9%8a%d8%aa%d8%ac%d9%87-%d9%84%d8%aa%d8%b3%d8%ac%d9%8a%d9%84-%d8%a3%d9%83%d8%a8%d8%b1-%d8%ae%d8%b3%d8%a7%d8%b1%d8%a9-%d8%b3%d9%86%d9%88%d9%8a%d8%a9-%d9%85%d9%86",
      "source_type": "rss",
-     "age_hours": 9.6
+     "age_hours": 19.5
     }
    ]
   },
@@ -1587,7 +1518,7 @@
      "language": "English",
      "url": "https://www.arise.tv/south-korean-power-company-data-breach-exposes-classified-military-documents/",
      "source_type": "rss",
-     "age_hours": 10.5
+     "age_hours": 20.4
     }
    ]
   },
@@ -1687,7 +1618,89 @@
      "language": "Mandarin Chinese",
      "url": "http://new.ctv.com.tw/Article/美中貿易休戰延長半年-川普憂晶片管制-引爆貿易戰-中視新聞-20261224",
      "source_type": "rss",
-     "age_hours": 12.1
+     "age_hours": 22.0
+    }
+   ]
+  },
+  {
+   "signal_id": "b84fdd0118bf3143",
+   "signal_type": "playbook_single_source",
+   "headline": "Ukraine ‘extensively’ misused Starlink for drone warfare – SpaceX",
+   "matched_at": "2026-12-24T03:50:23Z",
+   "matched_language": "en",
+   "aspects": [
+    {
+     "id": "technology.space",
+     "score": 3.0
+    }
+   ],
+   "ripple_effect": {
+    "id": "military-drone-technology-defense-disruption",
+    "name": "Cheap military drone technology and defense-industry disruption",
+    "affected_domains": [
+     "defense",
+     "national-security",
+     "manufacturing",
+     "geopolitics"
+    ],
+    "historical_precedents": [
+     {
+      "period": "September - November 2020",
+      "event": "Azerbaijan's drone-led offensive in the Second Nagorno-Karabakh War",
+      "what_happened": "During the 2020 Nagorno-Karabakh war, Azerbaijan made extensive use of Turkish Bayraktar TB2 armed reconnaissance drones and Israeli loitering munitions, using drones to locate Armenian and Artsakh military positions and supply routes for follow-on artillery strikes; the war ended with an Armenian defeat and a Russian-brokered ceasefire on November 10, 2020.",
+      "market_impact": "Azerbaijan's widespread and effective drone use was widely credited as crucial in determining the conflict's outcome; the Bayraktar TB2 subsequently became one of the most export-successful combat drones in the world, with new orders and deliveries following from Morocco, Ethiopia, Kyrgyzstan, Somalia, Pakistan, Poland, the UAE, and more than a dozen other countries within the following two years, and having logged over 1 million cumulative flight hours globally by December 2024."
+     }
+    ],
+    "possibility_chains": [
+     "A conflict that demonstrates the battlefield effectiveness of a relatively low-cost weapons technology has historically prompted a wave of export orders for that technology from countries observing the outcome, well beyond the original combatants.",
+     "The demonstrated success of cheap, expendable drones against expensive legacy military hardware (armor, air-defense systems) has historically prompted defense ministries to reallocate procurement budgets toward drone and counter-drone capabilities.",
+     "Rapid proliferation of an effective new weapons technology among smaller or less-resourced military powers has historically narrowed the capability gap with larger conventional militaries faster than traditional arms-procurement cycles would predict."
+    ],
+    "why_it_matters": "Azerbaijan's drone-led offensive in the Second Nagorno-Karabakh War (September - November 2020): Azerbaijan's widespread and effective drone use was widely credited as crucial in determining the conflict's outcome; the Bayraktar TB2 subsequently became one of the most export-successful combat drones in the world, with new orders and deliveries following from Morocco, Ethiopia, Kyrgyzstan, Somalia, Pakistan, Poland, the UAE, and more than a dozen other countries within the following two years, and having logged over 1 million cumulative flight hours globally by December 2024. A conflict that demonstrates the battlefield effectiveness of a relatively low-cost weapons technology has historically prompted a wave of export orders for that technology from countries observing the outcome, well beyond the original combatants.",
+    "linked_playbooks": [
+     {
+      "id": "defense-spending-rearmament-surge",
+      "name": "National rearmament / defense spending surge",
+      "affected_domains": [
+       "defense",
+       "fiscal-policy",
+       "manufacturing",
+       "geopolitics"
+      ],
+      "why_it_matters": "Germany's 'Zeitenwende' defense policy shift (February 2022 – 2024): The announcement marked a historic reversal of Germany's post-WWII restraint on military spending and was followed by German defense contractors reporting substantially higher order backlogs in subsequent years. A major security shock in a region has historically prompted neighboring or allied countries to announce sizable defense spending increases in the following weeks, even though actually building and delivering new military hardware has typically taken years."
+     }
+    ]
+   },
+   "category_context": null,
+   "corroboration": {
+    "tier": "single_source",
+    "source_count": 2,
+    "country_count": 2,
+    "countries": [
+     "Israel",
+     "Russia"
+    ],
+    "label": "2 sources across 2 countries",
+    "scraped_fallback_sources_added": 1
+   },
+   "sources": [
+    {
+     "title": "Ukraine ‘extensively’ misused Starlink for drone warfare – SpaceX",
+     "source_name": "RT (Russia Today)",
+     "country": "Russia",
+     "language": "English (multiple language editions)",
+     "url": "https://rt-english.com/news/650522-spacex-ukraine-stralink-violations/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+     "source_type": "rss",
+     "age_hours": 24.2
+    },
+    {
+     "title": "Adapting to drone warfare: Easier said than done - analysisRead more...",
+     "source_name": "i24NEWS",
+     "country": "Israel",
+     "language": "English/French/Arabic",
+     "url": "https://www.i24news.tv/en/news/analysis-opinion/artc-adapting-to-drone-warfare-easier-said-than-done-analysis",
+     "source_type": "scraped_fallback",
+     "age_hours": null
     }
    ]
   }
