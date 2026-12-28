@@ -1,328 +1,97 @@
 {
  "schema_version": "1.0.0",
- "generated_at": "2026-12-27T17:42:59Z",
+ "generated_at": "2026-12-28T04:09:44Z",
  "note": "World Intelligence signals: multilingual aspect + ripple-effect playbook matching (with one-hop linked_playbooks chains) and cross-source corroboration, run against every country-outlet feed discovered in data/country_feeds.json, PLUS scraped_headlines_fallback.json headline scrapes for feed-less outlets (source_type 'scraped_fallback' vs 'rss' -- scraped items can only ADD corroboration to a signal an RSS item already established as real, never create one on their own, since scraped headlines have no reliable publish timestamp). Zero-cost, zero-LLM, keyword-matching + curated playbook data only. NOT yet wired into data/briefing.json / the live Briefing tab — a standalone, additive dataset for now.",
  "stats": {
   "outlets_total_with_feed": 1149,
-  "outlets_ok": 1007,
-  "outlets_failed": 142,
-  "fresh_items": 10248,
-  "items_matched_aspect": 1520,
-  "items_matched_ripple_playbook": 24,
-  "items_with_linked_playbook_chain": 11,
-  "corroboration_clusters_total": 44,
-  "corroboration_clusters_playbook": 4,
+  "outlets_ok": 1008,
+  "outlets_failed": 141,
+  "fresh_items": 10437,
+  "items_matched_aspect": 1653,
+  "items_matched_ripple_playbook": 30,
+  "items_with_linked_playbook_chain": 15,
+  "corroboration_clusters_total": 47,
+  "corroboration_clusters_playbook": 7,
   "corroboration_clusters_topic_momentum": 40,
-  "signals_total": 9,
+  "signals_total": 10,
   "matched_language_distribution": {
-   "en": 6024,
-   "es": 1081,
-   "fr": 816,
-   "ar": 645,
-   "ru": 345,
-   "de": 319,
+   "en": 6126,
+   "es": 1102,
+   "fr": 855,
+   "ar": 623,
+   "ru": 371,
+   "de": 318,
    "id": 240,
    "tr": 195,
    "vi": 150,
-   "pt": 124,
-   "zh": 67,
-   "it": 60,
+   "pt": 133,
+   "zh": 73,
+   "it": 64,
    "ko": 50,
-   "bn": 49,
-   "ur": 42,
-   "hi": 25,
+   "bn": 50,
+   "ur": 45,
+   "hi": 24,
    "ja": 10,
-   "sw": 6
+   "sw": 8
   },
-  "fetch_elapsed_seconds": 60.6,
-  "total_elapsed_seconds": 165.3,
+  "fetch_elapsed_seconds": 62.9,
+  "total_elapsed_seconds": 170.4,
   "outlets_total_scraped_fallback": 567,
   "outlets_total_combined": 1716,
   "scraped_fallback_items_loaded": 7389,
   "scraped_fallback_items_matched": 1420,
-  "outlets_scraped_fallback_contributing": 9
+  "outlets_scraped_fallback_contributing": 7
  },
  "signals": [
   {
-   "signal_id": "3e9e11321c680d79",
+   "signal_id": "8a4c20bec77744a4",
    "signal_type": "playbook_corroboration",
-   "headline": "إيران تتمسك بإغلاق «هرمز» بأمر المرشد",
-   "matched_at": "2026-12-27T17:37:34Z",
+   "headline": "الذهب يتراجع واحداً بالمئة مع قوة الدولار وتوقعات رفع الفائدة",
+   "matched_at": "2026-12-28T04:05:01Z",
    "matched_language": "ar",
-   "aspects": [],
-   "corroboration": {
-    "tier": "playbook_corroboration",
-    "source_count": 13,
-    "country_count": 11,
-    "countries": [
-     "Egypt",
-     "Honduras",
-     "Iran",
-     "Iraq",
-     "Israel",
-     "Libya",
-     "Nigeria",
-     "Russia",
-     "Saudi Arabia",
-     "Tunisia",
-     "United Arab Emirates"
-    ],
-    "label": "13 sources across 11 countries",
-    "scraped_fallback_sources_added": 7
-   },
-   "sources": [
+   "aspects": [
     {
-     "title": "إيران تتمسك بإغلاق «هرمز» بأمر المرشد",
-     "source_name": "Asharq Al-Awsat",
-     "country": "Saudi Arabia",
-     "language": "Arabic/English",
-     "url": "https://aawsat.com/node/5357464",
-     "source_type": "rss",
-     "age_hours": 0.1
+     "id": "economy.central-banks",
+     "score": 3.0
     },
     {
-     "title": "Irán afirma que otros cuatro petroleros han chocado con minas en plena escalada en Ormuz",
-     "source_name": "Proceso Digital",
-     "country": "Honduras",
-     "language": "Spanish",
-     "url": "https://proceso.hn/iran-afirma-que-otros-cuatro-petroleros-han-chocado-con-minas-en-plena-escalada-en-ormuz/",
-     "source_type": "rss",
-     "age_hours": 3.5
+     "id": "markets.currencies",
+     "score": 3.0
     },
     {
-     "title": "UNCTAD: Higher Borrowing, Investment Costs Among Five Potential Economic Risks to Shape Global Economy in 2027",
-     "source_name": "THISDAY",
-     "country": "Nigeria",
-     "language": "English",
-     "url": "https://www.thisdaylive.com/2026/12/27/unctad-higher-borrowing-investment-costs-among-five-potential-economic-risks-to-shape-global-economy-in-2027/",
-     "source_type": "rss",
-     "age_hours": 3.5
-    },
-    {
-     "title": "اضطرابات مضيق هرمز تضع نفط ليبيا والجزائر ضمن بدائل مصافي المتوسط",
-     "source_name": "Libya Al-Ahrar TV",
-     "country": "Libya",
-     "language": "Arabic",
-     "url": "https://libyaalahrar.tv/2026/12/27/%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%A8%D8%A7%D8%AA-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2-%D8%AA%D8%B6%D8%B9-%D9%86%D9%81%D8%B7-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%B6%D9%85%D9%86-%D8%A8%D8%AF%D8%A7%D8%A6%D9%84-%D9%85%D8%B5%D8%A7%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7/",
-     "source_type": "rss",
-     "age_hours": 6.6
-    },
-    {
-     "title": "إيران تعلن اصطدام ناقلتي نفط بلغم بحري شرق هرمز",
-     "source_name": "Sky News Arabia",
-     "country": "United Arab Emirates",
-     "language": "Arabic",
-     "url": "https://www.skynewsarabia.com/world/1913903-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D8%B5%D8%B7%D8%AF%D8%A7%D9%85-%D9%86%D8%A7%D9%82%D9%84%D8%AA%D9%8A-%D9%86%D9%81%D8%B7-%D8%A8%D9%84%D8%BA%D9%85-%D8%A8%D8%AD%D8%B1%D9%8A-%D8%B4%D8%B1%D9%82-%D9%87%D8%B1%D9%85%D8%B2",
-     "source_type": "rss",
-     "age_hours": 7.6
-    },
-    {
-     "title": "Libya’s Oil Sector Benefits from Hormuz Closure",
-     "source_name": "Libya Review",
-     "country": "Libya",
-     "language": "English",
-     "url": "https://libyareview.com/70605/libyas-oil-sector-benefits-from-hormuz-closure/",
-     "source_type": "rss",
-     "age_hours": 22.8
-    },
-    {
-     "title": "عاجل.. 6 سفن فقط عبرت مضيق هرمز خلال يوم مع تلاشي آمال التوصل لاتفاق سلام",
-     "source_name": "Al-Dostor",
-     "country": "Egypt",
-     "language": "Arabic",
-     "url": "https://www.dostor.org/5664668",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    },
-    {
-     "title": "أمين المجلس الأعلى للأمن القومي: لن يفتح مضيق هرمز ما لم تقبل الولايات المتحدة شروط إيران",
-     "source_name": "Jawhara FM",
-     "country": "Tunisia",
-     "language": "Arabic/French",
-     "url": "https://www.jawharafm.net/ar/article/أمين-المجلس-الأعلى-للأمن-القومي-لن-يفتح-مضيق-هرمز-ما-لم-تقبل-الولايات-المتحدة-شروط-إيران/106/297518",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    },
-    {
-     "title": "Iran is not Venezuela: Hormuz Strait and limits of US power",
-     "source_name": "Tehran Times",
-     "country": "Iran",
-     "language": "English",
-     "url": "https://www.tehrantimes.com/news/529008/Iran-is-not-Venezuela-Hormuz-Strait-and-limits-of-US-power",
-     "source_type": "scraped_fallback",
-     "age_hours": null
-    },
-    {
-     "title": "Trump:'I’m the last person to trust Iran, they’ve lied constantly'President Trump rejects assertions he trusts Iran, claims total US control of Strait of Hormuz.",
-     "source_name": "Arutz Sheva (Israel National News)",
-     "country": "Israel",
-     "language": "Hebrew/English",
-     "url": "https://www.israelnationalnews.com/news/431583",
-     "source_type": "scraped_fallback",
-     "age_hours": null
+     "id": "markets.commodities",
+     "score": 3.0
     }
    ],
-   "ripple_effect": {
-    "id": "hormuz-gulf-oil-shock",
-    "name": "Persian Gulf oil supply shock",
-    "affected_domains": [],
-    "historical_precedents": [
-     {
-      "period": "1984–1988",
-      "event": "Iran–Iraq \"Tanker War\"",
-      "what_happened": "Iran and Iraq attacked oil tankers transiting the Persian Gulf and Strait of Hormuz, and Iran repeatedly threatened to close the strait.",
-      "market_impact": "Shipping insurance war-risk premiums in the Gulf rose sharply, and the U.S. Navy began escorting reflagged Kuwaiti tankers in 1987 to keep the strait open."
-     },
-     {
-      "period": "September 2019",
-      "event": "Drone and missile attack on Saudi Aramco's Abqaiq and Khurais facilities",
-      "what_happened": "The attack (which Saudi Arabia and the U.S. blamed on Iran, a claim Iran denied) temporarily knocked out roughly half of Saudi Arabia's oil output, about 5% of global supply.",
-      "market_impact": "Brent crude jumped about 15% in a single day — the largest one-day oil price increase since the 1990–91 Gulf War."
-     },
-     {
-      "period": "1990–1991",
-      "event": "Gulf War (Iraqi invasion of Kuwait)",
-      "what_happened": "Iraq's invasion of Kuwait removed a large share of Gulf oil exports from the market and raised fears of a wider regional war.",
-      "market_impact": "Oil prices roughly doubled in the months following the invasion before falling back once the war ended and supply concerns eased."
-     }
-    ],
-    "possibility_chains": [
-     "Roughly a fifth of the world's oil is estimated to pass through the Strait of Hormuz, so a sustained blockage or major disruption there has historically driven crude oil prices sharply higher.",
-     "Because ammonia-based fertilizer production is natural-gas intensive, and natural gas prices often move together with oil, a prolonged energy price spike has historically fed through into higher fertilizer costs over the following months.",
-     "Fertilizer is a major input cost in food production, so energy shocks of this kind have historically been followed — often with a lag — by higher food prices.",
-     "Shipping insurers have historically raised war-risk premiums for vessels transiting the Gulf during periods of heightened tension, adding to the landed cost of oil and other cargo."
-    ],
-    "why_it_matters": "Gulf War (Iraqi invasion of Kuwait) (1990–1991): Oil prices roughly doubled in the months following the invasion before falling back once the war ended and supply concerns eased. Roughly a fifth of the world's oil is estimated to pass through the Strait of Hormuz, so a sustained blockage or major disruption there has historically driven crude oil prices sharply higher.",
-    "linked_playbooks": []
-   },
-   "category_context": null
-  },
-  {
-   "signal_id": "52d733d3a5b29f1e",
-   "signal_type": "playbook_corroboration",
-   "headline": "Ebola in Congo tops 14,000 confirmed cases",
-   "matched_at": "2026-12-27T17:14:39Z",
-   "matched_language": "en",
-   "aspects": [],
    "corroboration": {
     "tier": "playbook_corroboration",
-    "source_count": 7,
-    "country_count": 6,
+    "source_count": 2,
+    "country_count": 2,
     "countries": [
-     "Afghanistan",
-     "France",
-     "Kazakhstan",
-     "Kenya",
-     "New Zealand",
-     "United Arab Emirates"
+     "Jordan",
+     "Syria"
     ],
-    "label": "7 sources across 6 countries",
+    "label": "2 sources across 2 countries",
     "scraped_fallback_sources_added": 0
    },
    "sources": [
     {
-     "title": "Ebola in Congo tops 14,000 confirmed cases",
-     "source_name": "Stuff",
-     "country": "New Zealand",
-     "language": "English",
-     "url": "https://www.stuff.co.nz/world-news/361074990/ebola-congo-tops-14000-confirmed-cases",
+     "title": "الذهب يتراجع واحداً بالمئة مع قوة الدولار وتوقعات رفع الفائدة",
+     "source_name": "SANA (Syrian Arab News Agency)",
+     "country": "Syria",
+     "language": "Arabic",
+     "url": "https://sana.sy/economy/2676911/",
      "source_type": "rss",
-     "age_hours": 0.5
+     "age_hours": 0.1
     },
     {
-     "title": "Ebola in Congo tops 14,000 confirmed cases",
-     "source_name": "ThreeNews",
-     "country": "New Zealand",
-     "language": "English",
-     "url": "https://www.stuff.co.nz/world-news/361074990/ebola-congo-tops-14000-confirmed-cases",
+     "title": "الذهب يتراجع 1% مع قوة الدولار وتوقعات برفع الفائدة الأميركية",
+     "source_name": "Al Mamlaka TV",
+     "country": "Jordan",
+     "language": "Arabic",
+     "url": "https://almamlakatv.com/ar/news/الذهب-يتراجع-1-مع-قوة-الدولار-وتوقعات-برفع-الفائدة-الأميركية",
      "source_type": "rss",
-     "age_hours": 0.5
-    },
-    {
-     "title": "Congo Ebola outbreak tops 14,000 cases, death toll exceeds 7,000",
-     "source_name": "Gulf News",
-     "country": "United Arab Emirates",
-     "language": "English",
-     "url": "https://gulfnews.com/world/africa/congo-ebola-outbreak-tops-14000-cases-death-toll-exceeds-7000-1.500797557",
-     "source_type": "rss",
-     "age_hours": 1.7
-    },
-    {
-     "title": "Congo Ebola Outbreak Exceeds 14,000 Cases as MSF Warns of Weak Response",
-     "source_name": "Khaama Press",
-     "country": "Afghanistan",
-     "language": "English/Dari/Pashto",
-     "url": "https://www.khaama.com/congo-ebola-outbreak-14000-cases-7000-deaths/",
-     "source_type": "rss",
-     "age_hours": 6.9
-    },
-    {
-     "title": "Congo says Ebola outbreak death toll tops 7,000",
-     "source_name": "Daily Nation (Nation Media Group)",
-     "country": "Kenya",
-     "language": "English",
-     "url": "https://nation.africa/kenya/news/africa/congo-says-ebola-outbreak-death-toll-tops-7-000--11261778",
-     "source_type": "rss",
-     "age_hours": 12.6
-    },
-    {
-     "title": "RDC: l'épidémie d'Ebola fait plus de 7000 morts, la plus meurtrière du pays",
-     "source_name": "RFI (Radio France Internationale)",
-     "country": "France",
-     "language": "French (multilingual)",
-     "url": "https://www.rfi.fr/fr/afrique/20261226-rdc-l-%C3%A9pid%C3%A9mie-d-ebola-fait-plus-de-7000-morts-la-plus-meutri%C3%A8re-du-pays",
-     "source_type": "rss",
-     "age_hours": 20.2
-    },
-    {
-     "title": "DR Congo's Ebola death toll tops 7,000",
-     "source_name": "Qazinform (Kazinform)",
-     "country": "Kazakhstan",
-     "language": "Kazakh (multilingual: KZ/RU/EN/others)",
-     "url": "https://qazinform.com/news/dr-congos-ebola-death-toll-tops-7000-180572",
-     "source_type": "rss",
-     "age_hours": 20.3
-    }
-   ],
-   "ripple_effect": {
-    "id": "disease-outbreak-phe-ic",
-    "name": "Disease outbreak with international health emergency",
-    "affected_domains": [],
-    "historical_precedents": [
-     {
-      "period": "2014–2016",
-      "event": "West Africa Ebola outbreak",
-      "what_happened": "The World Health Organization declared a Public Health Emergency of International Concern as Ebola spread across Guinea, Liberia, and Sierra Leone; several airlines suspended routes to the region and some countries imposed travel restrictions.",
-      "market_impact": "The World Bank estimated the outbreak cost the three hardest-hit countries over $2 billion in lost economic output."
-     },
-     {
-      "period": "2016",
-      "event": "Zika virus outbreak",
-      "what_happened": "The WHO declared a Public Health Emergency as Zika spread across the Americas, linked to birth defects; several countries issued travel advisories affecting tourism, notably ahead of the Rio de Janeiro Olympics.",
-      "market_impact": "Tourism-dependent economies in affected regions reported measurable declines in visitor bookings during the advisory period."
-     }
-    ],
-    "possibility_chains": [
-     "A WHO-declared public health emergency has historically triggered travel advisories and, in some cases, temporary route suspensions by airlines.",
-     "Disease outbreaks with international travel warnings have historically reduced tourism and business travel to the affected region for the duration of the advisory.",
-     "Outbreaks affecting agricultural or manufacturing regions have historically disrupted local labor supply and production.",
-     "Vaccine and treatment developers have historically seen increased investment and expedited regulatory review during major outbreaks."
-    ],
-    "why_it_matters": "Zika virus outbreak (2016): Tourism-dependent economies in affected regions reported measurable declines in visitor bookings during the advisory period. A WHO-declared public health emergency has historically triggered travel advisories and, in some cases, temporary route suspensions by airlines.",
-    "linked_playbooks": []
-   },
-   "category_context": null
-  },
-  {
-   "signal_id": "73c2a5ad03c7c5d4",
-   "signal_type": "playbook_single_source",
-   "headline": "رغم هبوطه 35% من قمته التاريخية.. لماذا يعزف الأفراد عن شراء الذهب؟",
-   "matched_at": "2026-12-27T16:50:06Z",
-   "matched_language": "ar",
-   "aspects": [
-    {
-     "id": "markets.commodities",
-     "score": 3.0
+     "age_hours": 1.0
     }
    ],
    "ripple_effect": {
@@ -369,260 +138,424 @@
      }
     ]
    },
-   "category_context": null,
-   "corroboration": {
-    "tier": "single_source",
-    "source_count": 1,
-    "country_count": 1,
-    "countries": [
-     "Bahrain"
-    ],
-    "label": "1 source",
-    "scraped_fallback_sources_added": 0
-   },
-   "sources": [
-    {
-     "title": "رغم هبوطه 35% من قمته التاريخية.. لماذا يعزف الأفراد عن شراء الذهب؟",
-     "source_name": "Al Bilad",
-     "country": "Bahrain",
-     "language": "Arabic",
-     "url": "https://www.albiladpress.com/news/2026/6649/finance/1038425.html",
-     "source_type": "rss",
-     "age_hours": 0.9
-    }
-   ]
+   "category_context": null
   },
   {
-   "signal_id": "c12cdeee0bb43fb2",
-   "signal_type": "playbook_single_source",
-   "headline": "The 12 stories that defined Belize in 2026",
-   "matched_at": "2026-12-27T16:05:28Z",
+   "signal_id": "3a17fc8d1a980905",
+   "signal_type": "playbook_corroboration",
+   "headline": "Daytime power issue solved, what about the nights?",
+   "matched_at": "2026-12-28T03:32:01Z",
    "matched_language": "en",
-   "aspects": [],
-   "ripple_effect": {
-    "id": "major-grid-blackout-cascading",
-    "name": "Cascading power grid blackout",
-    "affected_domains": [
-     "energy",
-     "utilities",
-     "regulation",
-     "manufacturing",
-     "technology"
-    ],
-    "historical_precedents": [
-     {
-      "period": "14-16 August 2003",
-      "event": "Northeast blackout of 2003",
-      "what_happened": "A software bug in a FirstEnergy alarm system in Ohio failed to alert grid operators that overgrown trees were contacting transmission lines; the resulting failure cascaded across the interconnected grid within minutes, cutting power across the northeastern and midwestern US and Ontario, Canada.",
-      "market_impact": "Roughly 55 million people lost power, including 14.3 million in the New York City area, 8.3 million in the Toronto area, and 6.4 million in metropolitan Detroit; the blackout prompted the eventual creation of mandatory, enforceable electric reliability standards in the US and Canada, since none existed at the time of the failure."
-     }
-    ],
-    "possibility_chains": [
-     "A localized equipment or software fault on a highly interconnected grid has historically cascaded far beyond its origin point, since protective systems designed to isolate faults can also propagate them if operators lose situational awareness in time.",
-     "Large-scale blackouts spanning multiple utilities or jurisdictions have historically exposed gaps in coordination and information-sharing between grid operators, prompting regulatory reform after the fact rather than before.",
-     "The economic cost of a major blackout has historically scaled with its duration and the concentration of economic activity (manufacturing, finance, transit) in the affected area, rather than simply with the number of people affected."
-    ],
-    "why_it_matters": "Northeast blackout of 2003 (14-16 August 2003): Roughly 55 million people lost power, including 14.3 million in the New York City area, 8.3 million in the Toronto area, and 6.4 million in metropolitan Detroit; the blackout prompted the eventual creation of mandatory, enforceable electric reliability standards in the US and Canada, since none existed at the time of the failure. A localized equipment or software fault on a highly interconnected grid has historically cascaded far beyond its origin point, since protective systems designed to isolate faults can also propagate them if operators lose situational awareness in time.",
-    "linked_playbooks": [
-     {
-      "id": "texas-winter-grid-failure",
-      "name": "Winter storm grid failure",
-      "affected_domains": [
-       "energy",
-       "utilities",
-       "climate",
-       "real-estate",
-       "regulation"
-      ],
-      "why_it_matters": "Winter Storm Uri / Texas power crisis (February 2021): Wholesale electricity prices hit the market cap of $9,000 per megawatt-hour (versus a typical $25-50/MWh) and stayed there for roughly two days longer than regulators later found necessary, adding an estimated $16 billion in charges; at least 246 confirmed deaths were attributed to the storm, and total damages reached at least $26.5 billion. A severe cold snap hitting a power grid not designed for extreme winter weather has historically caused simultaneous failures across generation, transmission, and fuel-supply infrastructure, compounding a shortage that any single fix could not solve quickly."
-     },
-     {
-      "id": "california-electricity-deregulation-crisis",
-      "name": "Electricity market deregulation crisis",
-      "affected_domains": [
-       "energy",
-       "utilities",
-       "regulation",
-       "financial-markets",
-       "inflation"
-      ],
-      "why_it_matters": "California electricity crisis (2000-2001): Wholesale electricity prices rose about 800% between April and December 2000; utilities were forced to buy power at 11-50 cents per kilowatt-hour while capped at selling it to consumers at 6.7 cents, and Pacific Gas & Electric filed for bankruptcy in April 2001. Total estimated damage to the California economy reached $40-45 billion. Electricity market designs that cap retail prices while leaving wholesale prices to float have historically left utilities exposed to ruinous losses during supply shortages, since they cannot pass through higher costs to consumers in real time."
-     },
-     {
-      "id": "infrastructure-cyberattack",
-      "name": "Cyberattack on critical infrastructure",
-      "affected_domains": [],
-      "why_it_matters": "NotPetya malware outbreak (June 2017): Maersk had to reinstall its entire global IT infrastructure and briefly ran port terminal operations manually; total global damages were later estimated at over $10 billion, making it one of the most costly cyberattacks in history. A cyberattack that forces critical infrastructure offline (pipelines, ports, power grids) has historically caused localized shortages and price spikes in the directly affected region, even when the underlying supply elsewhere is unaffected."
-     }
-    ]
-   },
-   "category_context": null,
-   "corroboration": {
-    "tier": "single_source",
-    "source_count": 1,
-    "country_count": 1,
-    "countries": [
-     "Belize"
-    ],
-    "label": "1 source",
-    "scraped_fallback_sources_added": 0
-   },
-   "sources": [
+   "aspects": [
     {
-     "title": "The 12 stories that defined Belize in 2026",
-     "source_name": "Breaking Belize News",
-     "country": "Belize",
-     "language": "English",
-     "url": "https://www.breakingbelizenews.com/2026/12/27/12-stories-defined-belize-2026/",
-     "source_type": "rss",
-     "age_hours": 1.6
+     "id": "geopolitics.conflicts",
+     "score": 2.0
+    },
+    {
+     "id": "energy.oil-gas",
+     "score": 2.0
     }
-   ]
-  },
-  {
-   "signal_id": "c06ea9c3154212a5",
-   "signal_type": "playbook_single_source",
-   "headline": "菲民調逾7成挺與美合作護海權 台灣19％列第8贏中國",
-   "matched_at": "2026-12-27T15:41:15Z",
-   "matched_language": "zh",
-   "aspects": [],
-   "ripple_effect": {
-    "id": "south-china-sea-dispute",
-    "name": "South China Sea territorial and shipping dispute",
-    "affected_domains": [
-     "shipping-transportation",
-     "energy",
-     "diplomacy",
-     "geopolitics",
-     "trade"
-    ],
-    "historical_precedents": [
-     {
-      "period": "2013–2016",
-      "event": "Philippines v. China Permanent Court of Arbitration case",
-      "what_happened": "The Philippines brought a case to the Permanent Court of Arbitration in The Hague in January 2013 challenging China's expansive 'nine-dash line' claim over most of the South China Sea. The tribunal ruled on 12 July 2016 that China's historic-rights claim had no lawful basis under the UN Convention on the Law of the Sea, and that none of the disputed Spratly Islands features qualified as islands generating their own exclusive economic zone.",
-      "market_impact": "China rejected the ruling as null and void and continued its island-building and patrol activities in the disputed waters. The ruling did not resolve the underlying dispute, and multiple claimant states (Vietnam, Malaysia, Brunei, Taiwan) continue to assert overlapping claims to parts of the same waters, through which a large share of global seaborne trade transits."
-     }
-    ],
-    "possibility_chains": [
-     "Escalation of naval or coast guard confrontations in the South China Sea has historically raised shipping insurers' and carriers' attention to route risk in a corridor that carries a very large share of world seaborne trade, given the absence, so far, of a sustained blockade in the disputed waters.",
-     "Legal rulings against a claimant state in international tribunals have historically been rejected by the losing party when core territorial claims are involved, meaning such rulings have tended to shape diplomatic and legal leverage over years rather than immediately resolve the dispute.",
-     "Long-running territorial disputes in contested waters have historically constrained joint oil and gas exploration in the same areas, since companies are typically reluctant to invest amid unresolved sovereignty claims."
-    ],
-    "why_it_matters": "Philippines v. China Permanent Court of Arbitration case (2013–2016): China rejected the ruling as null and void and continued its island-building and patrol activities in the disputed waters. The ruling did not resolve the underlying dispute, and multiple claimant states (Vietnam, Malaysia, Brunei, Taiwan) continue to assert overlapping claims to parts of the same waters, through which a large share of global seaborne trade transits. Escalation of naval or coast guard confrontations in the South China Sea has historically raised shipping insurers' and carriers' attention to route risk in a corridor that carries a very large share of world seaborne trade, given the absence, so far, of a sustained blockade in the disputed waters.",
-    "linked_playbooks": [
-     {
-      "id": "shipping-chokepoint-disruption",
-      "name": "Critical shipping route disruption",
-      "affected_domains": [],
-      "why_it_matters": "Houthi attacks on commercial shipping in the Red Sea (Late 2023 – ongoing): Many major shipping lines rerouted around Africa's Cape of Good Hope, adding roughly 10–14 days to typical Asia–Europe voyages and pushing container freight rates sharply higher on affected routes. Disruption to a major shipping chokepoint has historically forced vessels onto longer alternate routes, raising fuel and time costs that carriers have often passed on as higher freight rates."
-     },
-     {
-      "id": "international-court-ruling-dispute",
-      "name": "International court ruling on a territorial or trade dispute",
-      "affected_domains": [
-       "law-regulation",
-       "diplomacy",
-       "geopolitics",
-       "energy",
-       "trade"
-      ],
-      "why_it_matters": "Philippines v. China South China Sea arbitration (2013–2016): China rejected the ruling outright and continued its activities in the disputed waters, showing that, unlike the Bakassi case where the losing party ultimately complied, an international ruling does not automatically compel compliance from a major power that rejects the tribunal's jurisdiction. International court rulings on territorial or maritime disputes have historically been complied with when the losing government has a political and diplomatic interest in maintaining its standing with the court system, as in the Bakassi case, but have been rejected outright by major powers unwilling to accept binding third-party jurisdiction over sovereignty claims, as in the South China Sea case."
-     },
-     {
-      "id": "taiwan-strait-tension",
-      "name": "Taiwan Strait military and political tension",
-      "affected_domains": [
-       "defense",
-       "shipping-transportation",
-       "technology",
-       "diplomacy",
-       "geopolitics",
-       "manufacturing"
-      ],
-      "why_it_matters": "China's military exercises following U.S. House Speaker Nancy Pelosi's visit to Taiwan (August 2022): Airlines and shipping operators rerouted some flights and vessels around the announced exercise and exclusion zones surrounding Taiwan for the duration of the drills. Periods of heightened Taiwan Strait tension have historically prompted temporary rerouting of commercial shipping and air traffic around announced exercise or exclusion zones, given Taiwan's location on major East Asia air and sea routes."
-     }
-    ]
-   },
-   "category_context": null,
+   ],
    "corroboration": {
-    "tier": "single_source",
-    "source_count": 3,
-    "country_count": 3,
+    "tier": "playbook_corroboration",
+    "source_count": 14,
+    "country_count": 11,
     "countries": [
-     "China",
-     "Indonesia",
-     "Taiwan"
+     "Azerbaijan",
+     "Egypt",
+     "Iran",
+     "Iraq",
+     "Israel",
+     "Libya",
+     "Pakistan",
+     "Russia",
+     "Tunisia",
+     "Turkey",
+     "Vietnam"
     ],
-    "label": "3 sources across 3 countries",
-    "scraped_fallback_sources_added": 2
+    "label": "14 sources across 11 countries",
+    "scraped_fallback_sources_added": 7
    },
    "sources": [
     {
-     "title": "菲民調逾7成挺與美合作護海權 台灣19％列第8贏中國",
-     "source_name": "Liberty Times",
-     "country": "Taiwan",
-     "language": "Mandarin Chinese",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5685355",
+     "title": "Daytime power issue solved, what about the nights?",
+     "source_name": "Dawn",
+     "country": "Pakistan",
+     "language": "English",
+     "url": "https://www.dawn.com/news/2054272/daytime-power-issue-solved-what-about-the-nights",
+     "source_type": "rss",
+     "age_hours": 0.6
+    },
+    {
+     "title": "Tanker comes under attack in Strait of Hormuz",
+     "source_name": "Trend News Agency",
+     "country": "Azerbaijan",
+     "language": "Azerbaijani/English/Russian",
+     "url": "https://www.trend.az/world/4262078.html",
      "source_type": "rss",
      "age_hours": 2.0
     },
     {
-     "title": "一年近200艘军舰、数万架次军机，谁在海上“窥伺”？ “在战略互信不足与风险管控机制短板相互叠加下，普通常态互动容易向高风险互动演变。” 据“南海战略态势感知计划”披露数据，2025年共有18个域外国家，累计近两百艘军舰在西太平洋海域活动，域外国家军机超两万架次。",
-     "source_name": "Southern Weekly",
-     "country": "China",
-     "language": "Chinese",
-     "url": "https://www.infzm.com/contents/328196?source=133&source_1=998",
-     "source_type": "scraped_fallback",
-     "age_hours": null
+     "title": "UKMTO: Another tanker attacked in Strait of Hormuz",
+     "source_name": "APA (Azerbaijan Press Agency)",
+     "country": "Azerbaijan",
+     "language": "Azerbaijani/English/Russian",
+     "url": "https://en.apa.az/asia/ukmto-another-tanker-attacked-in-strait-of-hormuz-544793",
+     "source_type": "rss",
+     "age_hours": 2.3
     },
     {
-     "title": "Academia Why Beijing must play a long game in South China Sea",
-     "source_name": "The Jakarta Post",
-     "country": "Indonesia",
+     "title": "Quan chức Iran tiết lộ đề nghị đối thoại trực tiếp từ Washington",
+     "source_name": "Công An Nhân Dân",
+     "country": "Vietnam",
+     "language": "Vietnamese",
+     "url": "https://cand.vn/quan-chuc-iran-tiet-lo-de-nghi-doi-thoai-truc-tiep-tu-washington-post831710.html",
+     "source_type": "rss",
+     "age_hours": 4.2
+    },
+    {
+     "title": "Strong reserves, weak exports: Pakistan’s paradox in 2026",
+     "source_name": "Dawn",
+     "country": "Pakistan",
      "language": "English",
-     "url": "https://www.thejakartapost.com/opinion/2026/08/12/why-beijing-must-play-a-long-game-in-south-china-sea?utm_source=(direct)&utm_medium=home_latest",
+     "url": "https://www.dawn.com/news/2054282/strong-reserves-weak-exports-pakistans-paradox-in-2026",
+     "source_type": "rss",
+     "age_hours": 4.4
+    },
+    {
+     "title": "Hürmüz Boğazı'nda tanker alarmı! Kimliği belirsiz mühimmatla vurulan gemi hasar aldı",
+     "source_name": "Akşam",
+     "country": "Turkey",
+     "language": "Turkish",
+     "url": "https://www.aksam.com.tr/dunya/hurmuz-bogazinda-tanker-alarmi-kimligi-belirsiz-muhimmatla-vurulan-gemi-hasar-aldi/haber-1725849",
+     "source_type": "rss",
+     "age_hours": 5.9
+    },
+    {
+     "title": "Tanker hit by unidentified projectile in Strait of Hormuz, UKMTO says",
+     "source_name": "APA (Azerbaijan Press Agency)",
+     "country": "Azerbaijan",
+     "language": "Azerbaijani/English/Russian",
+     "url": "https://en.apa.az/asia/tanker-hit-by-unidentified-projectile-in-strait-of-hormuz-ukmto-says-544779",
+     "source_type": "rss",
+     "age_hours": 6.3
+    },
+    {
+     "title": "İngiltere Deniz Ticareti Operasyonları: Hürmüz Boğazı'nda bir tanker belirsiz mühimmatla vuruldu",
+     "source_name": "Anadolu Agency (AA)",
+     "country": "Turkey",
+     "language": "Turkish/English (multilingual)",
+     "url": "https://www.aa.com.tr/tr/dunya/ingiltere-deniz-ticareti-operasyonlari-hurmuz-bogazinda-bir-tanker-belirsiz-muhimmatla-vuruldu/4172750",
+     "source_type": "rss",
+     "age_hours": 7.8
+    },
+    {
+     "title": "اضطرابات مضيق هرمز تضع نفط ليبيا والجزائر ضمن بدائل مصافي المتوسط",
+     "source_name": "Libya Al-Ahrar TV",
+     "country": "Libya",
+     "language": "Arabic",
+     "url": "https://libyaalahrar.tv/2026/12/27/%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%A8%D8%A7%D8%AA-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2-%D8%AA%D8%B6%D8%B9-%D9%86%D9%81%D8%B7-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%B6%D9%85%D9%86-%D8%A8%D8%AF%D8%A7%D8%A6%D9%84-%D9%85%D8%B5%D8%A7%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7/",
+     "source_type": "rss",
+     "age_hours": 17.0
+    },
+    {
+     "title": "عاجل.. 6 سفن فقط عبرت مضيق هرمز خلال يوم مع تلاشي آمال التوصل لاتفاق سلام",
+     "source_name": "Al-Dostor",
+     "country": "Egypt",
+     "language": "Arabic",
+     "url": "https://www.dostor.org/5664668",
      "source_type": "scraped_fallback",
      "age_hours": null
     }
-   ]
+   ],
+   "ripple_effect": {
+    "id": "hormuz-gulf-oil-shock",
+    "name": "Persian Gulf oil supply shock",
+    "affected_domains": [],
+    "historical_precedents": [
+     {
+      "period": "1984–1988",
+      "event": "Iran–Iraq \"Tanker War\"",
+      "what_happened": "Iran and Iraq attacked oil tankers transiting the Persian Gulf and Strait of Hormuz, and Iran repeatedly threatened to close the strait.",
+      "market_impact": "Shipping insurance war-risk premiums in the Gulf rose sharply, and the U.S. Navy began escorting reflagged Kuwaiti tankers in 1987 to keep the strait open."
+     },
+     {
+      "period": "September 2019",
+      "event": "Drone and missile attack on Saudi Aramco's Abqaiq and Khurais facilities",
+      "what_happened": "The attack (which Saudi Arabia and the U.S. blamed on Iran, a claim Iran denied) temporarily knocked out roughly half of Saudi Arabia's oil output, about 5% of global supply.",
+      "market_impact": "Brent crude jumped about 15% in a single day — the largest one-day oil price increase since the 1990–91 Gulf War."
+     },
+     {
+      "period": "1990–1991",
+      "event": "Gulf War (Iraqi invasion of Kuwait)",
+      "what_happened": "Iraq's invasion of Kuwait removed a large share of Gulf oil exports from the market and raised fears of a wider regional war.",
+      "market_impact": "Oil prices roughly doubled in the months following the invasion before falling back once the war ended and supply concerns eased."
+     }
+    ],
+    "possibility_chains": [
+     "Roughly a fifth of the world's oil is estimated to pass through the Strait of Hormuz, so a sustained blockage or major disruption there has historically driven crude oil prices sharply higher.",
+     "Because ammonia-based fertilizer production is natural-gas intensive, and natural gas prices often move together with oil, a prolonged energy price spike has historically fed through into higher fertilizer costs over the following months.",
+     "Fertilizer is a major input cost in food production, so energy shocks of this kind have historically been followed — often with a lag — by higher food prices.",
+     "Shipping insurers have historically raised war-risk premiums for vessels transiting the Gulf during periods of heightened tension, adding to the landed cost of oil and other cargo."
+    ],
+    "why_it_matters": "Gulf War (Iraqi invasion of Kuwait) (1990–1991): Oil prices roughly doubled in the months following the invasion before falling back once the war ended and supply concerns eased. Roughly a fifth of the world's oil is estimated to pass through the Strait of Hormuz, so a sustained blockage or major disruption there has historically driven crude oil prices sharply higher.",
+    "linked_playbooks": []
+   },
+   "category_context": null
   },
   {
-   "signal_id": "fe734fefb50826f8",
+   "signal_id": "5975de7dca5d67dc",
    "signal_type": "playbook_corroboration",
-   "headline": "Tula Rodríguez y su hija Valentina 'SUFREN' tras IRSE del país y realizan inesperada CONFESIÓN: \"Todo lo que hemos gastado...\"",
-   "matched_at": "2026-12-27T14:03:11Z",
-   "matched_language": "es",
+   "headline": "مسار انقلابي لـ\"حزب الله\" يستدرج الحرب... لبنان على حافّة الصّدام وضغوط دوليّة للحسم",
+   "matched_at": "2026-12-28T03:32:00Z",
+   "matched_language": "ar",
    "aspects": [],
    "corroboration": {
     "tier": "playbook_corroboration",
     "source_count": 2,
     "country_count": 2,
     "countries": [
-     "Peru",
-     "Spain"
+     "India",
+     "Lebanon"
     ],
     "label": "2 sources across 2 countries",
     "scraped_fallback_sources_added": 0
    },
    "sources": [
     {
-     "title": "Tula Rodríguez y su hija Valentina 'SUFREN' tras IRSE del país y realizan inesperada CONFESIÓN: \"Todo lo que hemos gastado...\"",
-     "source_name": "El Popular",
-     "country": "Peru",
-     "language": "Spanish",
-     "url": "https://elpopular.pe/espectaculos/2026/12/27/tula-rodriguez-y-su-hija-valentina-sufren-tras-irse-del-pais-y-realizan-inesperada-confesion-todo-lo-que-hemos-gastado-1491156",
+     "title": "مسار انقلابي لـ\"حزب الله\" يستدرج الحرب... لبنان على حافّة الصّدام وضغوط دوليّة للحسم",
+     "source_name": "An-Nahar",
+     "country": "Lebanon",
+     "language": "Arabic",
+     "url": "https://www.annahar.com/articles/annahar-writers/378695/مسار-انقلابي-لـحزب-الله-يستدرج-الحرب-لبنان-على-حافة-الصدام-وضغوط-دولية-للحسم",
      "source_type": "rss",
-     "age_hours": 3.7
+     "age_hours": 0.6
     },
     {
-     "title": "Andrea San Martín dedica DESGARRADOR mensaje a su hija menor tras pasar Navidad sin ella y hace CONMOVEDORA promesa: “Jamás soltar tu mano”",
-     "source_name": "El Popular",
+     "title": "ढाई साल बाद लौट रहीं हसीना, तख्तापलट से प्रत्यर्पण की कोशिशों तक पूरी टाइमलाइन",
+     "source_name": "Aaj Tak",
+     "country": "India",
+     "language": "Hindi",
+     "url": "https://www.aajtak.in/world/story/sheikh-hasina-bangladesh-return-kolkata-petrapole-benapole-timeline-ntc-apdy-dskc-2732721-2026-12-28?utm_source=rssfeed",
+     "source_type": "rss",
+     "age_hours": 1.2
+    },
+    {
+     "title": "لبنان يترنّح بخطورة على وقع انقلاب الحزب... العمليات الإسرائيلية تنذر بتداخل إقليمي وداخلي",
+     "source_name": "An-Nahar",
+     "country": "Lebanon",
+     "language": "Arabic",
+     "url": "https://www.annahar.com/lebanon/378763/لبنان-يترنح-بخطورة-على-وقع-انقلاب-الحزب-العمليات-الإسرائيلية-تنذر-بتداخل-إقليمي-وداخلي",
+     "source_type": "rss",
+     "age_hours": 6.1
+    }
+   ],
+   "ripple_effect": {
+    "id": "coup-regime-change-trade",
+    "name": "Coup or abrupt regime change disrupting trade relationships",
+    "affected_domains": [
+     "geopolitics",
+     "trade",
+     "mining-raw-materials",
+     "currency",
+     "banking-financial-stability",
+     "diplomacy"
+    ],
+    "historical_precedents": [
+     {
+      "period": "July 2023",
+      "event": "Niger military coup",
+      "what_happened": "On 26 July 2023, General Abdourahamane Tchiani led the presidential guard in removing President Mohamed Bazoum and installed a military council. The regional bloc ECOWAS responded with an ultimatum, then sanctions including closed land and air borders, a no-fly zone on commercial flights, suspension of financial transactions, and asset freezes; Nigeria cut electricity supply to Niger on 2 August 2023.",
+      "market_impact": "The West African regional central bank cancelled a planned 30 billion CFA franc (about $51 million) bond issuance for Niger, and the World Bank suspended disbursements to the country. Niger is a significant global uranium exporter, and the coup raised questions over the operations of French nuclear fuel company Orano's mining activities there."
+     },
+     {
+      "period": "February 2021",
+      "event": "Myanmar military coup",
+      "what_happened": "Senior General Min Aung Hlaing seized power on 1 February 2021, detaining civilian leader Aung San Suu Kyi and other elected officials. The Biden administration imposed sanctions on military leaders on 11 February 2021 and froze $1 billion in Myanmar government assets held in the U.S.",
+      "market_impact": "Foreign direct investment into Myanmar fell 22% to $3.8 billion in fiscal year 2020, and major foreign investors withdrew: Japan's Kirin ended a $1.7 billion brewery joint venture, Thailand's Amata halted a $1 billion industrial zone project, and India's Adani Ports terminated a $127 million port investment. The Yangon Stock Exchange suspended trading, and property sales reportedly dropped by nearly 100%."
+     }
+    ],
+    "possibility_chains": [
+     "A coup in a country that is a significant exporter of a specific commodity has historically raised questions about the continuity of that country's mining, energy, or agricultural exports, even when physical production is not immediately disrupted.",
+     "Coups have historically triggered sanctions and suspended aid or financing from regional blocs and international lenders, adding fiscal strain on top of the immediate political disruption.",
+     "Foreign companies operating in a country that experiences a coup have historically paused or withdrawn planned investment until the new government's posture toward existing contracts and foreign ownership becomes clearer."
+    ],
+    "why_it_matters": "Myanmar military coup (February 2021): Foreign direct investment into Myanmar fell 22% to $3.8 billion in fiscal year 2020, and major foreign investors withdrew: Japan's Kirin ended a $1.7 billion brewery joint venture, Thailand's Amata halted a $1 billion industrial zone project, and India's Adani Ports terminated a $127 million port investment. The Yangon Stock Exchange suspended trading, and property sales reportedly dropped by nearly 100%. A coup in a country that is a significant exporter of a specific commodity has historically raised questions about the continuity of that country's mining, energy, or agricultural exports, even when physical production is not immediately disrupted.",
+    "linked_playbooks": [
+     {
+      "id": "major-economy-sanctions",
+      "name": "Sanctions imposed on a major economy",
+      "affected_domains": [],
+      "why_it_matters": "International sanctions on Iran over its nuclear program (2010s): Iranian oil exports fell sharply, though global oil prices were also affected by supply from other producers filling the gap; Iran's own currency and economy experienced significant strain during the most restrictive sanctions periods. Sanctions targeting a major energy or commodity exporter have historically tightened global supply of that commodity, which has often (though not always, depending on how much other producers can offset the loss) pushed prices higher."
+     },
+     {
+      "id": "diplomatic-rupture-major-power",
+      "name": "Diplomatic rupture between major regional powers",
+      "affected_domains": [
+       "diplomacy",
+       "trade",
+       "shipping-transportation",
+       "currency",
+       "geopolitics",
+       "banking-financial-stability"
+      ],
+      "why_it_matters": "Saudi Arabia severs relations with Iran (January 2016): The rupture deepened the broader Saudi-Iran regional rivalry playing out through proxy conflicts in Yemen, Syria, and elsewhere; relations were not restored until a China-brokered agreement announced 10 March 2023, with embassies reopening in Riyadh in June 2023 and Tehran in August 2023. A sudden severing of diplomatic relations between neighboring major economies has historically disrupted direct trade, aviation, and financial flows between them, forcing rerouting of commerce through third countries at added cost."
+     },
+     {
+      "id": "currency-crisis",
+      "name": "Sharp currency devaluation / currency crisis",
+      "affected_domains": [],
+      "why_it_matters": "Turkish lira crisis (2018): The lira lost roughly 30–40% of its value against the U.S. dollar over the year, sharply raising the cost of imports and foreign-currency debt for Turkish businesses. A sharp currency devaluation has historically made imported goods, including fuel and food, significantly more expensive for consumers and businesses in the affected country."
+     }
+    ]
+   },
+   "category_context": null
+  },
+  {
+   "signal_id": "840b2b6df3166e72",
+   "signal_type": "playbook_corroboration",
+   "headline": "Trump: Chip export restrictions on China could make attack on Taiwan inevitable",
+   "matched_at": "2026-12-28T02:21:00Z",
+   "matched_language": "en",
+   "aspects": [
+    {
+     "id": "economy.trade",
+     "score": 3.0
+    },
+    {
+     "id": "geopolitics.conflicts",
+     "score": 3.0
+    },
+    {
+     "id": "technology.semiconductors",
+     "score": 3.0
+    }
+   ],
+   "corroboration": {
+    "tier": "playbook_corroboration",
+    "source_count": 4,
+    "country_count": 4,
+    "countries": [
+     "Azerbaijan",
+     "Brazil",
+     "El Salvador",
+     "Guatemala"
+    ],
+    "label": "4 sources across 4 countries",
+    "scraped_fallback_sources_added": 0
+   },
+   "sources": [
+    {
+     "title": "Trump: Chip export restrictions on China could make attack on Taiwan inevitable",
+     "source_name": "APA (Azerbaijan Press Agency)",
+     "country": "Azerbaijan",
+     "language": "Azerbaijani/English/Russian",
+     "url": "https://en.apa.az/asia/trump-chip-export-restrictions-on-china-could-make-attack-on-taiwan-inevitable-544795",
+     "source_type": "rss",
+     "age_hours": 1.8
+    },
+    {
+     "title": "Trump no firmará ley que restringe exportaciones de chips, pero dejará que entre en vigor",
+     "source_name": "Diario El Salvador",
+     "country": "El Salvador",
+     "language": "Spanish",
+     "url": "https://diarioelsalvador.com/deplaneta/trump-no-firmara-ley-que-restringe-exportaciones-de-chips-pero-dejara-que-entre-en-vigor/891325",
+     "source_type": "rss",
+     "age_hours": 3.1
+    },
+    {
+     "title": "Trump deixará virarem lei restrições à exportação de chips à China",
+     "source_name": "Poder360",
+     "country": "Brazil",
+     "language": "Portuguese",
+     "url": "https://www.poder360.com.br/poder-internacional/trump-deixara-restricoes-a-exportacao-de-chips-a-china-virarem-lei/",
+     "source_type": "rss",
+     "age_hours": 3.9
+    },
+    {
+     "title": "Trump rechaza firmar ley que endurece controles de exportación de chips a China",
+     "source_name": "La Hora",
+     "country": "Guatemala",
+     "language": "Spanish",
+     "url": "https://lahora.gt/internacionales/agenciaefe/2026/12/27/trump-rechaza-firmar-ley-que-endurece-controles-de-exportacion-de-chips-a-china-now/",
+     "source_type": "rss",
+     "age_hours": 4.1
+    }
+   ],
+   "ripple_effect": {
+    "id": "chip-export-controls",
+    "name": "Semiconductor export controls",
+    "affected_domains": [],
+    "historical_precedents": [
+     {
+      "period": "October 2022 and following",
+      "event": "U.S. export controls on advanced semiconductors and chipmaking equipment to China",
+      "what_happened": "The U.S. restricted sales of advanced AI chips and the equipment used to manufacture leading-edge semiconductors to Chinese customers, later tightening the rules further.",
+      "market_impact": "Affected chipmakers reported lost China revenue in subsequent earnings, and China accelerated its own domestic chipmaking investment; some equipment makers had to write down inventory that could no longer be shipped."
+     },
+     {
+      "period": "July 2019",
+      "event": "Japan's export controls on South Korea",
+      "what_happened": "Amid a diplomatic dispute over WWII-era forced-labor compensation rulings, Japan imposed export-license requirements (with roughly a 90-day review) on three materials critical to semiconductor and display manufacturing — fluorinated polyimide, photoresist, and hydrogen fluoride — that South Korea sourced 84.5% and 93.2% of (for polyimide and photoresist respectively) from Japan.",
+      "market_impact": "Samsung and SK Hynix, which together accounted for roughly 72% of global DRAM output at the time, faced procurement uncertainty; Samsung reported a 12.4% year-on-year operating profit decline in Q3 2019, partly linked to the disruption. South Korea responded by diversifying sourcing to Belgium, the U.S., and Taiwan and accelerating domestic material production — showing that critical-material export controls, not just chip export bans, are a lever any technologically advanced exporter can use, not only the U.S."
+     }
+    ],
+    "possibility_chains": [
+     "Export controls on a critical technology have historically prompted the restricted country to accelerate investment in domestic alternatives, a process that has typically taken years rather than months to meaningfully close the gap.",
+     "Companies that derive significant revenue from the restricted market have historically seen near-term earnings impact disclosed in their next quarterly results.",
+     "Tighter controls on one link in a global supply chain (such as chipmaking equipment) have historically had ripple effects on downstream industries that depend on the restricted technology, including automakers and consumer electronics makers."
+    ],
+    "why_it_matters": "Japan's export controls on South Korea (July 2019): Samsung and SK Hynix, which together accounted for roughly 72% of global DRAM output at the time, faced procurement uncertainty; Samsung reported a 12.4% year-on-year operating profit decline in Q3 2019, partly linked to the disruption. South Korea responded by diversifying sourcing to Belgium, the U.S., and Taiwan and accelerating domestic material production — showing that critical-material export controls, not just chip export bans, are a lever any technologically advanced exporter can use, not only the U.S. Export controls on a critical technology have historically prompted the restricted country to accelerate investment in domestic alternatives, a process that has typically taken years rather than months to meaningfully close the gap.",
+    "linked_playbooks": []
+   },
+   "category_context": null
+  },
+  {
+   "signal_id": "fe734fefb50826f8",
+   "signal_type": "playbook_corroboration",
+   "headline": "Gobernador regional de Arequipa, Rohel Sánchez, fracasa en las obras para el deporte local",
+   "matched_at": "2026-12-28T00:02:00Z",
+   "matched_language": "es",
+   "aspects": [],
+   "corroboration": {
+    "tier": "playbook_corroboration",
+    "source_count": 4,
+    "country_count": 3,
+    "countries": [
+     "Peru",
+     "Spain",
+     "Venezuela"
+    ],
+    "label": "4 sources across 3 countries",
+    "scraped_fallback_sources_added": 0
+   },
+   "sources": [
+    {
+     "title": "Gobernador regional de Arequipa, Rohel Sánchez, fracasa en las obras para el deporte local",
+     "source_name": "Correo",
      "country": "Peru",
      "language": "Spanish",
-     "url": "https://elpopular.pe/espectaculos/2026/12/27/andrea-san-martin-dedica-desgarrador-mensaje-a-su-hija-menor-tras-pasar-navidad-sin-ella-y-hace-conmovedora-promesa-jamas-soltar-tu-mano-1257822",
+     "url": "https://diariocorreo.pe/edicion/arequipa/gobernador-regional-de-arequipa-rohel-sanchez-fracasa-en-las-obras-para-el-deporte-local-noticia/",
      "source_type": "rss",
-     "age_hours": 4.7
+     "age_hours": 4.1
+    },
+    {
+     "title": "Ignacio Ezquiaga: \"En España es más difícil subir los salarios que bajar el precio de la vivienda\"",
+     "source_name": "El Mundo",
+     "country": "Spain",
+     "language": "Spanish",
+     "url": "https://www.elmundo.es/economia/vivienda/2026/12/27/6b2f9937e85ece461a8b4578.html",
+     "source_type": "rss",
+     "age_hours": 6.4
+    },
+    {
+     "title": "¡De Caracas a Nueva York! Diego Arria tendrá las riendas de la ONU: promete poner orden en el organismo",
+     "source_name": "El Nacional",
+     "country": "Venezuela",
+     "language": "Spanish",
+     "url": "https://www.elnacional.com/2026/12/de-caracas-a-nueva-york-diego-arria-tendra-las-riendas-de-la-onu-promete-poner-orden-en-el-organismo/",
+     "source_type": "rss",
+     "age_hours": 6.8
     },
     {
      "title": "El ‘mercado de la esperanza’ en reproducción asistida: falsas expectativas y técnicas sin evidencia con la promesa de un bebé",
@@ -631,7 +564,7 @@
      "language": "Spanish",
      "url": "https://elpais.com/salud-y-bienestar/2026-12-27/el-mercado-de-la-esperanza-en-reproduccion-asistida-falsas-expectativas-y-tecnicas-sin-evidencia-con-la-promesa-de-un-bebe.html",
      "source_type": "rss",
-     "age_hours": 13.2
+     "age_hours": 23.7
     }
    ],
    "ripple_effect": {
@@ -697,14 +630,122 @@
    "category_context": null
   },
   {
-   "signal_id": "7e3324f99e5b6e44",
+   "signal_id": "3297a626930f561e",
    "signal_type": "playbook_corroboration",
-   "headline": "2026: A very good year for the arms industry",
-   "matched_at": "2026-12-27T13:22:56Z",
+   "headline": "Le Soudan déclare l’Éthiopie « État agresseur » et rappelle son ambassadeur",
+   "matched_at": "2026-12-27T21:41:00Z",
+   "matched_language": "fr",
+   "aspects": [
+    {
+     "id": "geopolitics.diplomacy",
+     "score": 3.0
+    }
+   ],
+   "corroboration": {
+    "tier": "playbook_corroboration",
+    "source_count": 3,
+    "country_count": 3,
+    "countries": [
+     "Chad",
+     "Somalia",
+     "South Sudan"
+    ],
+    "label": "3 sources across 3 countries",
+    "scraped_fallback_sources_added": 0
+   },
+   "sources": [
+    {
+     "title": "Le Soudan déclare l’Éthiopie « État agresseur » et rappelle son ambassadeur",
+     "source_name": "Tchadinfos",
+     "country": "Chad",
+     "language": "French",
+     "url": "https://tchadinfos.com/2026/12/27/le-soudan-declare-lethiopie-etat-agresseur-et-rappelle-son-ambassadeur/",
+     "source_type": "rss",
+     "age_hours": 6.5
+    },
+    {
+     "title": "Sudan recalls ambassador to Ethiopia after border conflict",
+     "source_name": "Radio Tamazuj",
+     "country": "South Sudan",
+     "language": "English/Arabic",
+     "url": "https://www.radiotamazuj.org/en/news/article/sudan-recalls-ambassador-to-ethiopia-after-border-conflict",
+     "source_type": "rss",
+     "age_hours": 6.7
+    },
+    {
+     "title": "Sudan recalls ambassador to Ethiopia, accuses Ethiopian aircraft of attacking its territory",
+     "source_name": "WardheerNews",
+     "country": "Somalia",
+     "language": "English/Somali",
+     "url": "https://wardheernews.com/sudan-recalls-ambassador-to-ethiopia-accuses-ethiopian-aircraft-of-attacking-its-territory/",
+     "source_type": "rss",
+     "age_hours": 7.1
+    }
+   ],
+   "ripple_effect": {
+    "id": "diplomatic-rupture-major-power",
+    "name": "Diplomatic rupture between major regional powers",
+    "affected_domains": [
+     "diplomacy",
+     "trade",
+     "shipping-transportation",
+     "currency",
+     "geopolitics",
+     "banking-financial-stability"
+    ],
+    "historical_precedents": [
+     {
+      "period": "June 2017 – January 2021",
+      "event": "Qatar diplomatic and blockade crisis",
+      "what_happened": "Saudi Arabia, the UAE, Bahrain, and Egypt severed diplomatic relations with Qatar on 5 June 2017 (Jordan followed a day later) and imposed a land, air, and sea blockade, accusing Qatar of supporting terrorism and being too close to Iran, allegations Qatar denied. The UAE banned Qatar-flagged vessels from its ports, which had previously handled over 85% of Qatar's cargo, and Qatar had to reroute Qatar Airways flights through Iranian airspace.",
+      "market_impact": "Qatar's stock market fell about 7.3% on the first day of the crisis and roughly 9.7% within days; S&P downgraded Qatar's sovereign credit rating from AA to AA-. The Qatari government injected an estimated $38.5 billion, about 23% of GDP, to stabilize the economy, and Qatar's GDP growth slowed to roughly -1.5% for 2017 before recovering to about 1.2% growth in 2018. The dispute was resolved at a January 2021 GCC summit in al-Ula, brokered by Kuwait and the U.S., restoring diplomatic and travel ties."
+     },
+     {
+      "period": "January 2016",
+      "event": "Saudi Arabia severs relations with Iran",
+      "what_happened": "Saudi Arabia executed prominent Shia cleric Sheikh Nimr al-Nimr on 2 January 2016; when protesters in Tehran stormed and set fire to the Saudi embassy the next day, Saudi Arabia severed diplomatic relations with Iran on 3 January 2016 and gave Iranian diplomats 48 hours to leave.",
+      "market_impact": "The rupture deepened the broader Saudi-Iran regional rivalry playing out through proxy conflicts in Yemen, Syria, and elsewhere; relations were not restored until a China-brokered agreement announced 10 March 2023, with embassies reopening in Riyadh in June 2023 and Tehran in August 2023."
+     }
+    ],
+    "possibility_chains": [
+     "A sudden severing of diplomatic relations between neighboring major economies has historically disrupted direct trade, aviation, and financial flows between them, forcing rerouting of commerce through third countries at added cost.",
+     "Blockades or embargoes imposed as part of a diplomatic rupture have historically prompted the isolated country to fast-track new trade relationships and, where relevant, domestic production to reduce dependence on the countries that cut ties.",
+     "Diplomatic ruptures between regional rivals have historically taken years, and often required third-party mediation, to fully resolve, even after the original triggering incident faded from headlines."
+    ],
+    "why_it_matters": "Saudi Arabia severs relations with Iran (January 2016): The rupture deepened the broader Saudi-Iran regional rivalry playing out through proxy conflicts in Yemen, Syria, and elsewhere; relations were not restored until a China-brokered agreement announced 10 March 2023, with embassies reopening in Riyadh in June 2023 and Tehran in August 2023. A sudden severing of diplomatic relations between neighboring major economies has historically disrupted direct trade, aviation, and financial flows between them, forcing rerouting of commerce through third countries at added cost.",
+    "linked_playbooks": [
+     {
+      "id": "major-economy-sanctions",
+      "name": "Sanctions imposed on a major economy",
+      "affected_domains": [],
+      "why_it_matters": "International sanctions on Iran over its nuclear program (2010s): Iranian oil exports fell sharply, though global oil prices were also affected by supply from other producers filling the gap; Iran's own currency and economy experienced significant strain during the most restrictive sanctions periods. Sanctions targeting a major energy or commodity exporter have historically tightened global supply of that commodity, which has often (though not always, depending on how much other producers can offset the loss) pushed prices higher."
+     },
+     {
+      "id": "coup-regime-change-trade",
+      "name": "Coup or abrupt regime change disrupting trade relationships",
+      "affected_domains": [
+       "geopolitics",
+       "trade",
+       "mining-raw-materials",
+       "currency",
+       "banking-financial-stability",
+       "diplomacy"
+      ],
+      "why_it_matters": "Myanmar military coup (February 2021): Foreign direct investment into Myanmar fell 22% to $3.8 billion in fiscal year 2020, and major foreign investors withdrew: Japan's Kirin ended a $1.7 billion brewery joint venture, Thailand's Amata halted a $1 billion industrial zone project, and India's Adani Ports terminated a $127 million port investment. The Yangon Stock Exchange suspended trading, and property sales reportedly dropped by nearly 100%. A coup in a country that is a significant exporter of a specific commodity has historically raised questions about the continuity of that country's mining, energy, or agricultural exports, even when physical production is not immediately disrupted."
+     }
+    ]
+   },
+   "category_context": null
+  },
+  {
+   "signal_id": "dc9255831dc6175b",
+   "signal_type": "playbook_corroboration",
+   "headline": "Congo’s Ebola outbreak surpasses 14K cases, government says",
+   "matched_at": "2026-12-27T20:36:02Z",
    "matched_language": "en",
    "aspects": [
     {
-     "id": "geopolitics.defense",
+     "id": "science-health.public-health",
      "score": 3.0
     }
    ],
@@ -713,39 +754,75 @@
     "source_count": 2,
     "country_count": 2,
     "countries": [
-     "Australia",
-     "Russia"
+     "Afghanistan",
+     "Canada"
     ],
     "label": "2 sources across 2 countries",
     "scraped_fallback_sources_added": 0
    },
    "sources": [
     {
-     "title": "2026: A very good year for the arms industry",
-     "source_name": "RT (Russia Today)",
-     "country": "Russia",
-     "language": "English (multiple language editions)",
-     "url": "https://rt-english.com/news/650617-natos-european-military-buildup-2026/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-     "source_type": "rss",
-     "age_hours": 4.3
-    },
-    {
-     "title": "Iran boosts military spending as war squeezes finances",
-     "source_name": "The West Australian",
-     "country": "Australia",
+     "title": "Congo’s Ebola outbreak surpasses 14K cases, government says",
+     "source_name": "Global News",
+     "country": "Canada",
      "language": "English",
-     "url": "https://thewest.com.au/business/iran-boosts-military-spending-as-war-squeezes-finances-c-23344663",
+     "url": "https://globalnews.ca/news/12207746/ebola-congo-outbreak-surges/",
      "source_type": "rss",
-     "age_hours": 5.7
+     "age_hours": 7.6
     },
     {
-     "title": "NATO ‘running’ toward war with Russia – retired US Army officer",
-     "source_name": "RT (Russia Today)",
-     "country": "Russia",
-     "language": "English (multiple language editions)",
-     "url": "https://rt-english.com/news/650609-nato-heading-toward-war-with-russia-retired-us-lt-col/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+     "title": "Congo Ebola Outbreak Exceeds 14,000 Cases as MSF Warns of Weak Response",
+     "source_name": "Khaama Press",
+     "country": "Afghanistan",
+     "language": "English/Dari/Pashto",
+     "url": "https://www.khaama.com/congo-ebola-outbreak-14000-cases-7000-deaths/",
      "source_type": "rss",
-     "age_hours": 16.6
+     "age_hours": 17.4
+    }
+   ],
+   "ripple_effect": {
+    "id": "disease-outbreak-phe-ic",
+    "name": "Disease outbreak with international health emergency",
+    "affected_domains": [],
+    "historical_precedents": [
+     {
+      "period": "2014–2016",
+      "event": "West Africa Ebola outbreak",
+      "what_happened": "The World Health Organization declared a Public Health Emergency of International Concern as Ebola spread across Guinea, Liberia, and Sierra Leone; several airlines suspended routes to the region and some countries imposed travel restrictions.",
+      "market_impact": "The World Bank estimated the outbreak cost the three hardest-hit countries over $2 billion in lost economic output."
+     },
+     {
+      "period": "2016",
+      "event": "Zika virus outbreak",
+      "what_happened": "The WHO declared a Public Health Emergency as Zika spread across the Americas, linked to birth defects; several countries issued travel advisories affecting tourism, notably ahead of the Rio de Janeiro Olympics.",
+      "market_impact": "Tourism-dependent economies in affected regions reported measurable declines in visitor bookings during the advisory period."
+     }
+    ],
+    "possibility_chains": [
+     "A WHO-declared public health emergency has historically triggered travel advisories and, in some cases, temporary route suspensions by airlines.",
+     "Disease outbreaks with international travel warnings have historically reduced tourism and business travel to the affected region for the duration of the advisory.",
+     "Outbreaks affecting agricultural or manufacturing regions have historically disrupted local labor supply and production.",
+     "Vaccine and treatment developers have historically seen increased investment and expedited regulatory review during major outbreaks."
+    ],
+    "why_it_matters": "Zika virus outbreak (2016): Tourism-dependent economies in affected regions reported measurable declines in visitor bookings during the advisory period. A WHO-declared public health emergency has historically triggered travel advisories and, in some cases, temporary route suspensions by airlines.",
+    "linked_playbooks": []
+   },
+   "category_context": null
+  },
+  {
+   "signal_id": "9b4a834fd674a567",
+   "signal_type": "playbook_single_source",
+   "headline": "NATO 2026 and 2027: From proxy conflict to open war with Russia?",
+   "matched_at": "2026-12-27T18:33:36Z",
+   "matched_language": "en",
+   "aspects": [
+    {
+     "id": "geopolitics.conflicts",
+     "score": 6.0
+    },
+    {
+     "id": "geopolitics.diplomacy",
+     "score": 3.0
     }
    ],
    "ripple_effect": {
@@ -795,7 +872,110 @@
      }
     ]
    },
-   "category_context": null
+   "category_context": null,
+   "corroboration": {
+    "tier": "single_source",
+    "source_count": 1,
+    "country_count": 1,
+    "countries": [
+     "Russia"
+    ],
+    "label": "1 source",
+    "scraped_fallback_sources_added": 0
+   },
+   "sources": [
+    {
+     "title": "NATO 2026 and 2027: From proxy conflict to open war with Russia?",
+     "source_name": "RT (Russia Today)",
+     "country": "Russia",
+     "language": "English (multiple language editions)",
+     "url": "https://rt-english.com/news/650618-nato-2026-2027-war-russia/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+     "source_type": "rss",
+     "age_hours": 9.6
+    }
+   ]
+  },
+  {
+   "signal_id": "4796a6ccdce31d0f",
+   "signal_type": "playbook_single_source",
+   "headline": "2026: A very good year for the arms industry",
+   "matched_at": "2026-12-27T13:22:56Z",
+   "matched_language": "en",
+   "aspects": [
+    {
+     "id": "geopolitics.defense",
+     "score": 3.0
+    }
+   ],
+   "ripple_effect": {
+    "id": "defense-spending-rearmament-surge",
+    "name": "National rearmament / defense spending surge",
+    "affected_domains": [
+     "defense",
+     "fiscal-policy",
+     "manufacturing",
+     "geopolitics"
+    ],
+    "historical_precedents": [
+     {
+      "period": "February 2022 – 2024",
+      "event": "Germany's 'Zeitenwende' defense policy shift",
+      "what_happened": "In a speech to the Bundestag on 27 February 2022, three days after Russia's invasion of Ukraine, Chancellor Olaf Scholz announced a one-time €100 billion special fund to modernize Germany's armed forces and committed Germany to spending over 2% of GDP on defense, a NATO membership guideline Germany had not previously met. By 2024, Germany had reached NATO's 2%-of-GDP defense spending target.",
+      "market_impact": "The announcement marked a historic reversal of Germany's post-WWII restraint on military spending and was followed by German defense contractors reporting substantially higher order backlogs in subsequent years."
+     }
+    ],
+    "possibility_chains": [
+     "A major security shock in a region has historically prompted neighboring or allied countries to announce sizable defense spending increases in the following weeks, even though actually building and delivering new military hardware has typically taken years.",
+     "Sustained higher defense spending commitments have historically boosted revenue and order backlogs for domestic and allied defense contractors, with the effect showing up in company earnings over subsequent quarters and years.",
+     "Countries that historically kept defense spending below alliance guidelines have, following a major rearmament announcement, faced years of budget and industrial-capacity planning to translate the announced spending into delivered equipment."
+    ],
+    "why_it_matters": "Germany's 'Zeitenwende' defense policy shift (February 2022 – 2024): The announcement marked a historic reversal of Germany's post-WWII restraint on military spending and was followed by German defense contractors reporting substantially higher order backlogs in subsequent years. A major security shock in a region has historically prompted neighboring or allied countries to announce sizable defense spending increases in the following weeks, even though actually building and delivering new military hardware has typically taken years.",
+    "linked_playbooks": [
+     {
+      "id": "nato-alliance-expansion",
+      "name": "NATO alliance expansion / enlargement",
+      "affected_domains": [
+       "defense",
+       "diplomacy",
+       "geopolitics"
+      ],
+      "why_it_matters": "Finland and Sweden's accession following Russia's invasion of Ukraine (2022–2024): Russia's Defense Ministry said Finland's accession significantly increased the risk of a wider conflict in Europe and doubled the length of NATO's border with Russia, while President Putin publicly dismissed the accessions as posing no direct threat to Russia; both new members proceeded with defense-spending commitments tied to NATO membership. NATO enlargement that extends the alliance's border with Russia has historically drawn public objections from Moscow, though the accessions themselves have not, to date, triggered direct military confrontation between Russia and the alliance."
+     },
+     {
+      "id": "arms-control-treaty-collapse",
+      "name": "Major arms control treaty withdrawal or collapse",
+      "affected_domains": [
+       "defense",
+       "diplomacy",
+       "geopolitics",
+       "law-regulation"
+      ],
+      "why_it_matters": "Intermediate-Range Nuclear Forces (INF) Treaty signing and collapse (1987–2019): Both the U.S. and Russia became free to develop and deploy previously-banned intermediate-range missile systems; Russia subsequently advanced hypersonic and Kalibr missile programs, and the collapse renewed debate over the future of New START, the last remaining major U.S.-Russia arms control agreement. The collapse of a major arms control treaty has historically prompted both sides to resume or accelerate development of previously-restricted weapons systems, a process that has typically unfolded over years given weapons-development timelines."
+     }
+    ]
+   },
+   "category_context": null,
+   "corroboration": {
+    "tier": "single_source",
+    "source_count": 1,
+    "country_count": 1,
+    "countries": [
+     "Russia"
+    ],
+    "label": "1 source",
+    "scraped_fallback_sources_added": 0
+   },
+   "sources": [
+    {
+     "title": "2026: A very good year for the arms industry",
+     "source_name": "RT (Russia Today)",
+     "country": "Russia",
+     "language": "English (multiple language editions)",
+     "url": "https://rt-english.com/news/650617-natos-european-military-buildup-2026/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+     "source_type": "rss",
+     "age_hours": 14.8
+    }
+   ]
   },
   {
    "signal_id": "0832a2079be83721",
@@ -882,102 +1062,7 @@
      "language": "English",
      "url": "https://www.kyivpost.com/opinion/94054",
      "source_type": "rss",
-     "age_hours": 6.1
-    }
-   ]
-  },
-  {
-   "signal_id": "e1f3d0bcc3b33b99",
-   "signal_type": "playbook_single_source",
-   "headline": "Why are electricity and water prices still going up if the IMF bailout is over?",
-   "matched_at": "2026-12-27T11:21:09Z",
-   "matched_language": "en",
-   "aspects": [
-    {
-     "id": "energy.electricity",
-     "score": 3.0
-    }
-   ],
-   "ripple_effect": {
-    "id": "imf-bailout-program",
-    "name": "IMF bailout or rescue program for a sovereign",
-    "affected_domains": [
-     "government-debt",
-     "currency",
-     "emerging-markets",
-     "employment"
-    ],
-    "historical_precedents": [
-     {
-      "period": "May 2010",
-      "event": "Greece's first IMF/EU bailout",
-      "what_happened": "The 'Troika' of the European Commission, ECB, and IMF agreed a €110 billion bailout loan for Greece on May 2, 2010, conditioned on austerity measures, structural reforms, and asset privatization, with the loan carrying a 5.5% interest rate.",
-      "market_impact": "The bailout was the first in a series of Greek rescue programs over the following years as the scale of the country's debt problems proved deeper than initially assessed."
-     },
-     {
-      "period": "2022–2024",
-      "event": "Sri Lanka's IMF Extended Fund Facility after its 2022 default",
-      "what_happened": "After Sri Lanka's foreign reserves fell to about $1.9 billion by March 2022 — insufficient to cover roughly $4 billion in debt payments due that year — the country reached an IMF Extended Fund Facility program requiring steep tax increases, including raising VAT from 8% to 18%.",
-      "market_impact": "The program aimed to raise Sri Lanka's tax-to-GDP ratio from 8.1% in 2021 to 15% by 2025, but the accompanying austerity coincided with unemployment rising from 5.7% to 8.3% between 2022 and 2023."
-     }
-    ],
-    "possibility_chains": [
-     "IMF rescue programs have historically come attached to austerity conditions (tax increases, spending cuts, structural reforms) that have often produced short-term economic pain — higher unemployment, reduced public services — even where they are intended to restore longer-term stability.",
-     "An IMF program has historically been used by markets as a signal of a government's commitment to fiscal repair, which has sometimes helped stabilize a country's borrowing costs and currency even before the underlying economic problems are fully resolved.",
-     "Countries that required repeated IMF programs (rather than a single rescue) have historically taken longer to regain full market access on favorable terms."
-    ],
-    "why_it_matters": "Sri Lanka's IMF Extended Fund Facility after its 2022 default (2022–2024): The program aimed to raise Sri Lanka's tax-to-GDP ratio from 8.1% in 2021 to 15% by 2025, but the accompanying austerity coincided with unemployment rising from 5.7% to 8.3% between 2022 and 2023. IMF rescue programs have historically come attached to austerity conditions (tax increases, spending cuts, structural reforms) that have often produced short-term economic pain — higher unemployment, reduced public services — even where they are intended to restore longer-term stability.",
-    "linked_playbooks": [
-     {
-      "id": "sovereign-debt-default",
-      "name": "Sovereign government debt default",
-      "affected_domains": [
-       "government-debt",
-       "currency",
-       "emerging-markets",
-       "banking"
-      ],
-      "why_it_matters": "Sri Lanka's first sovereign default (April 2022): The default followed foreign reserves falling to just $1.9 billion by March 2022, insufficient to cover the country's import and debt-service needs, and led into an IMF rescue program. A sovereign default has historically triggered a sharp loss of access to international capital markets for the defaulting government, often for years, forcing reliance on domestic financing or multilateral lenders in the interim."
-     },
-     {
-      "id": "capital-controls-imposed",
-      "name": "Capital controls imposed during a financial crisis",
-      "affected_domains": [
-       "currency",
-       "banking",
-       "capital-markets",
-       "government-debt"
-      ],
-      "why_it_matters": "Greece imposes capital controls amid bailout standoff (June–July 2015): The Greek stock market closed on June 27, 2015 and banks remained shut for weeks, restricting households' and businesses' access to their own deposits during the standoff. Governments facing a rapid loss of foreign-currency reserves or a bank run have historically imposed capital controls as an emergency measure to slow the outflow, even though such controls are broadly viewed as damaging to investor confidence."
-     },
-     {
-      "id": "currency-crisis",
-      "name": "Sharp currency devaluation / currency crisis",
-      "affected_domains": [],
-      "why_it_matters": "Turkish lira crisis (2018): The lira lost roughly 30–40% of its value against the U.S. dollar over the year, sharply raising the cost of imports and foreign-currency debt for Turkish businesses. A sharp currency devaluation has historically made imported goods, including fuel and food, significantly more expensive for consumers and businesses in the affected country."
-     }
-    ]
-   },
-   "category_context": null,
-   "corroboration": {
-    "tier": "single_source",
-    "source_count": 1,
-    "country_count": 1,
-    "countries": [
-     "Ghana"
-    ],
-    "label": "1 source",
-    "scraped_fallback_sources_added": 0
-   },
-   "sources": [
-    {
-     "title": "Why are electricity and water prices still going up if the IMF bailout is over?",
-     "source_name": "3News (TV3 / Media General)",
-     "country": "Ghana",
-     "language": "English",
-     "url": "https://3news.com/business/energy/electricity-water-tariffs-imf-purc-explained",
-     "source_type": "rss",
-     "age_hours": 6.3
+     "age_hours": 16.5
     }
    ]
   }
